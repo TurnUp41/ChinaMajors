@@ -1,0 +1,155 @@
+# English names, part 4: majors that only existed until 2012, under the catalogue of 1998.
+保险|Insurance|||Today 保险学.|0412
+税务|Taxation|||Today 税收学.|0411
+网络经济学|Internet Economics|Network Economics|||0311
+体育经济|Sports Economics||||0413
+环境资源与发展经济学|Environmental and Development Economics|Environmental Resources and Development Economics|||0311
+国际文化贸易|International Trade in Cultural Goods|International Cultural Trade|||0416
+知识产权法|Intellectual Property Law||||0421
+中国革命史与中国共产党党史|History of the Chinese Revolution and the Communist Party||C|Today 中国共产党历史.|0312
+国际文化交流|International Cultural Exchange||||0314
+国际政治经济学|International Political Economy||||0311
+言语听觉科学|Speech and Hearing Science||||0915
+社会体育|Community Sport and Recreation|Social Sports|L|Organises sport for everybody. It has nothing to do with sociology.|1014
+民族传统体育|Traditional Chinese Sports|Ethnic Traditional Sports|C|Wushu and similar sports as a full degree.|1014
+运动康复与健康|Sports Therapy and Health|Sports Rehabilitation and Health|||0915
+特用作物教育|Specialty Crops, Vocational Teacher Training|Special Crops Education|||0114
+畜禽生产教育|Livestock Farming, Vocational Teacher Training|Livestock and Poultry Production Education|||0114
+应用生物教育|Applied Biology, Vocational Teacher Training|Applied Biology Education|||0114
+机械制造工艺教育|Mechanical Manufacturing, Vocational Teacher Training|Mechanical Manufacturing Technology Education|||0114
+机械维修及检测技术教育|Machine Repair, Vocational Teacher Training|Mechanical Maintenance and Testing Education|||0114
+电气技术教育|Electrical Technology, Vocational Teacher Training|Electrical Technology Education|||0114
+建筑工程教育|Construction, Vocational Teacher Training|Construction Engineering Education|||0114
+装潢设计与工艺教育|Decoration Design, Vocational Teacher Training|Decoration Design and Craft Education|||0114
+文秘教育|Secretarial Studies, Vocational Teacher Training|Secretarial Education|||0114
+职业技术教育管理|Vocational Education Management|Vocational and Technical Education Management|||0413
+对外汉语|Teaching Chinese as a Foreign Language|||Today 汉语国际教育.|0114
+古典文献|Classical Chinese Philology|Classical Texts|D|Old Chinese texts. In Europe classics means Greek and Latin.|0232
+中国语言文化|Chinese Language and Culture||||0232
+中国学|China Studies||||0314
+广播电视新闻学|Broadcast Journalism|Radio and Television Journalism|||0321
+媒体创意|Media Creation|Media Creativity|||0211
+新媒体与信息网络|New Media and Information Networks||||0321
+艺术设计|Art and Design|||Split in 2012 into graphic, interior, product and fashion design.|0212
+导演|Directing (Theatre and Film)|Directing|||0215
+艺术学|Art Studies|||Theory and history of the arts.|0213
+影视学|Film and Television Studies||||0211
+广播影视编导|Radio, Film and Television Directing||||0211
+照明艺术|Lighting Design for Stage and Film|Lighting Art|||0211
+会展艺术与技术|Exhibition Design|Exhibition Art and Technology|||0212
+音乐科技与艺术|Music Technology and Art||||0211
+数字游戏设计|Game Design|Digital Game Design|||0211
+数字电影技术|Digital Film Technology||||0211
+世界历史|History outside China|World History|D|All history except China's. In Europe world history means links between all regions.|0222
+博物馆学|Museum Studies|Museology|||0322
+生物信息技术|Bioinformatics Technology|Biological Information Technology|||0511
+生物科学与生物技术|Biology and Biotechnology|Biological Science and Biotechnology|||0511
+生物化学与分子生物学|Biochemistry and Molecular Biology||||0512
+医学信息学|Medical Informatics||||0613
+植物生物技术|Plant Biotechnology||||0512
+动物生物技术|Animal Biotechnology||||0512
+生物资源科学|Biological Resources Science||||0511
+生物安全|Biosafety|||Invasive species, epidemics and safe use of gene technology.|0511
+生物医学英语|English for Biomedicine|Biomedical English|||0231
+资源环境与城乡规划管理|Geography and Spatial Planning|Resources, Environment and Urban-Rural Planning Management|||0532
+地理信息系统|Geographic Information Systems (GIS)||||0532
+海洋管理|Marine Management|Ocean Management|||0532
+海洋生物资源与环境|Marine Living Resources and Environment|Marine Biological Resources and Environment|||0521
+微电子学|Microelectronics||||0714
+光信息科学与技术|Optical Information Science and Technology||||0714
+信息科学技术|Information Science and Technology||||0714
+光电子技术科学|Optoelectronics|Optoelectronic Technology Science|||0714
+地球环境科学|Earth and Environmental Science|Earth Environmental Science|||0532
+煤及煤层气工程|Coal and Coalbed Gas Engineering|Coal and Coalbed Methane Engineering|||0724
+能源与资源工程|Energy and Resources Engineering||||0724
+再生资源科学与技术|Recycling Technology|Renewable Resource Science and Technology|L|Reuse of waste materials. Not renewable energy.|0712
+稀土工程|Rare Earth Engineering||||0715
+高分子材料加工工程|Polymer Processing Engineering|Polymer Material Processing Engineering|||0722
+生物功能材料|Biofunctional Materials||||0722
+机械工程及自动化|Mechanical Engineering and Automation||||0715
+制造自动化与测控技术|Manufacturing Automation and Measurement|Manufacturing Automation and Measurement-Control Technology|||0714
+体育装备工程|Sports Equipment Engineering||||0715
+工程机械|Construction Machinery|Engineering Machinery|L|Excavators, cranes and similar machines.|0715
+电子信息技术及仪器|Electronic Information Technology and Instruments||||0714
+热能与动力工程|Thermal and Power Engineering|Thermal Energy and Power Engineering|||0713
+能源工程及自动化|Energy Engineering and Automation||||0713
+能源动力系统及自动化|Energy and Power Systems and Automation||||0713
+风能与动力工程|Wind Energy Engineering|Wind Energy and Power Engineering|||0713
+核技术|Nuclear Technology||||0713
+辐射防护与环境工程|Radiation Protection and Environmental Engineering||||0713
+核反应堆工程|Nuclear Reactor Engineering||||0713
+电气工程与自动化|Electrical Engineering and Automation||||0713
+计算机软件|Computer Software||||0613
+影视艺术技术|Film and Television Art Technology||||0211
+信息显示与光电技术|Display and Optoelectronic Technology|Information Display and Optoelectronic Technology|||0714
+光电信息工程|Optoelectronic Information Engineering||||0714
+电气信息工程|Electrical and Information Engineering|Electrical Information Engineering|||0713
+电力工程与管理|Power Engineering and Management|Electric Power Engineering and Management|||0713
+微电子制造工程|Microelectronics Manufacturing|Microelectronic Manufacturing Engineering|||0714
+医疗器械工程|Medical Device Engineering||||0914
+医学影像工程|Medical Imaging Engineering||||0914
+真空电子技术|Vacuum Electronics|Vacuum Electronic Technology|||0714
+仿真科学与技术|Simulation Science and Technology||||0613
+传感网技术|Sensor Network Technology||||0714
+微电子材料与器件|Microelectronic Materials and Devices||||0714
+光电子材料与器件|Optoelectronic Materials and Devices||||0714
+城市规划|Urban Planning||||0731
+建筑环境与设备工程|Building Services Engineering|Building Environment and Equipment Engineering|L|Heating, ventilation and cooling of buildings, in German Gebäudetechnik.|0713
+给水排水工程|Water Supply and Wastewater Engineering|Water Supply and Drainage Engineering|||0732
+景观建筑设计|Landscape Architecture and Design|Landscape Architectural Design|||0731
+建筑设施智能技术|Smart Building Technology|Intelligent Technology for Building Facilities|||0732
+景观学|Landscape Studies||||0731
+总图设计与工业运输|Industrial Site Layout and Transport|General Layout Design and Industrial Transport|||0732
+建筑节能技术与工程|Energy-Efficient Building Engineering|Building Energy-Saving Technology and Engineering|||0732
+港口海岸及治河工程|Port, Coastal and River Engineering||||0732
+水资源与海洋工程|Water Resources and Ocean Engineering||||0732
+灾害防治工程|Disaster Prevention Engineering|Disaster Prevention and Control Engineering|||0732
+环境监察|Environmental Inspection|Environmental Supervision|||0712
+雷电防护科学与技术|Lightning Protection|Lightning Protection Science and Technology|||0713
+核安全工程|Nuclear Safety Engineering||||0713
+化工与制药|Chemical and Pharmaceutical Engineering|Chemical Industry and Pharmacy|||0711
+资源科学与工程|Resource Science and Engineering||||0712
+交通设备信息工程|Transport Equipment Information Engineering||||0716
+交通建设与装备|Transport Construction and Equipment|Traffic Construction and Equipment|||0732
+航空器适航技术|Aircraft Certification and Airworthiness|Aircraft Airworthiness Technology|||0716
+交通信息与控制工程|Traffic Information and Control Engineering||||0714
+轻工生物技术|Industrial Biotechnology|Light Industry Biotechnology|||0711
+农产品质量与安全|Farm Product Quality and Safety|Agricultural Product Quality and Safety|||0721
+数字印刷|Digital Printing||||0211
+植物资源工程|Plant Resources Engineering||||0711
+质量与可靠性工程|Quality and Reliability Engineering||||0716
+武器系统与发射工程|Weapon Systems and Launch Engineering||||1031
+特种能源工程与烟火技术|Explosives, Propellants and Pyrotechnics|Special Energy Engineering and Pyrotechnics|L|Special energy means explosives and rocket fuel.|1031
+地面武器机动工程|Military Vehicle Engineering|Ground Weapon Mobility Engineering|||1031
+工程结构分析|Structural Analysis|Engineering Structure Analysis|||0732
+农业电气化与自动化|Farm Electrification and Automation|Agricultural Electrification and Automation|||0713
+生物系统工程|Biosystems Engineering|Biological Systems Engineering|||0811
+森林资源保护与游憩|Forest Conservation and Recreation|Forest Resource Protection and Recreation|||0522
+卫生检验|Public Health Laboratory Science|Health Inspection|||0914
+营养学|Nutrition|Nutrition Science|||0915
+医学检验|Medical Laboratory Science|Medical Laboratory Testing|||0914
+视光学|Optometry||||0914
+康复医学|Rehabilitation Medicine||||0915
+医学技术|Medical Technology||||0914
+听力学|Audiology||||0915
+医学实验学|Medical Laboratory Studies|Medical Experimental Science|||0914
+医学美容技术|Medical Beauty Technology|Medical Cosmetology Technology|||1012
+口腔修复工艺学|Dental Technology|Dental Prosthetics Technology|||0911
+中西医全科医学|General Practice in Chinese and Western Medicine|Integrated Chinese and Western General Practice|C|Family doctors trained in both systems.|0912
+应用药学|Applied Pharmacy||||0916
+房地产经营管理|Real Estate Management|Real Estate Operation and Management|||0413
+产品质量工程|Product Quality Engineering||||0413
+项目管理|Project Management||||0413
+管理科学与工程|Management Science and Engineering||||0413
+商品学|Merchandise Studies|Commodity Science|L|Quality, testing and trade of consumer goods. Not raw material trading.|0416
+信息管理与电子商务|Information Management and E-Commerce||||0416
+电子商务管理|E-Commerce Management||||0416
+连锁经营管理|Retail Chain Management|Chain Store Management|||0416
+商务策划管理|Business Planning|Business Planning Management|||0413
+公共政策学|Public Policy|Public Policy Studies|||0312
+公共管理|Public Management|Public Administration|||0413
+国防教育与管理|Defence Education and Management|National Defence Education and Management|||1031
+航运管理|Shipping Management||||1041
+公共安全管理|Public Safety Management||||1032
+体育产业管理|Sports Industry Management||||0413
+食品经济管理|Food Economics and Management|Food Economy Management|||0413

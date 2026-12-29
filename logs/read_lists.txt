@@ -1,0 +1,115 @@
+rows read: 57991
+1999 main          new or changed  1439
+1999 main          refused         197
+2000 main          new or changed  1993
+2000 main          refused         166
+2001 main          changed         16
+2001 main          new             2454
+2002 main          changed         21
+2002 main          closed          6
+2002 main          new             2346
+2006 main          closed          7
+2006 main          new or changed  2187
+2006 main          refused         434
+2007 main          closed          3
+2007 main          new or changed  1711
+2007 main          refused         428
+2008 main          closed          11
+2008 main          new or changed  1662
+2008 main          refused         412
+2009 main          new or changed  1733
+2010 main          closed          25
+2010 main          new or changed  1887
+2010 main          refused         616
+2010 main          to be inspected 9
+2011 main          closed          32
+2011 main          new or changed  1850
+2011 main          refused         401
+2011 main          to be inspected 6
+2012 main          approved        60
+2012 main          filed           2610
+2012 main          refused         258
+2013 main          approved        70
+2013 main          closed          26
+2013 main          filed           1804
+2014 main          changed         25
+2014 main          closed          67
+2014 main          new             1681
+2015 main          approved        112
+2015 main          changed         25
+2015 main          closed          118
+2015 main          filed           2113
+2016 main          approved        226
+2016 main          changed         36
+2016 main          closed          149
+2016 main          filed           1952
+2017 main          approved        206
+2017 main          changed         51
+2017 main          closed          241
+2017 main          filed           2105
+2018 main          approved        241
+2018 main          changed         40
+2018 main          closed          416
+2018 main          filed           1831
+2019 main          approved        181
+2019 main          changed         47
+2019 main          closed          367
+2019 main          filed           1672
+2020 main          approved        177
+2020 main          changed         93
+2020 main          closed          518
+2020 main          filed           2046
+2021 main          approved        188
+2021 main          changed         48
+2021 main          closed          804
+2021 main          filed           1773
+2022 main          approved        176
+2022 main          changed         62
+2022 main          closed          925
+2022 main          filed           1641
+2023 main          changed         46
+2023 main          new             1673
+2024 main          changed         157
+2024 main          new             1839
+2001 second degree new             36
+2002 second degree new             19
+2003 second degree new             43
+2003 small notice  new or changed  70
+2004 second degree new             39
+2004 small notice  new or changed  232
+2005 second degree new             21
+2005 second degree refused         30
+2005 small notice  new or changed  469
+2006 small notice  new or changed  470
+2008 small notice  new or changed  48
+2010 small notice  new             140
+2020 second degree filed           3426
+
+THINGS TO LOOK AT
+  no code: 1999__list.docx line 571: refused | 华中师范大学 | 电子商务
+  no code: 1999__list.docx line 572: refused | 华中师范大学 | 社会文化管理
+  no code: 1999__list.docx line 578: refused | 四川大学 | 信息安全工程
+  no code: 1999__list.docx line 579: refused | 西安交通大学 | 电子商务
+  dropped, no Chinese text: 1999__list.docx line 1961: 112112112
+  no code: 2000__list.docx line 369: refused | 中国农业大学 | 科技信息制作与传播
+  no code: 2000__list.docx line 377: refused | 复旦大学 | 网络传播学
+  no code: 2000__list.docx line 385: refused | 武汉大学 | 光电子信息科学与技术
+  no code: 2000__list.docx line 393: refused | 四川大学 | 信息安全工程
+  no code: 2000__list.docx line 530: refused | 天津体育学院 | 旅游体育
+  no code: 2000__list.docx line 2167: refused | 云南大学 | 禁毒
+  no code: 2000__list.docx line 2251: refused | 西安邮电学院 | 信息网络工程
+  split in two: 2001_ministry_bulletin.html line 34: ...'海师范大学、新疆师范大学\n国际经济与贸易(020102)：北京邮电大学、'
+  split in two: 2001_ministry_bulletin.html line 102: ...'0415)：吉林艺术学院\n摄影(050416)：太原理工大学、上海工程技'
+  split in two: 2001_ministry_bulletin.html line 123: ...'雄师范学院、咸阳师范学院\n资源环境与城乡规划管理(070702)：天津师'
+  split in two: 2002_ministry_bulletin.html line 160: ...'饶师范学院、新疆师范大学\n应用心理学(071502)：北京体育大学、天津'
+  skipped inside a table: 2005 footnote x1
+  skipped inside a table: 2006 footnote x4
+  skipped inside a table: 2007 footnote x1
+  skipped inside a table: 2008 footnote x1
+  skipped inside a table: 2009 footnote x1
+  skipped inside a table: 2010 footnote x2
+  skipped inside a table: 2011 footnote x1
+  skipped inside a table: 2012 footnote x2
+  skipped inside a table: 2019 footnote x1
+  skipped inside a table: 2019 page number x54
+  skipped inside a table: 2020 footnote x1

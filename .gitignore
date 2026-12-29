@@ -1,0 +1,4 @@
+__pycache__/
+# lock files that Excel, Word and LibreOffice leave next to an open file
+~$*
+.~lock.*

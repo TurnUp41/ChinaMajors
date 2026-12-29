@@ -1,0 +1,72 @@
+# our own groups, by today's code: theme|code|in or out|why
+# themes: chips, ai_data, robots_factories, new_energy, new_materials
+chips|080704|in|microelectronics
+chips|080710|in|chip design
+chips|080709|in|chip packaging
+chips|083204|in|chip science and engineering
+chips|080610|in|power semiconductors
+chips|080210|in|tiny sensors and machines made with chip technology
+chips|080719|in|flexible electronics
+chips|080421|in|materials for electronic components
+chips|080702|out|electronics: devices and circuits, the older and much wider home of chip teaching
+chips|080418|out|materials for light and displays, more photonics than chips
+chips|080705|out|photonics and optoelectronics
+chips|080701|out|general electronic engineering
+ai_data|080717|in|artificial intelligence
+ai_data|080907|in|the older name of an AI degree
+ai_data|080910|in|data science
+ai_data|071203|in|data science inside statistics
+ai_data|120108|in|business analytics
+ai_data|070104|in|mathematics for data science
+ai_data|080721|in|computer vision
+ai_data|080807|in|AI for industry
+ai_data|101011|in|AI in medicine
+ai_data|101012|in|data science in medicine
+ai_data|080901|out|general computer science
+ai_data|080905|out|internet of things: sensors and networks, only partly data
+ai_data|080916|out|virtual reality
+robots_factories|080803|in|robotics
+robots_factories|080213|in|smart manufacturing
+robots_factories|080806|in|smart equipment
+robots_factories|080807|in|AI for industry
+robots_factories|080303|in|smart sensors
+robots_factories|080217|in|3D printing
+robots_factories|080720|in|smart measuring and control
+robots_factories|083201|in|robotics of the future
+robots_factories|080919|in|industrial software
+robots_factories|080808|in|smart engineering and design
+robots_factories|081904|in|marine robots
+robots_factories|080801|out|general automation
+robots_factories|080204|out|mechatronics
+robots_factories|082108|out|unmanned systems, a defence major
+new_energy|080503|in|solar, wind, biomass
+new_energy|080504|in|energy storage
+new_energy|080506|in|hydrogen
+new_energy|080507|in|sustainable energy
+new_energy|080414|in|materials for batteries and solar cells
+new_energy|080216|in|electric cars
+new_energy|080602|in|smart grid
+new_energy|080607|in|linked networks for power, heat and gas
+new_energy|080608|in|smart energy
+new_energy|080609|in|electric drives for cars, trains, ships and aircraft
+new_energy|081706|in|bioenergy
+new_energy|070305|in|chemistry for batteries and fuels
+new_energy|080501|out|classic power plants and engines
+new_energy|081304|out|mostly coal, oil and gas chemistry
+new_energy|080805|out|nuclear power
+new_energy|083205|out|carbon neutrality: wider than energy
+new_materials|080412|in|functional materials
+new_materials|080413|in|nanomaterials
+new_materials|080414|in|materials for batteries and solar cells
+new_materials|080415|in|materials design by computer
+new_materials|080408|in|composites
+new_materials|080416|in|making parts from composites
+new_materials|080417|in|smart materials
+new_materials|080418|in|materials for light and displays
+new_materials|080419|in|biomaterials
+new_materials|080420|in|AI for materials
+new_materials|080421|in|materials for electronic components
+new_materials|080422|in|soft matter
+new_materials|080423|in|rare earths
+new_materials|080401|out|general materials science
+new_materials|080407|out|polymers, an old mass subject

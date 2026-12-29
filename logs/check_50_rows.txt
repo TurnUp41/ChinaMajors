@@ -1,0 +1,4 @@
+47 of 50 rows found with university, major and code in one line
+not found this way: 8 2002-new-2314 西北民族学院 公共事业管理: it is there, but the next major follows directly behind the university, without a line break
+scan, only by eye: 35 2019-filed-0308 河北东方学院 资产评估 (number 308, page 11)
+scan, only by eye: 36 2019-filed-0827 福建技术师范学院 环境工程 (number 827, page 24)

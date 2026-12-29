@@ -1,0 +1,9 @@
+2021: rows 2813, codes found the second way 2813
+   same place, same university, same code, same major: 2813 of 2813
+2022: rows 2804, codes found the second way 2804
+   same place, same university, same code, same major: 2804 of 2804
+2023: rows 1719, codes found the second way 1714
+   not found the second way: {'083112TK': 4, '090202': 1}
+   same place, same university, same code, same major: 1714 of 1714
+2024: rows 1996, codes found the second way 1996
+   same place, same university, same code, same major: 1996 of 1996

@@ -1,0 +1,47 @@
+96179 programmes, 10447 of them new majors
+6702 new ones have an older major of the same class next to them, 3745 have none and are left out
+
+By year
+      comparisons  universities  more_wanted  share  ratio
+year                                                      
+2020          310           209          111  0.358  1.016
+2021          509           281          195  0.383  1.017
+2022          680           326          251  0.369  1.022
+2023          883           385          281  0.318  1.029
+2024         1156           462          395  0.342  1.035
+2025         1393           498          485  0.348  1.031
+2026         1771           583          626  0.353  1.027
+
+By the years in which the major joined the national list: share that is more wanted
+year       2020  2021  2022  2023  2024  2025  2026
+wave                                               
+2012-2016  0.32  0.32  0.26  0.23  0.23  0.23  0.25
+2017-2020  0.44  0.46  0.46  0.38  0.41  0.41  0.40
+2021-2025   NaN   NaN  0.75  0.44  0.44  0.45  0.42
+
+The same, number of comparisons
+year        2020   2021   2022   2023   2024   2025    2026
+wave                                                       
+2012-2016  210.0  269.0  319.0  358.0  426.0  483.0   546.0
+2017-2020  100.0  240.0  353.0  500.0  666.0  807.0  1036.0
+2021-2025    NaN    NaN    8.0   25.0   64.0  103.0   189.0
+
+Only the 842 universities that are in all seven tables
+2020: 35.7%, 2021: 37.2%, 2022: 36.6%, 2023: 31.8%, 2024: 34.2%, 2025: 35.2%, 2026: 35.8%
+
+Only older majors with a similar number of places (two thirds to one and a half times)
+2020: 33.0%, 2021: 37.2%, 2022: 36.2%, 2023: 31.9%, 2024: 34.7%, 2025: 35.9%
+
+2026, only older majors that ask for the same school subjects
+1698 comparisons, 36.5% more wanted, without this rule 35.3%
+
+With programmes for future teachers
+2020: 35.7%, 2021: 38.8%, 2022: 37.0%, 2023: 31.8%, 2024: 34.2%, 2025: 34.7%, 2026: 35.5%
+
+As a regression: how much worse (plus) the last rank of a new major is
+  all years: +4.3% (95% range +3.4% to +5.2%), 17938 programmes, 666 universities
+  2020 to 2025: +4.3% (95% range +3.3% to +5.2%), 13345 programmes, 579 universities
+  2020 to 2025, same number of places: +4.9% (95% range +3.9% to +5.9%), 13345 programmes, 579 universities
+  joined the list 2012-2016: +8.2% (95% range +6.6% to +9.8%), 7045 programmes, 449 universities
+  joined the list 2017-2020: +2.2% (95% range +1.1% to +3.3%), 10571 programmes, 547 universities
+  joined the list 2021-2025: +1.6% (95% range -1.8% to +5.3%), 1111 programmes, 156 universities

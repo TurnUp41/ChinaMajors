@@ -1,0 +1,191 @@
+1999 new or changed   read  1439   ministry not stated   
+1999 refused          read   197   ministry not stated   
+2000 new or changed   read  1993   ministry not stated   
+2000 refused          read   166   ministry not stated   
+2001 changed          read    16   ministry not stated   
+2001 new              read  2454   ministry not stated   
+2002 changed          read    21   ministry not stated   
+2002 closed           read     6   ministry not stated   
+2002 new              read  2346   ministry not stated   
+2006 closed           read     7   ministry          7   ok
+2006 new or changed   read  2187   ministry       2187   ok
+2006 refused          read   434   ministry        434   ok
+2007 closed           read     3   ministry          3   ok
+2007 new or changed   read  1711   ministry       1711   ok
+2007 refused          read   428   ministry        428   ok
+2008 closed           read    11   ministry not stated   
+2008 new or changed   read  1662   ministry       1662   ok
+2008 refused          read   412   ministry        412   ok
+2009 new or changed   read  1733   ministry       1733   ok
+2010 closed           read    25   ministry         25   ok
+2010 new or changed   read  1887   ministry       1887   ok
+2010 refused          read   616   ministry        616   ok
+2010 to be inspected  read     9   ministry not stated   
+2011 closed           read    32   ministry         32   ok
+2011 new or changed   read  1850   ministry       1850   ok
+2011 refused          read   401   ministry        401   ok
+2011 to be inspected  read     6   ministry not stated   
+2012 approved         read    60   ministry         60   ok
+2012 filed            read  2610   ministry       2610   ok
+2012 refused          read   258   ministry        258   ok
+2013 approved         read    70   ministry not stated   
+2013 closed           read    26   ministry not stated   
+2013 filed            read  1804   ministry not stated   
+2014 changed          read    25   ministry not stated   
+2014 closed           read    67   ministry not stated   
+2014 new              read  1681   ministry not stated   
+2015 approved         read   112   ministry not stated   
+2015 changed          read    25   ministry not stated   
+2015 closed           read   118   ministry not stated   
+2015 filed            read  2113   ministry not stated   
+2016 approved         read   226   ministry not stated   
+2016 changed          read    36   ministry not stated   
+2016 closed           read   149   ministry not stated   
+2016 filed            read  1952   ministry not stated   
+2017 approved         read   206   ministry not stated   
+2017 changed          read    51   ministry not stated   
+2017 closed           read   241   ministry not stated   
+2017 filed            read  2105   ministry not stated   
+2018 approved         read   241   ministry not stated   
+2018 changed          read    40   ministry not stated   
+2018 closed           read   416   ministry not stated   
+2018 filed            read  1831   ministry not stated   
+2019 approved         read   181   ministry        181   ok
+2019 changed          read    47   ministry         47   ok
+2019 closed           read   367   ministry        367   ok
+2019 filed            read  1672   ministry       1672   ok
+2020 approved         read   177   ministry        177   ok
+2020 changed          read    93   ministry         93   ok
+2020 closed           read   518   ministry        518   ok
+2020 filed            read  2046   ministry       2046   ok
+2021 approved         read   188   ministry        188   ok
+2021 changed          read    48   ministry         48   ok
+2021 closed           read   804   ministry        804   ok
+2021 filed            read  1773   ministry       1773   ok
+2022 approved         read   176   ministry        176   ok
+2022 changed          read    62   ministry         62   ok
+2022 closed           read   925   ministry        925   ok
+2022 filed            read  1641   ministry       1641   ok
+2023 changed          read    46   ministry         46   ok
+2023 new              read  1673   ministry       1673   ok
+2024 changed          read   157   ministry        157   ok
+2024 new              read  1839   ministry       1839   ok
+
+EMPTY FIELDS (main lists)
+  authority: 2001 changed: 16, 2001 new: 2454, 2002 changed: 21, 2002 closed: 6, 2002 new: 2346
+  university: none
+  code_printed: 1999 refused: 4, 2000 refused: 7, 2006 refused: 52, 2007 refused: 49, 2008 refused: 38, 2010 refused: 75, 2011 refused: 35, 2012 refused: 91
+  major_printed: none
+  degree: 1999 new or changed: 1439, 1999 refused: 197, 2000 new or changed: 1993, 2000 refused: 166, 2001 changed: 16, 2001 new: 2454, 2002 changed: 21, 2002 closed: 6, 2002 new: 2346, 2006 closed: 7, 2006 refused: 434, 2007 closed: 3, 2007 refused: 428, 2008 closed: 11, 2008 refused: 412, 2010 closed: 25, 2010 refused: 616, 2010 to be inspected: 3, 2011 closed: 32, 2011 refused: 401
+  years: 1999 new or changed: 1439, 1999 refused: 197, 2000 new or changed: 1993, 2000 refused: 166, 2001 changed: 16, 2001 new: 2454, 2002 changed: 21, 2002 closed: 6, 2002 new: 2346
+
+CODES that are not six digits plus letters
+  2002 | new | 北京广播学院 | 050208△ | 波斯语
+  2002 | new | 云南民族学院 | 050215△ | 老挝语
+  2002 | new | 北京广播学院 | 050217△ | 马来语
+  2002 | new | 北京广播学院 | 050219△ | 僧加罗语
+  2002 | new | 北京广播学院 | 050234△ | 土耳其语
+  2006 | new or changed | 北京外国语大学 | 050210△ | 菲律宾语
+  2006 | new or changed | 中国传媒大学 | 050212△ | 印度尼西亚语
+  2006 | new or changed | 中国传媒大学 | 050213△ | 印地语
+  2006 | new or changed | 中国传媒大学 | 050232△ | 瑞典语
+  2006 | new or changed | 上海外国语大学 | 050222△ | 希伯莱语
+  2006 | new or changed | 上海外国语大学 | 050232△ | 瑞典语
+  2006 | new or changed | 天津外国语学院 | 050225△ | 斯瓦希里语
+  2006 | new or changed | 广西民族大学相思湖学院※ | 050212△ | 印度尼西亚语
+  2006 | new or changed | 云南农业大学 | 090502△ | 蚕学
+  2006 | new or changed | 西安外国语大学 | 050213△ | 印地语
+  2007 | new or changed | 青岛农业大学 | 090104△ | 茶学
+  2007 | new or changed | 广西大学 | 090502△ | 蚕学
+  2007 | new or changed | 广西民族大学 | 050217△ | 马来语
+  2007 | new or changed | 四川外语学院 | 050213△ | 印地语
+  2008 | new or changed | 武夷学院 | 090104△ | 茶学
+  2009 | new or changed | 浙江大学 | 090104△ | 茶学
+  2009 | new or changed | 河南农业大学 | 090104△ | 茶学
+  2009 | new or changed | 云南民族大学 | 050217△ | 马来语
+  2010 | new or changed | 上海外国语大学 | 050234△ | 土耳其语
+  2010 | new or changed | 哈尔滨师范大学 | 050228△ | 波兰语
+  2010 | new or changed | 广东外语外贸大学 | 050213△ | 印地语
+  2010 | new or changed | 广西师范大学 | 050212△ | 印度尼西亚语
+  2010 | new or changed | 云南民族大学 | 050212△ | 印度尼西亚语
+  2010 | new or changed | 云南民族大学 | 050213△ | 印地语
+  2011 | new or changed | 上海外国语大学 | 050213△ | 印地语
+  2011 | new or changed | 安徽农业大学经济技术学院※ | 090104△ | 茶学
+  2011 | new or changed | 贵州大学 | 090104△ | 茶学
+  2011 | new or changed | 云南师范大学 | 050216△ | 缅甸语
+  2011 | new or changed | 红河学院 | 050216△ | 缅甸语
+  2011 | new or changed | 玉溪师范学院 | 050216△ | 缅甸语
+  2011 | new or changed | 西安外国语大学 | 050208△ | 波斯语
+  2011 | new or changed | 西安外国语大学 | 050234△ | 土耳其语
+  2015 | filed | 南昌大学共青学院 | 020301k | 金融学
+  2017 | closed | 重庆邮电大学 | 120901k | 旅游管理
+  2018 | approved | 北京外国语大学 | 0502101T | 塔玛齐格特语
+  2018 | approved | 北京外国语大学 | 0502102T | 爪哇语
+  2018 | approved | 北京外国语大学 | 0502103T | 旁遮普语
+  2018 | approved | 北京语言大学 | 0502100T | 语言学
+  2018 | approved | 上海外国语大学 | 0502100T | 语言学
+  2019 | filed | 南京航空航天大学 | 0807ITT | 人工智能
+  2019 | filed | 长春大学 | 0807ITT | 人工智能
+  2019 | filed | 江苏师范大学 | 0502100T | 语言学
+  2019 | filed | 安徽财经大学 | 0807ITT | 人工智能
+  2019 | filed | 东华理工大学 | 0807ITT | 人工智能
+  2019 | filed | 江西科技师范大学 | 0807ITT | 人工智能
+  2019 | filed | 河南科技学院 | 0807ITT | 人工智能
+  2019 | filed | 河南中医药大学 | 08071IT | 医学信息工程
+  2019 | filed | 信阳师范学院 | 0807m | 人工智能
+  2019 | filed | 贵州中医药大学时珍学院 | 08071IT | 医学信息工程
+  2019 | filed | 西安外国语大学 | 0502100T | 语言学
+  2019 | approved | 上海大学 | 99J001T | 会展
+  2020 | filed | 南京理工大学 | 0502100T | 语言学
+  2023 | new | 江苏大学 | 0502100T | 语言学
+  2023 | new | 三亚学院 | 0502100T | 语言学
+  2024 | new | 北京外国语大学 | 0502104TK | 区域国别学
+  2024 | new | 临沂大学 | 0502100T | 语言学
+
+RUNNING NUMBERS: jumps inside a list
+  readable/2006__att1.docx : 1..2187, 2187 numbers, jumps []
+  readable/2006__att3.docx : 1..434, 434 numbers, jumps []
+  readable/2006__att6.docx : 1..7, 7 numbers, jumps []
+  readable/2007__att1.docx : 1..1711, 1711 numbers, jumps []
+  readable/2007__att3.docx : 1..428, 428 numbers, jumps []
+  readable/2007__att6.docx : 1..3, 3 numbers, jumps []
+  readable/2008__beijing_all.docx#table1 : 1..1662, 1662 numbers, jumps []
+  readable/2008__beijing_all.docx#table3 : 1..412, 412 numbers, jumps []
+  readable/2008__beijing_all.docx#table6 : 1..11, 11 numbers, jumps []
+  readable/2009__att1.docx : 1..1733, 1733 numbers, jumps []
+  readable/2010__att1.docx : 1..1887, 1887 numbers, jumps []
+  readable/2010__att3_refused.docx : 1..616, 616 numbers, jumps []
+  readable/2010__att6_closed.docx : 1..25, 25 numbers, jumps []
+  readable/2011__att1.docx : 1..1850, 1850 numbers, jumps []
+  readable/2011__att2_refused.docx : 1..401, 401 numbers, jumps []
+  readable/2011__att4_closed.docx : 1..32, 32 numbers, jumps []
+  readable/2012__a_filed.docx : 1..2610, 2610 numbers, jumps []
+  readable/2012__b_approved_controlled.docx : 1..53, 53 numbers, jumps []
+  readable/2012__c_approved_new.docx : 1..7, 7 numbers, jumps []
+  readable/2012__d_refused.docx : 1..258, 258 numbers, jumps []
+  pages/2019_china_education_online.html filed: 1..1672, 1672 numbers, jumps []
+  pages/2019_china_education_online.html approved: 1..181, 181 numbers, jumps []
+  pages/2019_china_education_online.html changed: 1..47, 47 numbers, jumps []
+  pages/2019_china_education_online.html closed: 1..367, 367 numbers, jumps []
+  readable/2020__list.xlsx filed: 1..2046, 2046 numbers, jumps []
+  readable/2020__list.xlsx approved: 1..177, 177 numbers, jumps [(156, 1157), (1157, 158)]
+  readable/2020__list.xlsx changed: 1..93, 93 numbers, jumps []
+  readable/2020__list.xlsx closed: 1..518, 518 numbers, jumps []
+  2021/list.pdf : 1..804, 2813 numbers, jumps [(1773, 1), (188, 1), (48, 1)]
+  2022/list.pdf : 1..925, 2804 numbers, jumps [(1641, 1), (176, 1), (62, 1)]
+  2023/list.pdf : 1..1719, 1719 numbers, jumps []
+  2024/list.pdf : 1..1996, 1996 numbers, jumps []
+  readable/2010inspect__list.docx : 1..9, 9 numbers, jumps []
+  readable/2011inspect__list.docx : 1..6, 6 numbers, jumps []
+
+LONG or ODD names
+  1999 | new or changed | 北京理工大学 | 080306W | 车辆工程(由原机械设计制造及其自动化专业调整) | 
+  1999 | refused | 北京航空航天大学 | 080306W | 车辆工程(由原机械设计制造及其自动化专业调整) | 
+  1999 | new or changed | 长春科技大学 | 080205Y | 材料科学与工程(由原无机非金属材料工程专业调整) | 
+  1999 | new or changed | 河北职业技术师范学院 | 081401 | 食品科学与工程(由原农产品储运与加工教育专业调整) | 
+  2000 | new or changed | 北京林业大学 | 080703 | 土木工程(由原农业建筑环境与能源工程专业调整) | 
+  2000 | new or changed | 上海交通大学 | 090106W | 植物科学与技术(由原农学、园艺、植物保护专业调整) | 
+  2000 | new or changed | 成都理工学院 | 080205Y | 材料科学与工程(由原无机非金属材料工程专业调整) | 
+  2000 | new or changed | 宁夏大学 | 080305Y | 机械工程及自动化(由原机械设计制造及其自动化专业调整) | 
+
+SAME LINE TWICE: 0

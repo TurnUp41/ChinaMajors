@@ -1,0 +1,106 @@
+# official fields (2 digits) and classes (4 digits) of today's catalogue: code|Chinese|English
+01|哲学|Philosophy
+02|经济学|Economics
+03|法学|Law, Politics and Society
+04|教育学|Education
+05|文学|Languages, Literature and Journalism
+06|历史学|History
+07|理学|Natural Sciences
+08|工学|Engineering
+09|农学|Agriculture
+10|医学|Medicine
+12|管理学|Management
+13|艺术学|Arts
+0101|哲学类|Philosophy
+0201|经济学类|Economics
+0202|财政学类|Public Finance
+0203|金融学类|Finance
+0204|经济与贸易类|Economics and Trade
+0301|法学类|Law
+0302|政治学类|Political Science
+0303|社会学类|Sociology
+0304|民族学类|Ethnic Studies
+0305|马克思主义理论类|Marxist Theory
+0306|公安学类|Police Studies
+0401|教育学类|Education
+0402|体育学类|Sport
+0501|中国语言文学类|Chinese Language and Literature
+0502|外国语言文学类|Foreign Languages
+0503|新闻传播学类|Journalism and Communication
+0601|历史学类|History
+0701|数学类|Mathematics
+0702|物理学类|Physics
+0703|化学类|Chemistry
+0704|天文学类|Astronomy
+0705|地理科学类|Geography
+0706|大气科学类|Atmospheric Science
+0707|海洋科学类|Marine Science
+0708|地球物理学类|Geophysics
+0709|地质学类|Geology
+0710|生物科学类|Biology
+0711|心理学类|Psychology
+0712|统计学类|Statistics
+0801|力学类|Engineering Mechanics
+0802|机械类|Mechanical Engineering
+0803|仪器类|Instruments and Measurement
+0804|材料类|Materials
+0805|能源动力类|Energy and Power
+0806|电气类|Electrical Engineering
+0807|电子信息类|Electronics and Information
+0808|自动化类|Automation
+0809|计算机类|Computer Science
+0810|土木类|Civil Engineering
+0811|水利类|Water Engineering
+0812|测绘类|Surveying and Mapping
+0813|化工与制药类|Chemical and Pharmaceutical Engineering
+0814|地质类|Geological Engineering
+0815|矿业类|Mining, Oil and Gas
+0816|纺织类|Textiles
+0817|轻工类|Light Industry
+0818|交通运输类|Transport
+0819|海洋工程类|Ships and Ocean Engineering
+0820|航空航天类|Aerospace
+0821|兵器类|Weapons
+0822|核工程类|Nuclear Engineering
+0823|农业工程类|Agricultural Engineering
+0824|林业工程类|Forest Engineering
+0825|环境科学与工程类|Environmental Science and Engineering
+0826|生物医学工程类|Biomedical Engineering
+0827|食品科学与工程类|Food Science and Engineering
+0828|建筑类|Architecture and Planning
+0829|安全科学与工程类|Safety Engineering
+0830|生物工程类|Bioengineering
+0831|公安技术类|Police Technology
+0832|交叉工程类|Interdisciplinary Engineering
+0901|植物生产类|Crops and Plants
+0902|自然保护与环境生态类|Nature Conservation and Ecology
+0903|动物生产类|Farm Animals
+0904|动物医学类|Veterinary Medicine
+0905|林学类|Forestry
+0906|水产类|Fisheries
+0907|草学类|Grassland Science
+1001|基础医学类|Basic Medicine
+1002|临床医学类|Clinical Medicine
+1003|口腔医学类|Dentistry
+1004|公共卫生与预防医学类|Public Health
+1005|中医学类|Chinese Medicine
+1006|中西医结合类|Combined Chinese and Western Medicine
+1007|药学类|Pharmacy
+1008|中药学类|Chinese Herbal Pharmacy
+1009|法医学类|Forensic Medicine
+1010|医学技术类|Medical Technology
+1011|护理学类|Nursing
+1201|管理科学与工程类|Management Science and Engineering
+1202|工商管理类|Business Administration
+1203|农业经济管理类|Agricultural Economics and Management
+1204|公共管理类|Public Administration
+1205|图书情报与档案管理类|Libraries, Information and Archives
+1206|物流管理与工程类|Logistics
+1207|工业工程类|Industrial Engineering
+1208|电子商务类|E-Commerce
+1209|旅游管理类|Tourism
+1301|艺术学理论类|Art Theory
+1302|音乐与舞蹈学类|Music and Dance
+1303|戏剧与影视学类|Theatre, Film and Television
+1304|美术学类|Fine Arts
+1305|设计学类|Design

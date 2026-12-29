@@ -1,0 +1,77 @@
+1. TOTALS PRINTED IN THE MINISTRY'S OWN NOTICES
+ok        2006 new or changed: ours 2187, theirs 2187
+ok        2006 refused: ours 434, theirs 434
+ok        2006 closed: ours 7, theirs 7
+ok        2007 new or changed: ours 1711, theirs 1711
+ok        2007 refused: ours 428, theirs 428
+ok        2007 closed: ours 3, theirs 3
+ok        2008 new or changed: ours 1662, theirs 1662
+ok        2008 refused: ours 412, theirs 412
+ok        2009 new or changed: ours 1733, theirs 1733
+ok        2010 new or changed: ours 1887, theirs 1887
+ok        2010 refused: ours 616, theirs 616
+ok        2010 closed: ours 25, theirs 25
+ok        2011 new or changed: ours 1850, theirs 1850
+ok        2011 refused: ours 401, theirs 401
+ok        2011 closed: ours 32, theirs 32
+ok        2012 new: ours 2670, theirs 2670
+ok        2012 refused: ours 258, theirs 258
+ok        2019 new: ours 1853, theirs 1853
+ok        2019 changed: ours 47, theirs 47
+ok        2019 closed: ours 367, theirs 367
+ok        2020 new: ours 2223, theirs 2223
+ok        2020 changed: ours 93, theirs 93
+ok        2020 closed: ours 518, theirs 518
+ok        2021 new: ours 1961, theirs 1961
+ok        2021 changed: ours 48, theirs 48
+ok        2021 closed: ours 804, theirs 804
+ok        2022 new: ours 1817, theirs 1817
+ok        2022 changed: ours 62, theirs 62
+ok        2022 closed: ours 925, theirs 925
+ok        2023 new: ours 1673, theirs 1673
+ok        2023 changed: ours 46, theirs 46
+ok        2024 new: ours 1839, theirs 1839
+ok        2024 changed: ours 157, theirs 157
+ok        2012 changed, no such list exists, so no rows: ours 0, theirs 0
+ok        2012 closed, no such list exists, so no rows: ours 0, theirs 0
+ok        2023 closed, no such list exists, so no rows: ours 0, theirs 0
+ok        2024 closed, no such list exists, so no rows: ours 0, theirs 0
+ok        2013 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2014 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2015 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2016 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2017 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2018 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2019 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2020 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2021 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2022 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2023 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2024 refused, no such list exists, so no rows: ours 0, theirs 0
+ok        2005 second degrees, new: ours 21, theirs 21
+ok        2005 second degrees, refused: ours 30, theirs 30
+ok        2010 July notice, strategic industries: ours 140, theirs 140
+
+2. NUMBERS FROM NEWS REPORTS (universities that got the major in that round)
+ok        2015 数据科学与大数据技术: ours 3, theirs 3
+ok        2016 数据科学与大数据技术: ours 32, theirs 32
+ok        2017 数据科学与大数据技术: ours 248, theirs 248
+ok        2017 机器人工程: ours 60, theirs 60
+ok        2018 人工智能: ours 35, theirs 35
+ok        2018 智能科学与技术: ours 96, theirs 96
+ok        2018 机器人工程: ours 101, theirs 101
+ok        2019 人工智能: ours 180, theirs 180
+ok        2019 数据科学与大数据技术: ours 138, theirs 138
+ok        majors whose first opening in our table is not the year printed in the ministry's catalogue (of 329): ours 0, theirs 0
+
+3. DOES EVERY COLUMN FIT THE OTHERS
+ok        ids that occur twice: ours 0, theirs 0
+ok        rows without Chinese name, English name, university, event or round: ours 0, theirs 0
+ok        code today not in the 2025 catalogue: ours 0, theirs 0
+ok        name of today's code differs from the catalogue: ours 0, theirs 0
+ok        class or field does not fit the code: ours 0, theirs 0
+ok        lists since 2012: same code, but another name than the catalogue: ours 0, theirs 0
+ok        lists before 2012: code and name do not belong together: ours 0, theirs 0
+ok        split majors that got one code anyway: ours 0, theirs 0
+ok        refused majors with a first year of students: ours 0, theirs 0
+ok        themes on rows without a clear code: ours 0, theirs 0

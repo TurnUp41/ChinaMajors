@@ -1,0 +1,12 @@
+# Text files get the same line ends on every computer
+*.py text eol=lf
+*.R text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+
+# Data, results and the original files are never changed by Git
+*.csv -text
+*.xlsx -text
+*.docx -text
+*.png -text
+sources/** -text linguist-vendored

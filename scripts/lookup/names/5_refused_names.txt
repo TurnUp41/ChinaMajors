@@ -1,0 +1,244 @@
+# English names, part 5: majors that universities applied for and the ministry refused. They never got a code.
+汽车电子工程|Automotive Electronics Engineering||||0716
+商务日语|Business Japanese||||0231
+城市轨道交通|Urban Rail Transport||||1041
+少年儿童组织与思想意识教育|Leadership Training for the Young Pioneers|Children's Organisations and Ideological Education|C|The Young Pioneers are the Party's organisation for schoolchildren.|0114
+文化遗产管理|Cultural Heritage Management||||0322
+空中乘务|Cabin Crew Training|Air Stewarding|||1041
+通用技术|Technology Teacher Training|General Technology|L|Technology as a school subject.|0114
+全科医学|General Practice (Family Medicine)|General Medicine|D|A first degree here. In Europe a specialisation after the medical degree.|0912
+可再生能源工程|Renewable Energy Engineering||||0713
+商务俄语|Business Russian||||0231
+嵌入式系统工程|Embedded Systems Engineering||||0714
+煤化工|Coal Chemical Engineering|Coal Chemical Industry|||0711
+物联网技术|Internet of Things Technology||||0612
+输电工程|Power Transmission Engineering||||0713
+食品生物技术教育|Food Biotechnology, Vocational Teacher Training|Food Biotechnology Education|||0114
+食品药学|Medicinal and Functional Foods|Food Pharmacy|||0721
+不动产经营管理|Real Estate Management|Real Estate Operation and Management|||0413
+保密与信息安全工程|State Secrets and Information Security Engineering|Secrecy and Information Security Engineering|C|Technology for guarding state secrets.|0612
+信息安全工程|Information Security Engineering||||0612
+公安理化检验|Forensic Physics and Chemistry|Police Physical and Chemical Testing|||1032
+功能材料与器件|Functional Materials and Devices||||0722
+医学物理学|Medical Physics||||0533
+国际采购|International Procurement|International Purchasing|||0413
+城市经济学|Urban Economics||||0311
+嵌入式系统|Embedded Systems||||0714
+微波毫米波系统与器件技术|Microwave and Millimetre-Wave Technology|Microwave and Millimetre-Wave Systems and Devices|||0714
+文件鉴定技术|Forensic Document Examination|Document Appraisal Technology|||1032
+机场工程|Airport Engineering||||0732
+机场运营管理|Airport Operations Management||||1041
+法务会计|Forensic Accounting||||0411
+流体传动与控制|Hydraulics and Pneumatics|Fluid Power Transmission and Control|||0715
+游戏设计|Game Design||||0211
+物联网管理工程|Internet of Things Management|Internet of Things Management Engineering|||0413
+社会福利|Social Welfare||||0923
+社会福祉|Social Welfare||||0923
+终身教育|Lifelong Learning|Lifelong Education|||0111
+老年工程|Technology for Older People|Engineering for the Elderly|||0914
+航空器运行控制|Flight Operations Control|Aircraft Operation Control|||1041
+计算机信息管理教育|Computer Information Management, Vocational Teacher Training|Computer Information Management Education|||0114
+轨道工程|Railway Track Engineering|Track Engineering|||0732
+输电线路工程|Power Line Engineering|Transmission Line Engineering|||0713
+铁道与城市轨道工程|Railway and Urban Rail Engineering||||0732
+防水材料与工程|Waterproofing Materials and Engineering||||0732
+陶瓷艺术与工程|Ceramic Art and Engineering||||0214
+鞋类设计|Footwear Design||||0212
+三七开发与利用|Growing and Using Sanqi (Medicinal Plant)|Sanqi Development and Use|C|Sanqi, Panax notoginseng, is a medicinal root from Yunnan.|0811
+东南亚法|Law of Southeast Asia|Southeast Asian Law|||0421
+中(蒙)西医结合医学|Combined Chinese, Mongolian and Western Medicine||C|Doctors trained in several systems.|0912
+中医健康医学|Health Care in Chinese Medicine|Chinese Medicine for Health|C|A branch of Chinese medicine.|0917
+中医美容学|Cosmetic Treatment in Chinese Medicine|Chinese Medical Cosmetology|C|A branch of Chinese medicine.|0917
+中西医美容医学|Aesthetic Medicine, Chinese and Western|Chinese and Western Aesthetic Medicine|C|Doctors trained in both systems.|0912
+临床工程学|Clinical Engineering||||0914
+临床心理学|Clinical Psychology||||0313
+云计算|Cloud Computing||||0612
+交通信号及控制|Traffic Signals and Control||||0714
+交通控制工程|Traffic Control Engineering||||0714
+交通材料科学与工程|Materials for Transport Engineering|Transport Materials Science and Engineering|||0732
+京剧表演|Peking Opera Performance||C|Traditional Chinese opera.|0215
+人民武装管理|Militia and Conscription Administration|People's Armed Forces Administration|C|Local offices that run the militia and army recruitment.|1031
+人物造型设计|Costume and Make-up Design|Character Styling Design|||0212
+企业信息化系统与工程|Enterprise Information Systems|Enterprise Informatisation Systems and Engineering|||0612
+体育信息工程|Sports Information Technology|Sports Information Engineering|||0613
+体育表演|Show Sports|Sports Performance|||1014
+体育表演艺术|Show Sports|Sports Performance Art|||1014
+信息网络工程|Information Network Engineering||||0612
+信息网络监察|Internet Policing|Information Network Supervision|||1032
+健康管理|Health Management||||0413
+光伏工程|Solar Cell (Photovoltaic) Engineering|Photovoltaic Engineering|||0713
+光伏材料科学与工程|Photovoltaic Materials Science and Engineering||||0722
+光伏材料科学与技术|Photovoltaic Materials Science and Technology||||0722
+光学材料|Optical Materials||||0722
+光电子信息科学与技术|Optoelectronic Information Science and Technology||||0714
+光电材料与器件|Optoelectronic Materials and Devices||||0714
+公共关系及广告学|Public Relations and Advertising||||0414
+公共经济管理|Public Sector Economics and Management|Public Economic Management|||0413
+公证与仲裁|Notarial Practice and Arbitration|Notarisation and Arbitration|||0421
+农业与现代生物技术|Agriculture and Modern Biotechnology||||0811
+农业信息工程|Agricultural Information Technology|Agricultural Information Engineering|||0613
+冰雪运动训练|Winter Sports Coaching|Ice and Snow Sports Training|||1014
+冶金装备与过程控制|Metallurgical Equipment and Process Control||||0715
+分子医学健康管理|Molecular Medicine and Health Management||||0912
+分析科学与检测技术|Analytical Science and Testing Technology||||0531
+创造工程与创新管理|Creativity and Innovation Management|Creation Engineering and Innovation Management|||0413
+动漫与应用日语|Anime, Manga and Applied Japanese|Animation and Applied Japanese|||0231
+动漫设计|Animation and Comic Design||||0211
+助产护理学|Midwifery and Nursing|Midwifery Nursing|||0913
+劳动法与人力资源管理|Labour Law and Human Resource Management||||0421
+化学制药|Chemical Drug Manufacturing|Chemical Pharmaceuticals|||0711
+医事法学|Medical Law||||0421
+医事法律|Medical Law||||0421
+医学动画|Medical Animation||||0211
+医学物理|Medical Physics||||0533
+历史与社会|History and Social Studies Teacher Training|History and Society|L|History and social studies as one school subject.|0114
+古典学|Classics|Classical Studies|||0232
+合成燃料工程|Synthetic Fuel Engineering||||0711
+商务代理|Commercial Agency|Business Agency|||0416
+商务汉语|Business Chinese||||0231
+商务韩国语|Business Korean||||0231
+回族医学|Hui Medicine||C|Traditional medicine of the Hui people.|0917
+国际会计|International Accounting||||0411
+国际传播|International Communication||||0321
+国际商贸俄语|Russian for International Trade|International Trade Russian|||0231
+国际导游|International Tour Guiding||||1015
+地质资源与地质工程|Geological Resources and Geological Engineering||||0724
+太极拳与太极文化|Taiji and Taiji Culture|Taijiquan and Taiji Culture|C|Traditional Chinese martial art.|1014
+太阳能光伏工程|Solar Cell (Photovoltaic) Engineering|Solar Photovoltaic Engineering|||0713
+媒体融合工程|Media Convergence Engineering||||0211
+展示设计|Exhibition Design|Display Design|||0212
+市场调查与分析|Market Research|Market Survey and Analysis|||0414
+幼儿体育教育|Physical Education for Young Children|Early Childhood Physical Education|||0112
+广告模特表演|Advertising Modelling|Advertising Model Performance|||0215
+建筑工程管理|Construction Management|Building Project Management|||0732
+建筑装饰与材料工程|Building Decoration and Materials|Building Decoration and Materials Engineering|||0732
+形象设计|Personal Styling|Image Design|L|Hair, make-up and clothing.|1012
+影视戏剧编创|Screenwriting and Playwriting|Film, Television and Theatre Writing|||0232
+微无创医学|Minimally Invasive Medicine|Minimally Invasive and Non-Invasive Medicine|||0912
+房地产开发经营与中介|Real Estate Development and Brokerage||||0413
+技术经纪|Technology Transfer|Technology Brokerage|||0413
+拍卖与典当管理|Auction and Pawnbroking Management||||0416
+教育康复|Rehabilitation for Children with Special Needs|Educational Rehabilitation|||0915
+文化创意艺术|Creative Arts|Cultural and Creative Arts|||0213
+文化遗产保护与开发|Cultural Heritage Protection and Development||||0222
+新能源发电工程|Renewable Power Generation|New Energy Power Generation Engineering|L|New energy mostly means solar, wind, biomass and hydrogen.|0713
+新闻媒介学|News Media Studies||||0321
+旅游体育|Sports Tourism|Tourism Sports|||1015
+服务管理|Service Management||||0413
+服装设计与表演|Fashion Design and Modelling|Clothing Design and Performance|||0212
+服装零售|Fashion Retail|Clothing Retail|||0416
+服饰艺术与表演|Fashion Art and Modelling|Clothing Art and Performance|||0212
+期货贸易|Futures Trading||||0412
+机场管理与工程|Airport Management and Engineering||||1041
+机械再制造工程|Remanufacturing Engineering|Machinery Remanufacturing Engineering||Used machines rebuilt to the standard of new ones.|0715
+材料表面科学与工程|Surface Engineering of Materials|Materials Surface Science and Engineering|||0722
+检验医学|Laboratory Medicine||||0914
+森林游憩与公园管理|Forest Recreation and Park Management||||0522
+概率与精算|Probability and Actuarial Science||||0542
+模具工程|Die and Mould Engineering|Mould Engineering|||0715
+民商法学|Civil and Commercial Law||||0421
+民间艺术表演|Folk Art Performance||||0215
+气象探测技术|Weather Observation Technology|Meteorological Observation Technology|||0532
+汉英双语|Chinese-English Bilingual Studies|Chinese-English Bilingualism|||0231
+油气加工工程|Oil and Gas Processing|Oil and Gas Processing Engineering|||0711
+油气田开发地质|Petroleum Geology|Geology of Oil and Gas Field Development|||0532
+法学与电子法务|Law and Legal Technology|Law and Electronic Legal Services|||0421
+注册会计师|Chartered Accountancy|Certified Public Accountant|||0411
+流体传动与控制工程|Hydraulic and Pneumatic Engineering|Fluid Power Transmission and Control Engineering|||0715
+海关法|Customs Law||||0421
+海洋和地球资源探测与开发|Exploration of Marine and Earth Resources||||0724
+海洋油气钻采与集输工程|Offshore Oil and Gas Drilling and Transport||||0724
+海洋测绘|Hydrographic Surveying|Marine Surveying and Mapping|||0532
+海洋生物工程|Marine Biotechnology|Marine Bioengineering|||0512
+涉外护理|International Nursing|Foreign-Related Nursing|||0913
+涉外旅游|International Tourism|Foreign-Related Tourism|||1015
+游艇设计与制造|Yacht Design and Building|Yacht Design and Manufacturing|||0716
+演艺工程与舞台技术|Stage Engineering|Performing Arts Engineering and Stage Technology|||0211
+烟草工程|Tobacco Engineering||||0811
+烟草科学与工程|Tobacco Science and Engineering||||0811
+玩具设计|Toy Design||||0212
+环境科学与商务|Environmental Science and Business||||0521
+现代手工艺术|Modern Crafts|Modern Handicraft Art|||0214
+现代高等文秘|Advanced Secretarial Studies|Modern Higher Secretarial Studies|||0415
+生物能源|Bioenergy||||0711
+生物能源工程|Bioenergy Engineering||||0711
+生物质能源工程|Biomass Energy Engineering||||0711
+电力系统自动化|Power System Automation||||0713
+电子商务教育|E-Commerce, Vocational Teacher Training|E-Commerce Education|||0114
+电子材料工程|Electronic Materials Engineering||||0714
+电气与电子工程|Electrical and Electronic Engineering||||0713
+电气绝缘与电缆|Electrical Insulation and Cables||||0713
+痕迹鉴定技术|Forensic Trace Analysis|Trace Identification Technology|||1032
+矫正教育|Education of Offenders|Correctional Education|||0111
+矿井通风与安全|Mine Ventilation and Safety||||0724
+矿山机电工程|Mining Machinery and Electrical Engineering|Mine Electromechanical Engineering|||0715
+矿山通风安全工程|Mine Ventilation and Safety Engineering||||0724
+社会公共安全|Public Safety|Social Public Safety|||1032
+社会文化管理|Community Culture Management|Social Culture Management|||0413
+社会管理|Community and Social Governance|Social Management|||0312
+社会舞蹈教育|Community Dance Teaching|Social Dance Education|||0114
+禁毒|Drug Law Enforcement|Drug Control|||1032
+科技信息制作与传播|Science Communication|Production and Communication of Science Information|||0321
+移动信息平台技术工程|Mobile Platform Engineering|Mobile Information Platform Technology and Engineering|||0613
+管道建设与运营|Pipeline Construction and Operation||||0724
+粮食储运工程|Grain Storage and Transport|Grain Storage and Transport Engineering|||0721
+糖业工程|Sugar Technology|Sugar Industry Engineering|||0721
+糖科学与工程|Sugar Science and Engineering||||0721
+经济、管理与法学|Economics, Management and Law||||0488
+经济动物科学与技术|Specialty Livestock Science|Economic Animal Science and Technology|L|Farmed deer, fur animals, bees and the like.|0811
+网络会计学|Internet-Based Accounting|Network Accounting|||0411
+网络传播学|Online Communication Studies|Network Communication Studies|||0321
+网络多媒体|Web Multimedia|Network Multimedia|||0211
+网络媒体设计|Online Media Design|Network Media Design|||0211
+网络新闻|Online Journalism|Network News|||0321
+网络编辑学|Online Editing|Network Editing|||0321
+老年医学|Geriatric Medicine||D|A first degree here. In Europe a specialisation after the medical degree.|0912
+职业安全与健康|Occupational Safety and Health||||1022
+能源工程|Energy Engineering||||0713
+能源环境与系统工程|Energy, Environmental and Systems Engineering||||0713
+能源经济与管理|Energy Economics and Management||||0311
+膳食营养|Diet and Nutrition||||0915
+自动控制|Automatic Control||||0714
+航空科学与技术|Aviation Science and Technology||||0716
+船舶电器与通信|Ship Electrics and Communication|Ship Electrical Appliances and Communication|||0716
+艺术商务与管理|Arts Business and Management|Art Business and Management|||0413
+艺术商务英语|English for the Art Business|Art Business English|||0231
+英语教育|English Teacher Training|English Education|||0114
+草坪管理|Turf Management|Lawn Management|||0812
+药品质量与安全|Drug Quality and Safety||||0916
+菌物科学|Fungal Science||||0511
+言语听觉康复|Speech and Hearing Rehabilitation||||0915
+警察法学|Police Law|Police Jurisprudence|||0421
+计量心理学|Psychometrics|Quantitative Psychology|||0313
+计量科学与技术|Metrology|Measurement Science and Technology||The science of exact measurement, not of the weather.|0714
+设计学|Design Studies||||0212
+证券学|Securities and Stock Markets|Securities Studies|||0412
+语言科学技术|Language Science and Technology||||0232
+调查与分析|Survey Research|Survey and Analysis|||0542
+轨道交通工程|Rail Transport Engineering|Rail Transit Engineering|||0732
+转基因技术与应用|Genetic Engineering|Transgenic Technology and Application|||0512
+边防通信|Border Guard Communications|Frontier Defence Communications|||1032
+运动休闲管理|Sport and Leisure Management||||1014
+遥感信息工程|Remote Sensing|Remote Sensing Information Engineering|||0532
+部队后勤管理|Military Logistics|Troop Logistics Management|||1031
+酿造与发酵工程|Brewing and Fermentation Engineering||||0721
+金融安全信息装备技术|Security Technology for Banks|Financial Security Information Equipment Technology|||0612
+金融管理与实务|Banking and Finance Practice|Financial Management and Practice|||0412
+铁道机车车辆|Railway Vehicles|Railway Locomotives and Rolling Stock|||0716
+陶瓷艺术设计与工程|Ceramic Art, Design and Engineering||||0214
+陶艺|Pottery and Ceramic Art|Ceramic Art|||0214
+非常规油气工程|Shale Gas and Other Unconventional Oil and Gas|Unconventional Oil and Gas Engineering|||0724
+非物质文化遗产学|Intangible Cultural Heritage Studies|||Crafts, music, customs and festivals.|0222
+音乐技术与艺术|Music Technology and Art||||0211
+风险管理|Risk Management||||0412
+食品药品安全|Food and Drug Safety||||0721
+食品药品监督管理|Food and Drug Regulation|Food and Drug Supervision and Administration|||0413
+食品营养|Food and Nutrition|Food Nutrition|||0915
+食用菌|Edible Mushrooms|Edible Fungi|||0811
+饮食营养与卫生|Diet, Nutrition and Hygiene||||0915
+马克思主义民族理论与政策|Marxist Theory and Policy on Ethnic Groups||C|The Party's theory and policy for China's minorities.|0312
+骨伤学|Bone and Joint Treatment in Chinese Medicine|Bone Injury Studies|C|A branch of Chinese medicine.|0917
+高尔夫产业管理|Golf Industry Management||||1014
+高尔夫球场与设施管理|Golf Course and Facility Management||||1014
+高尔夫管理|Golf Management||||1014
+高尔夫经济管理|Golf Business Management|Golf Economic Management|||1014

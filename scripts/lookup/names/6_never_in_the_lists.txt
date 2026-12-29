@@ -1,0 +1,86 @@
+# English names, part 6: majors that are in one of the catalogues, but that no university opened or closed in our lists.
+挪威语|Norwegian||||0231
+丹麦语|Danish||||0231
+冰岛语|Icelandic||||0231
+蜂学|Bee Science (Apiculture)|Bee Studies|||0811
+维医学|Uyghur Medicine||C|Traditional medicine of the Uyghurs.|0917
+壮医学|Zhuang Medicine||C|Traditional medicine of the Zhuang.|0917
+哈医学|Kazakh Medicine||C|Traditional medicine of the Kazakhs.|0917
+低空经济与管理|Low-Altitude Economy and Management|||Business with drones and air taxis.|0413
+资源环境审计|Environmental Auditing|Resource and Environmental Audit|||0411
+数字金融|Digital Finance||||0412
+数字贸易|Digital Trade||||0416
+森林消防|Forest Firefighting||||1032
+政治安全保卫|Political Security Policing|Political Security Protection|C|The part of the police that deals with threats to the political system.|1032
+太极拳|Taiji|Taijiquan|C|Traditional Chinese martial art.|1014
+语言科学|Language Sciences|Language Science|||0232
+法律英语|Legal English||||0231
+计算语言学|Computational Linguistics||||0232
+语言智能|Language Technology and AI|Language Intelligence|||0613
+智能计算|Intelligent Computing||||0613
+心理、脑与认知科学|Psychology, Brain and Cognitive Science||||0313
+真空工程与技术|Vacuum Engineering|Vacuum Engineering and Technology|||0715
+能源科学与工程|Energy Science and Engineering||||0713
+半导体工艺与装备|Semiconductor Manufacturing Technology|Semiconductor Processes and Equipment|||0714
+城市更新|Urban Renewal||||0731
+稀土科学与工程|Rare Earth Science and Engineering||||0722
+纤维科学与智能制造|Fibre Science and Smart Manufacturing|Fibre Science and Intelligent Manufacturing|||0723
+交通能源融合工程|Integrated Transport and Energy Engineering|Transport and Energy Integration Engineering|||0713
+海洋智能与无人技术|Unmanned and Intelligent Marine Technology|Marine Intelligence and Unmanned Technology|||0716
+农业机器人|Agricultural Robotics|Agricultural Robots|||0714
+智慧景观营造|Smart Landscape Construction||||0731
+生物制造|Biomanufacturing||||0711
+低空安全管理|Low-Altitude Safety Management|||Safety of drones and air taxis.|1041
+盐碱地科学与工程|Saline Soil Science and Engineering|Saline-Alkali Land Science and Engineering|||0811
+智慧渔业|Smart Fisheries||||0831
+核医学工程|Nuclear Medicine Engineering||||0914
+商业人工智能|AI for Business|Business Artificial Intelligence|||0413
+数字公共治理|Digital Public Governance||||0312
+数据资源与数据智能|Data Resources and Data Intelligence||||0322
+数字文旅|Digital Culture and Tourism||||1015
+乐器智造|Smart Musical Instrument Making|Intelligent Manufacturing of Musical Instruments|||0214
+艺术治疗|Art Therapy||||0915
+具身智能|Embodied AI|Embodied Intelligence||AI that acts in the real world through robots.|0714
+脑机科学与技术|Brain-Computer Interfaces|Brain-Machine Science and Technology|||0914
+工程互联网|Smart Infrastructure Engineering|Engineering Internet||Digital planning and running of large infrastructure; first offered by Tongji University.|0732
+深地科学与工程|Deep Earth Science and Engineering||||0724
+科学社会主义与国际共产主义运动|Scientific Socialism and the International Communist Movement||C|Theory and history of socialism as the Party teaches it.|0312
+初等教育|Primary School Teacher Training|Elementary Education|||0113
+塞尔维亚—克罗地亚语|Serbo-Croatian||||0231
+塞尔维亚语—克罗地亚语|Serbo-Croatian||||0231
+捷克语—斯洛伐克语|Czech and Slovak||||0231
+资源勘查与开发|Mineral, Oil and Gas Exploration|Resource Exploration and Development|||0724
+飞行器设计工程|Aircraft and Spacecraft Design|Flight Vehicle Design Engineering|||0716
+麻醉医学|Anaesthesiology|Anaesthetic Medicine|D|A first degree here. In Europe a specialisation after the medical degree.|0912
+海洋经济学|Marine Economics||||0311
+环境经济|Environmental Economics||||0311
+国际事务|International Affairs||||0312
+欧洲事务与欧洲关系|European Affairs and Relations||||0312
+东亚事务与东亚关系|East Asian Affairs and Relations||||0312
+影视教育|Film and Television Education||||0114
+高等教育管理|Higher Education Management||||0413
+特许经营管理|Franchise Management||||0416
+地球与空间科学|Earth and Space Science||||0532
+科技防卫|Defence Technology|Science and Technology Defence|||1031
+系统理论|Systems Theory||||0588
+制造工程|Manufacturing Engineering||||0715
+信息物理工程|Information Physics Engineering||||0714
+信息与通信工程|Information and Communication Engineering||||0714
+工程力学与航天航空工程|Engineering Mechanics and Aerospace Engineering||||0716
+航天运输与控制|Space Transport and Control||||0716
+林木生产教育|Forestry, Vocational Teacher Training|Forest Production Education|||0114
+特用动物教育|Specialty Livestock, Vocational Teacher Training|Special Animals Education|||0114
+水产养殖教育|Aquaculture, Vocational Teacher Training|Aquaculture Education|||0114
+农业机械教育|Agricultural Machinery, Vocational Teacher Training|Agricultural Machinery Education|||0114
+农业建筑与环境控制教育|Farm Buildings, Vocational Teacher Training|Agricultural Building and Environmental Control Education|||0114
+农产品储运与加工教育|Farm Product Processing, Vocational Teacher Training|Farm Product Storage, Transport and Processing Education|||0114
+农业经营管理教育|Farm Management, Vocational Teacher Training|Agricultural Management Education|||0114
+制浆造纸工艺教育|Papermaking, Vocational Teacher Training|Pulp and Paper Technology Education|||0114
+印刷工艺教育|Printing, Vocational Teacher Training|Printing Technology Education|||0114
+橡塑制品成型工艺教育|Rubber and Plastics Processing, Vocational Teacher Training|Rubber and Plastics Moulding Education|||0114
+食品工艺教育|Food Technology, Vocational Teacher Training|Food Technology Education|||0114
+纺织工艺教育|Textile Technology, Vocational Teacher Training|Textile Technology Education|||0114
+染整工艺教育|Dyeing and Finishing, Vocational Teacher Training|Dyeing and Finishing Technology Education|||0114
+化工工艺教育|Chemical Technology, Vocational Teacher Training|Chemical Technology Education|||0114
+化工分析与检测技术教育|Chemical Analysis, Vocational Teacher Training|Chemical Analysis and Testing Education|||0114
+建筑材料工程教育|Building Materials, Vocational Teacher Training|Building Materials Engineering Education|||0114

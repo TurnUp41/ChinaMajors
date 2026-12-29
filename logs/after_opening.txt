@@ -1,0 +1,38 @@
+Number of programmes per autumn: {2020: 93, 2021: 143, 2022: 142, 2023: 126, 2024: 151, 2025: 206}
+
+Share that is more wanted than the older neighbours, by age in years
+age                0     1     2     3     4     5     6
+first_students                                          
+2020            0.39  0.53  0.55  0.48  0.45  0.47  0.45
+2021            0.27  0.28  0.29  0.36  0.36  0.34   NaN
+2022            0.33  0.37  0.36  0.40  0.41   NaN   NaN
+2023            0.23  0.41  0.37  0.37   NaN   NaN   NaN
+2024            0.32  0.35  0.32   NaN   NaN   NaN   NaN
+2025            0.32  0.39   NaN   NaN   NaN   NaN   NaN
+
+Average distance to the neighbours (0.03 = rank 3 percent worse)
+age                 0      1      2      3      4      5      6
+first_students                                                 
+2020           -0.016 -0.036 -0.037 -0.021 -0.018 -0.012 -0.007
+2021            0.052  0.048  0.048  0.052  0.048  0.043    NaN
+2022            0.048  0.039  0.044  0.041  0.027    NaN    NaN
+2023            0.076  0.039  0.049  0.041    NaN    NaN    NaN
+2024            0.051  0.046  0.045    NaN    NaN    NaN    NaN
+2025            0.035  0.027    NaN    NaN    NaN    NaN    NaN
+
+First year only: more wanted than the older neighbours
+  2020: major new in the country 35% of 99, older major 35% of 68
+  2021: major new in the country 36% of 163, older major 22% of 63
+  2022: major new in the country 35% of 134, older major 24% of 71
+  2023: major new in the country 24% of 118, older major 32% of 74
+  2024: major new in the country 37% of 139, older major 35% of 60
+  2025: major new in the country 33% of 157, older major 32% of 73
+
+Openings that can be seen in the table of their first year
+  2020: 1850 openings, 1660 at universities that take students from Shandong, 311 printed as an ordinary programme
+  2021: 1949 openings, 1766 at universities that take students from Shandong, 383 printed as an ordinary programme
+  2022: 1719 openings, 1535 at universities that take students from Shandong, 383 printed as an ordinary programme
+  2023: 1688 openings, 1506 at universities that take students from Shandong, 380 printed as an ordinary programme
+  2024: 1495 openings, 1324 at universities that take students from Shandong, 389 printed as an ordinary programme
+  2025: 1659 openings, 1457 at universities that take students from Shandong, 476 printed as an ordinary programme
+  all years: 10360 openings, 9248 at universities that take students from Shandong, 2322 printed as an ordinary programme

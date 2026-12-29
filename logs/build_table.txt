@@ -1,0 +1,13 @@
+rows read 57991, three-year college programmes left out 86 {('2003', 'small notice', 'new or changed'): 7, ('2004', 'small notice', 'new or changed'): 22, ('2005', 'small notice', 'new or changed'): 11, ('2006', 'small notice', 'new or changed'): 43, ('2010', 'main', 'to be inspected'): 3}, rows in the table 57906
+printed code 070201 belongs to 物理学, name used instead: 1999 抚顺石油学院 信息与计算科学
+two universities printed without a separator, now two rows: 2001 财政学
+misread code on the news portal, the ministry's scan has 080717T: 2019 南京航空航天大学 人工智能 0807ITT
+misread code on the news portal, the ministry's scan has 080717T: 2019 长春大学 人工智能 0807ITT
+misread code on the news portal, the ministry's scan has 080717T: 2019 安徽财经大学 人工智能 0807ITT
+misread code on the news portal, the ministry's scan has 080717T: 2019 东华理工大学 人工智能 0807ITT
+misread code on the news portal, the ministry's scan has 080717T: 2019 江西科技师范大学 人工智能 0807ITT
+misread code on the news portal, the ministry's scan has 080717T: 2019 河南科技学院 人工智能 0807ITT
+misread code on the news portal, the ministry's scan has 080711T: 2019 河南中医药大学 医学信息工程 08071IT
+misread code on the news portal, the ministry's scan has 080717T: 2019 信阳师范学院 人工智能 0807m
+misread code on the news portal, the ministry's scan has 080711T: 2019 贵州中医药大学时珍学院 医学信息工程 08071IT
+printed code 080611 belongs to 软件工程, name used instead: 2001 清华大学 计算机软件

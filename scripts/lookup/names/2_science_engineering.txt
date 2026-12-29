@@ -1,0 +1,372 @@
+# English names, part 2: science and engineering. File 1 explains the marks.
+# Chinese name|Western name|word-for-word name if different|mark|note|UNESCO field if it is not the one after @
+@0541
+数学与应用数学|Mathematics|Mathematics and Applied Mathematics||At teacher universities it often trains maths teachers.|
+信息与计算科学|Computational Mathematics|Information and Computing Science|L|A mathematics degree: numerical methods and algorithms. Not computer science.|
+数理基础科学|Mathematics and Physics|Mathematical and Physical Sciences|||
+数据计算及应用|Mathematics for Data Science|Data Computing and Applications|||
+@0533
+物理学|Physics||||
+应用物理学|Applied Physics||||
+核物理|Nuclear Physics||||
+声学|Acoustics||||
+系统科学与工程|Systems Science and Engineering||||0588
+量子信息科学|Quantum Information Science||||
+天文学|Astronomy||||
+@0531
+化学|Chemistry||||
+应用化学|Applied Chemistry||||
+化学生物学|Chemical Biology||||
+分子科学与工程|Molecular Science and Engineering||||
+能源化学|Chemistry for Energy|Energy Chemistry||Batteries, fuels and catalysts.|
+化学测量学与技术|Analytical Chemistry|Chemical Measurement Science and Technology|||
+资源化学|Chemistry of Natural Resources|Resource Chemistry|||
+@0532
+地理科学|Geography|Geographical Science||Often trains geography teachers.|
+自然地理与资源环境|Physical Geography|Physical Geography and Resource Environment|||
+人文地理与城乡规划|Human Geography and Spatial Planning|Human Geography and Urban-Rural Planning|||0731
+地理信息科学|Geographic Information Science (GIS)||||
+大气科学|Atmospheric Science and Meteorology|Atmospheric Science|||
+应用气象学|Applied Meteorology||||
+气象技术与工程|Meteorological Technology and Engineering||||
+地球系统科学|Earth System Science||||
+海洋科学|Oceanography|Marine Science|||
+海洋技术|Marine Technology||||
+海洋资源与环境|Marine Resources and Environment||||
+军事海洋学|Military Oceanography||||
+海洋科学与技术|Marine Science and Technology||||
+地球物理学|Geophysics||||
+空间科学与技术|Space Science and Technology||||0533
+防灾减灾科学与工程|Disaster Prevention and Mitigation||||
+行星科学|Planetary Science||||0533
+地质学|Geology||||
+地球化学|Geochemistry||||
+地球信息科学与技术|Geoinformation Science and Technology||||
+古生物学|Palaeontology||||
+@0511
+生物科学|Biology|Biological Science||At teacher universities it often trains biology teachers.|
+生物技术|Biotechnology||||0512
+生物信息学|Bioinformatics||||
+生态学|Ecology||||0521
+整合科学|Integrated Science|||Physics, chemistry and biology taught as one subject.|0588
+神经科学|Neuroscience||||
+@0313
+心理学|Psychology||||
+应用心理学|Applied Psychology||||
+@0542
+统计学|Statistics||||
+应用统计学|Applied Statistics||||
+数据科学|Data Science (Statistics)|Data Science||A science degree in the statistics class.|
+生物统计学|Biostatistics||||
+@0715
+理论与应用力学|Theoretical and Applied Mechanics||||0533
+工程力学|Engineering Mechanics||||
+机械工程|Mechanical Engineering||||
+机械设计制造及其自动化|Mechanical Engineering (Design and Manufacturing)|Mechanical Design, Manufacturing and Automation||The standard mechanical engineering degree in China.|
+材料成型及控制工程|Metal Forming, Casting and Welding Engineering|Material Forming and Control Engineering|L|A manufacturing subject. Not materials science.|
+机械电子工程|Mechatronics|Mechanical and Electronic Engineering|||0714
+工业设计|Industrial Design||||0212
+过程装备与控制工程|Chemical Plant and Equipment Engineering|Process Equipment and Control Engineering|L|Pressure vessels, pumps and pipes for the chemical industry.|
+车辆工程|Automotive Engineering|Vehicle Engineering|||0716
+汽车服务工程|Automotive Service Engineering|||Repair, spare parts, sales and insurance of cars.|0716
+机械工艺技术|Machining and Production Technology|Mechanical Process Technology||Often trains teachers for vocational schools.|
+微机电系统工程|Microsystems Engineering (MEMS)|Microelectromechanical Systems Engineering|||0714
+机电技术教育|Mechatronics, Vocational Teacher Training|Mechanical and Electrical Technology Education|||0114
+汽车维修工程教育|Car Repair, Vocational Teacher Training|Automotive Maintenance Engineering Education|||0114
+智能制造工程|Smart Manufacturing|Intelligent Manufacturing Engineering||What Germany calls Industrie 4.0.|0714
+智能车辆工程|Intelligent Vehicle Engineering|||Self-driving and connected cars.|0716
+仿生科学与工程|Bionics|Bionic Science and Engineering|||
+新能源汽车工程|Electric Vehicle Engineering|New Energy Vehicle Engineering|L|New energy vehicles are battery, plug-in hybrid and fuel cell cars.|0716
+增材制造工程|Additive Manufacturing (3D Printing)|Additive Manufacturing Engineering|||
+智能交互设计|Interaction Design|Intelligent Interaction Design|||0212
+应急装备技术与工程|Emergency Equipment Engineering|Emergency Equipment Technology and Engineering|||
+农林智能装备工程|Smart Farm and Forestry Machinery|Agricultural and Forestry Intelligent Equipment Engineering|||0716
+@0714
+测控技术与仪器|Measurement, Control and Instrumentation Engineering|Measurement and Control Technology and Instruments|||
+精密仪器|Precision Instruments||||
+智能感知工程|Smart Sensor Engineering|Intelligent Perception Engineering|||
+@0722
+材料科学与工程|Materials Science and Engineering||||
+材料物理|Materials Physics||||
+材料化学|Materials Chemistry||||
+冶金工程|Metallurgical Engineering||||0715
+金属材料工程|Metallic Materials Engineering||||0715
+无机非金属材料工程|Ceramics, Glass and Cement Engineering|Inorganic Non-Metallic Materials Engineering|||
+高分子材料与工程|Polymer Engineering|Polymer Materials and Engineering|||
+复合材料与工程|Composite Materials Engineering||||
+粉体材料科学与工程|Powder Materials and Powder Metallurgy|Powder Materials Science and Engineering|||0715
+宝石及材料工艺学|Gemmology and Materials Technology||||
+焊接技术与工程|Welding Engineering|Welding Technology and Engineering|||0715
+功能材料|Functional Materials||||
+纳米材料与技术|Nanomaterials and Nanotechnology||||
+新能源材料与器件|Battery and Solar Cell Materials|New Energy Materials and Devices|L|Materials for batteries, solar cells and fuel cells.|
+材料设计科学与工程|Materials Design|Materials Design Science and Engineering||New materials found with computer models.|
+复合材料成型工程|Composite Materials Manufacturing|Composite Materials Forming Engineering|||
+智能材料与结构|Smart Materials and Structures||||
+光电信息材料与器件|Optoelectronic Materials and Devices||||
+生物材料|Biomaterials||||
+材料智能技术|Intelligent Materials Technology|||AI and data methods for materials.|
+电子信息材料|Electronic Materials|Electronic Information Materials|||
+软物质科学与工程|Soft Matter Science and Engineering||||
+稀土材料科学与工程|Rare Earth Materials Science and Engineering||||
+@0713
+能源与动力工程|Thermal and Power Engineering|Energy and Power Engineering||Power plants, engines, turbines and cooling.|
+能源与环境系统工程|Energy and Environmental Systems Engineering||||
+新能源科学与工程|Renewable Energy Engineering|New Energy Science and Engineering|L|New energy mostly means solar, wind, biomass and hydrogen.|
+储能科学与工程|Energy Storage Engineering|Energy Storage Science and Engineering|||
+能源服务工程|Energy Services Engineering||||
+氢能科学与工程|Hydrogen Energy Engineering|Hydrogen Energy Science and Engineering|||
+可持续能源|Sustainable Energy||||
+电气工程及其自动化|Electrical Engineering|Electrical Engineering and Its Automation||Power grids, machines and their control.|
+智能电网信息工程|Smart Grid Engineering|Smart Grid Information Engineering|||
+光源与照明|Lighting Engineering|Light Sources and Lighting|||
+电气工程与智能控制|Electrical Engineering and Smart Control|Electrical Engineering and Intelligent Control|||
+电机电器智能化|Smart Electrical Machines|Intelligent Electrical Machines and Appliances|||
+电缆工程|Cable Engineering||||
+能源互联网工程|Smart Energy Networks|Energy Internet Engineering|L|Links power, heat, gas and storage in one network. Not about the internet.|
+智慧能源工程|Smart Energy Engineering||||
+电动载运工程|Electric Transport Engineering|Electric Carrier Engineering||Electric drives for cars, trains, ships and aircraft.|0716
+大功率半导体科学与工程|Power Semiconductor Engineering|High-Power Semiconductor Science and Engineering|||0714
+@0714
+电子信息工程|Electronic Engineering|Electronic Information Engineering|||
+电子科学与技术|Electronics (Devices and Circuits)|Electronic Science and Technology|||
+通信工程|Telecommunications Engineering|Communication Engineering|||
+微电子科学与工程|Microelectronics|Microelectronics Science and Engineering|||
+光电信息科学与工程|Photonics and Optoelectronics|Optoelectronic Information Science and Engineering|||
+信息工程|Information and Communication Engineering|Information Engineering|L|Signals and communication systems. More electronics than software.|
+广播电视工程|Broadcast Engineering|Radio and Television Engineering|||
+水声工程|Underwater Acoustics Engineering|||Sonar and communication under water.|
+电子封装技术|Chip Packaging Technology|Electronic Packaging Technology|L|Packaging of chips. Not packaging of goods.|
+集成电路设计与集成系统|Chip Design|Integrated Circuit Design and Integrated Systems|||
+医学信息工程|Medical Informatics|Medical Information Engineering|||0613
+电磁场与无线技术|Electromagnetics and Wireless Technology|Electromagnetic Fields and Wireless Technology|||
+电波传播与天线|Radio Waves and Antennas|Radio Wave Propagation and Antennas|||
+电子信息科学与技术|Electronics and Information Technology|Electronic Information Science and Technology|||
+电信工程及管理|Telecommunications Engineering and Management||||
+应用电子技术教育|Applied Electronics, Vocational Teacher Training|Applied Electronic Technology Education|||0114
+人工智能|Artificial Intelligence||||0613
+海洋信息工程|Marine Information Engineering||||
+柔性电子学|Flexible Electronics||||
+智能测控工程|Smart Measurement and Control Engineering|Intelligent Measurement and Control Engineering|||
+智能视觉工程|Computer Vision Engineering|Intelligent Vision Engineering|||
+智能视听工程|Smart Audio and Video Engineering|Intelligent Audio-Visual Engineering|||
+自动化|Automation and Control Engineering|Automation|||
+轨道交通信号与控制|Railway Signalling and Control|Rail Transit Signal and Control|||
+机器人工程|Robotics|Robotics Engineering|||
+邮政工程|Postal and Parcel Engineering|Postal Engineering|||
+核电技术与控制工程|Nuclear Power Technology and Control||||0713
+智能装备与系统|Smart Equipment and Systems|Intelligent Equipment and Systems|||
+工业智能|Industrial AI|Industrial Intelligence|||
+智能工程与创意设计|Smart Engineering and Creative Design|Intelligent Engineering and Creative Design|||
+@0613
+计算机科学与技术|Computer Science|Computer Science and Technology|||
+软件工程|Software Engineering||||
+网络工程|Computer Network Engineering|Network Engineering|||0612
+信息安全|Information Security||||0612
+物联网工程|Internet of Things Engineering||||0612
+数字媒体技术|Digital Media Technology||||0211
+智能科学与技术|Intelligent Systems|Intelligence Science and Technology|L|The older name of an AI degree. Nothing to do with secret services.|
+空间信息与数字技术|Geospatial Information Technology|Spatial Information and Digital Technology|||
+电子与计算机工程|Electronic and Computer Engineering||||0714
+数据科学与大数据技术|Data Science (Computing)|Data Science and Big Data Technology||In the computer science class.|
+网络空间安全|Cybersecurity|Cyberspace Security|||0612
+新媒体技术|New Media Technology||||0211
+电影制作|Film Production Technology|Film Production|||0211
+保密技术|Protection of Classified Information|Secrecy Technology|C|Technology for guarding state secrets.|0612
+服务科学与工程|Service Science and Engineering||||
+虚拟现实技术|Virtual Reality Technology||||
+区块链工程|Blockchain Engineering||||
+密码科学与技术|Cryptography|Cryptographic Science and Technology|||
+工业软件|Industrial Software||||
+@0732
+土木工程|Civil Engineering||||
+建筑环境与能源应用工程|Building Services Engineering|Building Environment and Energy Engineering|L|Heating, ventilation and cooling of buildings, in German Gebäudetechnik.|0713
+给排水科学与工程|Water Supply and Wastewater Engineering|Water Supply and Drainage Science and Engineering|||
+建筑电气与智能化|Building Electrical and Smart Systems|Building Electricity and Intelligence|||
+城市地下空间工程|Underground Construction Engineering|Urban Underground Space Engineering|||
+道路桥梁与渡河工程|Road and Bridge Engineering|Road, Bridge and River-Crossing Engineering|||
+铁道工程|Railway Engineering||||
+智能建造|Smart Construction|Intelligent Construction|||
+土木、水利与海洋工程|Civil, Hydraulic and Ocean Engineering||||
+土木、水利与交通工程|Civil, Hydraulic and Transport Engineering||||
+城市水系统工程|Urban Water Systems Engineering||||
+智能建造与智慧交通|Smart Construction and Smart Transport|Intelligent Construction and Smart Transport|||
+工程软件|Engineering Software||||0613
+水利水电工程|Hydraulic and Hydropower Engineering|Water Conservancy and Hydropower Engineering||Dams, canals and water power.|
+水文与水资源工程|Hydrology and Water Resources Engineering||||
+港口航道与海岸工程|Port, Waterway and Coastal Engineering|Harbour, Waterway and Coastal Engineering|||
+水务工程|Urban Water Management|Water Affairs Engineering|||
+水利科学与工程|Hydraulic Engineering|Water Conservancy Science and Engineering|||
+智慧水利|Smart Water Management|Smart Water Conservancy|||
+@0532
+测绘工程|Surveying and Geomatics|Surveying and Mapping Engineering|||0731
+遥感科学与技术|Remote Sensing|Remote Sensing Science and Technology|||
+导航工程|Satellite Navigation Engineering|Navigation Engineering|L|Satellite positioning such as BeiDou and GPS. Steering ships is 航海技术.|
+地理国情监测|Monitoring of Land and Territory|National Geographic Conditions Monitoring|||
+地理空间信息工程|Geospatial Information Engineering||||
+时空信息工程|Spatiotemporal Information Engineering||||
+@0711
+化学工程与工艺|Chemical Engineering|Chemical Engineering and Technology|||
+制药工程|Pharmaceutical Engineering||||
+资源循环科学与工程|Recycling and Circular Economy Engineering|Resource Recycling Science and Engineering|||0712
+能源化学工程|Fuel and Energy Chemical Engineering|Energy Chemical Engineering||Coal, oil and gas turned into fuels and chemicals.|
+化学工程与工业生物工程|Chemical and Industrial Bioengineering|Chemical Engineering and Industrial Bioengineering|||
+化工安全工程|Chemical Safety Engineering||||1022
+涂料工程|Paint and Coatings Engineering|Coatings Engineering|||
+精细化工|Fine Chemicals|Fine Chemical Engineering|||
+智能分子工程|AI-Aided Molecular Engineering|Intelligent Molecular Engineering|||
+@0724
+地质工程|Geological Engineering||||0732
+勘查技术与工程|Exploration Geophysics and Drilling|Exploration Technology and Engineering|||
+资源勘查工程|Mineral, Oil and Gas Exploration|Resource Exploration Engineering|||
+地下水科学与工程|Groundwater Engineering|Groundwater Science and Engineering|||0532
+旅游地学与规划工程|Geotourism Planning|Tourism Geoscience and Planning Engineering|||1015
+智能地球探测|Smart Earth Exploration|Intelligent Earth Exploration|||
+资源环境大数据工程|Big Data for Resources and Environment|Resource and Environment Big Data Engineering|||
+采矿工程|Mining Engineering||||
+石油工程|Petroleum Engineering||||
+矿物加工工程|Mineral Processing||||
+油气储运工程|Oil and Gas Transport and Storage|Oil and Gas Storage and Transportation Engineering|||
+矿物资源工程|Mineral Resources Engineering||||
+海洋油气工程|Offshore Oil and Gas Engineering||||
+智能采矿工程|Smart Mining|Intelligent Mining Engineering|||
+碳储科学与工程|Carbon Storage Engineering|Carbon Storage Science and Engineering|||
+@0723
+纺织工程|Textile Engineering||||
+服装设计与工程|Clothing Design and Engineering||||
+非织造材料与工程|Nonwoven Materials Engineering|||Fabrics made without weaving, such as for masks and filters.|
+服装设计与工艺教育|Clothing Design, Vocational Teacher Training|Clothing Design and Technology Education|||0114
+丝绸设计与工程|Silk Design and Engineering||||
+@0722
+轻化工程|Paper, Leather and Dyeing Technology|Light Chemical Engineering|L|Chemistry for paper, leather and textiles.|
+包装工程|Packaging Engineering||||
+印刷工程|Printing Engineering||||0211
+香料香精技术与工程|Flavour and Fragrance Technology|Flavour and Fragrance Technology and Engineering|||0711
+化妆品技术与工程|Cosmetics Technology|Cosmetics Technology and Engineering|||0711
+生物质能源与材料|Bioenergy and Biobased Materials|Biomass Energy and Materials|||0711
+生物质技术与工程|Biomass Technology|Biomass Technology and Engineering|||0711
+@1041
+交通运输|Transport Planning and Operations|Transportation|||
+交通工程|Traffic Engineering||||0732
+航海技术|Nautical Science|Navigation Technology||Trains ship's officers.|
+轮机工程|Marine Engineering|Turbine Engineering|L|Trains ship's engineers. Literally ship machinery.|0716
+飞行技术|Pilot Training|Flight Technology|||
+交通设备与控制工程|Transport Equipment and Control Engineering||||0716
+救助与打捞工程|Maritime Rescue and Salvage|Rescue and Salvage Engineering|||
+船舶电子电气工程|Marine Electrical Engineering|Marine Electronic and Electrical Engineering|||0716
+轨道交通电气与控制|Railway Electrical and Control Engineering|Rail Transit Electricity and Control|||0713
+邮轮工程与管理|Cruise Ship Engineering and Management||||0716
+智慧交通|Smart Transport||||
+智能运输工程|Intelligent Transport Engineering||||
+@0716
+船舶与海洋工程|Naval Architecture and Ocean Engineering||||
+海洋工程与技术|Ocean Engineering|Ocean Engineering and Technology|||0732
+海洋资源开发技术|Marine Resources Technology|Marine Resource Development Technology|||0724
+海洋机器人|Marine Robotics|Marine Robots|||0714
+智慧海洋技术|Smart Ocean Technology||||0714
+智能海洋装备|Smart Marine Equipment|Intelligent Marine Equipment|||
+航空航天工程|Aerospace Engineering||||
+飞行器设计与工程|Aircraft and Spacecraft Design|Flight Vehicle Design and Engineering|||
+飞行器制造工程|Aircraft and Spacecraft Manufacturing|Flight Vehicle Manufacturing Engineering|||
+飞行器动力工程|Aerospace Propulsion (Aircraft and Rocket Engines)|Flight Vehicle Propulsion Engineering|||
+飞行器环境与生命保障工程|Aerospace Life Support Engineering|Flight Vehicle Environment and Life Support Engineering|||
+飞行器质量与可靠性|Aerospace Quality and Reliability|Flight Vehicle Quality and Reliability|||
+飞行器适航技术|Aircraft Certification and Airworthiness|Flight Vehicle Airworthiness Technology|||
+飞行器控制与信息工程|Flight Control and Avionics|Flight Vehicle Control and Information Engineering|||
+无人驾驶航空器系统工程|Drone Systems Engineering|Unmanned Aircraft Systems Engineering|||
+智能飞行器技术|Intelligent Aircraft Technology||||
+空天智能电推进技术|Electric Propulsion for Aircraft and Spacecraft|Aerospace Intelligent Electric Propulsion Technology|||
+飞行器运维工程|Aircraft Maintenance|Flight Vehicle Operation and Maintenance Engineering|||
+@1031
+武器系统与工程|Weapon Systems Engineering|Weapon Systems and Engineering|||
+武器发射工程|Weapon Launch Engineering||||
+探测制导与控制技术|Detection, Guidance and Control Technology||||
+弹药工程与爆炸技术|Ammunition and Explosives Engineering|Ammunition Engineering and Explosion Technology|||
+特种能源技术与工程|Explosives and Propellants|Special Energy Technology and Engineering|L|Special energy means explosives and rocket fuel.|
+装甲车辆工程|Armoured Vehicle Engineering||||
+信息对抗技术|Electronic Warfare|Information Countermeasure Technology|L|Jamming and protecting military signals.|
+智能无人系统技术|Autonomous Unmanned Systems|Intelligent Unmanned Systems Technology|||
+@0713
+核工程与核技术|Nuclear Engineering|Nuclear Engineering and Technology|||
+辐射防护与核安全|Radiation Protection and Nuclear Safety||||
+工程物理|Engineering Physics||D|In China mostly nuclear engineering. In Europe physics for engineers in general.|
+核化工与核燃料工程|Nuclear Chemical and Fuel Engineering|Nuclear Chemical Engineering and Nuclear Fuel Engineering|||
+@0811
+农业工程|Agricultural Engineering||||
+农业机械化及其自动化|Agricultural Machinery Engineering|Agricultural Mechanisation and Its Automation|||0716
+农业电气化|Rural and Farm Electrification|Agricultural Electrification|||0713
+农业建筑环境与能源工程|Farm Building and Greenhouse Engineering|Agricultural Building Environment and Energy Engineering|||0732
+农业水利工程|Irrigation and Drainage Engineering|Agricultural Water Conservancy Engineering|||0732
+土地整治工程|Land Improvement Engineering|Land Consolidation Engineering|||0732
+农业智能装备工程|Smart Farm Equipment|Agricultural Intelligent Equipment Engineering|||0716
+森林工程|Forest Engineering||||0821
+木材科学与工程|Wood Science and Engineering||||0722
+林产化工|Chemistry of Forest Products|Chemical Processing of Forest Products|||0711
+家具设计与工程|Furniture Design and Engineering||||0722
+木结构建筑与材料|Timber Construction|Wood Structure Buildings and Materials|||0732
+@0712
+环境科学与工程|Environmental Science and Engineering||||
+环境工程|Environmental Engineering||||
+环境科学|Environmental Science||||0521
+环境生态工程|Ecological Engineering|Environmental and Ecological Engineering|||
+环保设备工程|Environmental Protection Equipment|Environmental Protection Equipment Engineering|||
+资源环境科学|Natural Resources and Environmental Science|Resource and Environmental Science|||0521
+水质科学与技术|Water Quality Science and Technology||||
+@0914
+生物医学工程|Biomedical Engineering||||
+假肢矫形工程|Prosthetics and Orthotics|Prosthetic and Orthotic Engineering|||
+临床工程技术|Clinical Engineering|Clinical Engineering Technology|||
+康复工程|Rehabilitation Engineering||||
+健康科学与技术|Health Science and Technology||||
+@0721
+食品科学与工程|Food Science and Engineering||||
+食品质量与安全|Food Quality and Safety||||
+粮食工程|Grain Processing|Grain Engineering|||
+乳品工程|Dairy Technology|Dairy Engineering|||
+酿酒工程|Brewing, Winemaking and Distilling|Liquor-Making Engineering|||
+葡萄与葡萄酒工程|Viticulture and Oenology|Grape and Wine Engineering|||
+食品营养与检验教育|Food Testing and Nutrition, Vocational Teacher Training|Food Nutrition and Inspection Education|||0114
+烹饪与营养教育|Culinary Arts and Nutrition, Vocational Teacher Training|Cooking and Nutrition Education|||0114
+食品安全与检测|Food Safety and Testing||||
+食品营养与健康|Food, Nutrition and Health|Food Nutrition and Health|||
+食用菌科学与工程|Edible Mushroom Science|Edible Fungi Science and Engineering|||0811
+白酒酿造工程|Baijiu Distilling|Baijiu Brewing Engineering|C|Baijiu is Chinese grain spirit.|
+咖啡科学与工程|Coffee Science and Engineering||||
+@0731
+建筑学|Architecture||||
+城乡规划|Urban and Regional Planning|Urban and Rural Planning|||
+风景园林|Landscape Architecture||||
+历史建筑保护工程|Architectural Heritage Conservation|Historic Building Protection Engineering|||
+人居环境科学与技术|Built Environment|Human Settlement Environment Science and Technology|||
+城市设计|Urban Design||||
+智慧建筑与建造|Smart Building and Construction||||
+@1022
+安全工程|Occupational and Industrial Safety Engineering|Safety Engineering||Mines, factories and building sites. Not data security.|
+应急技术与管理|Emergency Technology and Management||||1032
+职业卫生工程|Occupational Hygiene|Occupational Health Engineering|||
+安全生产监管|Workplace Safety Inspection|Work Safety Supervision|||
+智慧应急|Smart Emergency Management|Smart Emergency Response|||1032
+@0711
+生物工程|Bioprocess Engineering|Bioengineering|L|Fermentation and bioreactors. In the West bioengineering often means medical technology.|
+生物制药|Biopharmaceuticals|Biopharmacy|||0916
+合成生物学|Synthetic Biology||||0512
+@1032
+刑事科学技术|Forensic Science|Criminal Science and Technology|||
+消防工程|Fire Protection Engineering|Fire Engineering|||
+交通管理工程|Traffic Police Engineering|Traffic Management Engineering|||
+安全防范工程|Security Systems Engineering|Security and Protection Engineering|||
+公安视听技术|Forensic Audio and Video Technology|Public Security Audio-Visual Technology|||
+抢险救援指挥与技术|Rescue Command and Technology||||
+火灾勘查|Fire Investigation||||
+网络安全与执法|Cybercrime Policing|Cyber Security and Law Enforcement|||
+核生化消防|Nuclear, Biological and Chemical Firefighting|Nuclear, Biological and Chemical Fire Protection|||
+海警舰艇指挥与技术|Coast Guard Ship Command and Technology||||
+数据警务技术|Data-Driven Policing|Data Policing Technology|||
+食品药品环境犯罪侦查技术|Investigation of Food, Drug and Environmental Crime|Food, Drug and Environmental Crime Investigation Technology|||
+@0788
+未来机器人|Future Robotics|Future Robots|||0714
+交叉工程|Interdisciplinary Engineering||||
+低空技术与工程|Low-Altitude Flight Technology|Low-Altitude Technology and Engineering||Drones and air taxis below about 1,000 metres.|0716
+集成电路科学与工程|Integrated Circuit (Chip) Engineering|Integrated Circuit Science and Engineering|||0714
+碳中和科学与工程|Carbon Neutrality Engineering|Carbon Neutrality Science and Engineering|||0712
+智慧城市与空间规划|Smart Cities and Spatial Planning||||0731

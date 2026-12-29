@@ -1,0 +1,10 @@
+ok        rows on the sheet Events and in the CSV: 57906 and 57906
+ok        cells that differ: 0 and 0
+ok        sheet Majors, new (first degree): 45448 and 45448
+ok        sheet Majors, new second degrees: 4654 and 4654
+ok        sheet Majors, changed: 941 and 941
+ok        sheet Majors, closed: 3724 and 3724
+ok        sheet Majors, refused: 2942 and 2942
+ok        sheet Majors, registered late: 178 and 178
+ok        majors in the CSV that are not on the sheet: 0 and 0
+ok        formulas on the sheet By year with the same result in LibreOffice: 283 and 283

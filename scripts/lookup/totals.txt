@@ -1,0 +1,17 @@
+# totals the ministry printed in its own notices: round|new or changed|new|changed|refused|closed|paused|address
+2003|2521|||326|||https://www.edu.cn/tiao_zheng_789/20060323/t20060323_110160.shtml
+2004|2442|||317|||https://gzzk.gz.gov.cn/gkck/gkckxx/wjtz/content/post_5082244.html
+2005|2594|||317|2||https://gzzk.gz.gov.cn/gkck/gkckxx/wjtz/content/post_5082484.html
+2006|2187|||434|7||https://jyt.fujian.gov.cn/xxgk/zywj/200703/t20070308_3164280.htm
+2007|1711|||428|3||https://jyt.fujian.gov.cn/xxgk/zywj/200802/t20080204_3165627.htm
+2008|1662|||412|||https://jw.beijing.gov.cn/xxgk/zfxxgkml/zfgkzcwj/zwgzdt/202001/P020200107539246935267.doc
+2009|1733|||292|21||https://jw.beijing.gov.cn/xxgk/zfxxgkml/zfgkzcwj/zwgzdt/202001/P020200107537897399937.doc
+2010|1887|||616|25||https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/201103/t20110308_116173.html
+2011|1850|||401|32||https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/201202/t20120214_131148.html
+2012||2670||258|||https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/201303/t20130329_150112.html
+2019||1853|47||367||https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202003/t20200303_426853.html
+2020||2223|93||518||https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202103/t20210301_516076.html
+2021||1961|48||804||https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202202/t20220224_602135.html
+2022||1817|62||925||https://www.moe.gov.cn/srcsite/A08/moe_1034/s4930/202304/t20230419_1056224.html
+2023||1673|46||1670||http://www.moe.gov.cn/jyb_xwfb/s271/202403/t20240319_1121112.html
+2024||1839|157||1428|2220|https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202504/t20250422_1188245.html

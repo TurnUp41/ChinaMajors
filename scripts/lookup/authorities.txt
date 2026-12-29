@@ -1,0 +1,87 @@
+# who runs the university: as printed|unified Chinese name|English|kind (P = province, C = central)
+北京市|北京市|Beijing|P
+天津市|天津市|Tianjin|P
+河北省|河北省|Hebei|P
+山西省|山西省|Shanxi|P
+内蒙古自治区|内蒙古自治区|Inner Mongolia|P
+辽宁省|辽宁省|Liaoning|P
+吉林省|吉林省|Jilin|P
+黑龙江省|黑龙江省|Heilongjiang|P
+黑龙江|黑龙江省|Heilongjiang|P
+上海市|上海市|Shanghai|P
+江苏省|江苏省|Jiangsu|P
+浙江省|浙江省|Zhejiang|P
+安徽省|安徽省|Anhui|P
+福建省|福建省|Fujian|P
+江西省|江西省|Jiangxi|P
+山东省|山东省|Shandong|P
+河南省|河南省|Henan|P
+湖北省|湖北省|Hubei|P
+湖南省|湖南省|Hunan|P
+广东省|广东省|Guangdong|P
+广西壮族自治区|广西壮族自治区|Guangxi|P
+海南省|海南省|Hainan|P
+重庆市|重庆市|Chongqing|P
+四川省|四川省|Sichuan|P
+贵州省|贵州省|Guizhou|P
+云南省|云南省|Yunnan|P
+西藏自治区|西藏自治区|Tibet|P
+陕西省|陕西省|Shaanxi|P
+甘肃省|甘肃省|Gansu|P
+青海省|青海省|Qinghai|P
+宁夏回族自治区|宁夏回族自治区|Ningxia|P
+新疆维吾尔自治区|新疆维吾尔自治区|Xinjiang|P
+新疆生产建设兵团|新疆生产建设兵团|Xinjiang Production and Construction Corps|P
+教育部|教育部|Ministry of Education|C
+工业和信息化部|工业和信息化部|Ministry of Industry and Information Technology|C
+国家民族事务委员会|国家民族事务委员会|National Ethnic Affairs Commission|C
+国家民委|国家民族事务委员会|National Ethnic Affairs Commission|C
+国务院侨务办公室|国务院侨务办公室|Overseas Chinese Affairs Office|C
+国防科学技术工业委员会|国防科学技术工业委员会|Commission for Defence Industry (until 2008)|C
+公安部|公安部|Ministry of Public Security|C
+中国民用航空局|中国民用航空局|Civil Aviation Administration|C
+交通运输部（中国民用航空局）|中国民用航空局|Civil Aviation Administration|C
+中国民用航空总局|中国民用航空局|Civil Aviation Administration|C
+中国地震局|中国地震局|China Earthquake Administration|C
+国家体育总局|国家体育总局|General Administration of Sport|C
+中国科学院|中国科学院|Chinese Academy of Sciences|C
+农业部|农业部|Ministry of Agriculture|C
+国家林业局|国家林业局|State Forestry Administration|C
+交通部|交通部|Ministry of Communications (transport, until 2008)|C
+交通运输部|交通运输部|Ministry of Transport|C
+信息产业部|信息产业部|Ministry of Information Industry|C
+铁道部|铁道部|Ministry of Railways|C
+中华全国妇女联合会|中华全国妇女联合会|All-China Women's Federation|C
+中国社会科学院|中国社会科学院|Chinese Academy of Social Sciences|C
+国家电力公司|国家电力公司|State Power Corporation|C
+国家安全生产监督管理总局|国家安全生产监督管理总局|State Administration of Work Safety|C
+国土资源部|国土资源部|Ministry of Land and Resources|C
+中央统战部|中央统战部|United Front Work Department of the Party|C
+建设部|建设部|Ministry of Construction|C
+中华全国总工会|中华全国总工会|All-China Federation of Trade Unions|C
+应急管理部|应急管理部|Ministry of Emergency Management|C
+财政部|财政部|Ministry of Finance|C
+中国石油化工集团公司|中国石油化工集团公司|Sinopec|C
+中国石油天然气集团公司|中国石油天然气集团公司|China National Petroleum Corporation|C
+海关总署|海关总署|General Administration of Customs|C
+司法部|司法部|Ministry of Justice|C
+水利部|水利部|Ministry of Water Resources|C
+卫生部|卫生部|Ministry of Health|C
+中国气象局|中国气象局|China Meteorological Administration|C
+外交部|外交部|Ministry of Foreign Affairs|C
+国家煤炭工业局|国家煤炭工业局|State Bureau of Coal Industry|C
+审计署|审计署|National Audit Office|C
+中国人民银行|中国人民银行|People's Bank of China|C
+共青团中央|共青团中央|Communist Youth League|C
+中华全国供销合作总社|中华全国供销合作总社|All-China Federation of Supply and Marketing Cooperatives|C
+中共中央办公厅|中共中央办公厅|General Office of the Party's Central Committee|C
+国家广播电影电视总局|国家广播电影电视总局|State Administration of Radio, Film and Television|C
+国家质量技术监督局|国家质量技术监督局|State Bureau of Quality and Technical Supervision|C
+中国包装总公司|中国包装总公司|China National Packaging Corporation|C
+中国汽车工业总公司|中国汽车工业总公司|China National Automotive Industry Corporation|C
+对外贸易经济合作部|对外贸易经济合作部|Ministry of Foreign Trade and Economic Cooperation|C
+新闻出版署|新闻出版署|Press and Publication Administration|C
+国家税务总局|国家税务总局|State Taxation Administration|C
+国家药品监督管理局|国家药品监督管理局|State Drug Administration|C
+国家旅游局|国家旅游局|National Tourism Administration|C
+国家中医药管理局|国家中医药管理局|State Administration of Traditional Chinese Medicine|C

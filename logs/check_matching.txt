@@ -1,0 +1,10 @@
+Programmes of new majors for which part 1 has the opening. The list of round 2025 is not public, so 2026 is lower:
+  2020: 99.2% of 489
+  2021: 98.5% of 752
+  2022: 98.9% of 1050
+  2023: 98.9% of 1331
+  2024: 98.7% of 1749
+  2025: 98.7% of 2169
+  2026: 79.3% of 2799
+Printed before their first students could start: 0
+Rows of 2020 with fewer students than places: 5 of 16714

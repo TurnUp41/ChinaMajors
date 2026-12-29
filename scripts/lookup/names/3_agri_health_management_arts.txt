@@ -1,0 +1,262 @@
+# English names, part 3: agriculture, health, management, arts. File 1 explains the marks.
+# Chinese name|Western name|word-for-word name if different|mark|note|UNESCO field if it is not the one after @
+@0811
+农学|Crop Science (Agronomy)|Agriculture|L|Growing field crops such as rice and wheat. The degree field with the same name covers all of agriculture.|
+园艺|Horticulture||||0812
+植物保护|Plant Protection||||
+植物科学与技术|Plant Science and Technology||||
+种子科学与工程|Seed Science and Engineering||||
+设施农业科学与工程|Greenhouse Farming|Facility Agriculture Science and Engineering|L|Growing in greenhouses and other closed, controlled spaces.|0812
+茶学|Tea Science|||Growing, processing and trading tea. Hardly taught as a degree outside Asia.|
+烟草|Tobacco Science|Tobacco|||
+应用生物科学|Applied Bioscience|Applied Biological Science|||0512
+农艺教育|Agronomy, Vocational Teacher Training|Agronomy Education|||0114
+园艺教育|Horticulture, Vocational Teacher Training|Horticulture Education|||0114
+智慧农业|Smart Farming|Smart Agriculture|||
+菌物科学与工程|Fungal Science|Fungal Science and Engineering|||0511
+农药化肥|Pesticides and Fertilisers||||
+生物农药科学与工程|Biopesticides|Biopesticide Science and Engineering|||
+生物育种科学|Plant and Animal Breeding|Biological Breeding Science|||
+生物育种技术|Breeding Technology|Biological Breeding Technology|||
+农业资源与环境|Soil Science and Agricultural Environment|Agricultural Resources and Environment|||
+野生动物与自然保护区管理|Wildlife and Nature Reserve Management||||0522
+水土保持与荒漠化防治|Soil and Water Conservation|Soil and Water Conservation and Desertification Control|||
+生物质科学与工程|Biomass Science and Engineering||||
+土地科学与技术|Land Science and Technology||||
+湿地保护与恢复|Wetland Conservation and Restoration||||0522
+国家公园建设与管理|National Park Planning and Management|National Park Construction and Management|||0522
+生态修复学|Ecological Restoration||||0522
+动物科学|Animal Science|||Farm animals: breeding, feeding, keeping.|
+蚕学|Silkworm Science (Sericulture)|Sericulture|||
+经济动物学|Specialty Livestock|Economic Zoology|L|Farmed deer, fur animals, bees and the like. Nothing to do with economics.|
+马业科学|Equine Science||||
+饲料工程|Animal Feed Engineering|Feed Engineering|||
+智慧牧业科学与工程|Smart Livestock Farming|Smart Animal Husbandry Science and Engineering|||
+@0841
+动物医学|Veterinary Medicine|Animal Medicine|||
+动物药学|Veterinary Pharmacy|Animal Pharmacy|||
+动植物检疫|Animal and Plant Quarantine||||
+实验动物学|Laboratory Animal Science||||
+中兽医学|Traditional Chinese Veterinary Medicine||C|Chinese medicine for animals.|
+兽医公共卫生|Veterinary Public Health||||
+@0821
+林学|Forestry||||
+园林|Garden and Landscape Management|Landscape Gardening|D|Plants and green spaces, seen from forestry. The design degree is 风景园林.|0812
+森林保护|Forest Protection||||
+经济林|Fruit, Nut and Oil Trees|Economic Forest|L|Trees grown for fruit, nuts and oil. Not forest economics.|
+智慧林业|Smart Forestry||||
+@0831
+水产养殖学|Aquaculture||||
+海洋渔业科学与技术|Marine Fisheries|Marine Fishery Science and Technology|||
+水族科学与技术|Aquarium Science|Aquarium Science and Technology|||
+水生动物医学|Aquatic Animal Medicine||||0841
+@0811
+草业科学|Grassland Science|Pratacultural Science|||
+草坪科学与工程|Turfgrass Science|Turfgrass Science and Engineering|||0812
+@0912
+基础医学|Basic Medical Sciences|Basic Medicine|||
+生物医学|Biomedicine||||
+生物医学科学|Biomedical Sciences||||
+临床医学|Medicine (Doctor Training)|Clinical Medicine|L|The normal degree for becoming a doctor. Five years, bachelor level.|
+麻醉学|Anaesthesiology||D|A first degree here. In Europe a specialisation after the medical degree.|
+医学影像学|Radiology|Medical Imaging|D|A first degree for doctors here. In Europe a specialisation after the medical degree.|
+眼视光医学|Ophthalmology and Optometry|Ophthalmic and Optometric Medicine|D|A first degree here. In Europe a specialisation after the medical degree.|
+精神医学|Psychiatry||D|A first degree here. In Europe a specialisation after the medical degree.|
+放射医学|Radiation Medicine||D|A first degree here. In Europe a specialisation after the medical degree.|
+儿科学|Paediatrics||D|A first degree here. In Europe a specialisation after the medical degree.|
+口腔医学|Dentistry|Stomatology|||0911
+预防医学|Public Health and Preventive Medicine|Preventive Medicine|||
+食品卫生与营养学|Nutrition and Food Hygiene|Food Hygiene and Nutrition|||0915
+妇幼保健医学|Maternal and Child Health|Maternal and Child Health Care Medicine|||
+卫生监督|Public Health Inspection|Health Supervision|||1021
+全球健康学|Global Health||||
+运动与公共健康|Exercise and Public Health|Sport and Public Health|||
+@0917
+中医学|Traditional Chinese Medicine||C|A full doctor's degree, next to Western medicine.|
+针灸推拿学|Acupuncture and Tuina Massage||C|A branch of Chinese medicine.|
+藏医学|Tibetan Medicine||C|Traditional medicine of the Tibetans.|
+蒙医学|Mongolian Medicine||C|Traditional medicine of the Mongols.|
+傣医学|Dai Medicine||C|Traditional medicine of the Dai people.|
+回医学|Hui Medicine||C|Traditional medicine of the Hui people.|
+中医康复学|Rehabilitation in Chinese Medicine|TCM Rehabilitation|C|A branch of Chinese medicine.|
+中医养生学|Healthy Living in Chinese Medicine|TCM Health Cultivation|C|Diet, exercise and prevention in Chinese medicine.|
+中医儿科学|Paediatrics in Chinese Medicine|TCM Paediatrics|C|A branch of Chinese medicine.|
+中医骨伤科学|Bone and Joint Treatment in Chinese Medicine|TCM Orthopaedics and Traumatology|C|A branch of Chinese medicine.|
+中西医临床医学|Combined Chinese and Western Medicine|Integrated Chinese and Western Clinical Medicine|C|Doctors trained in both systems.|0912
+@0916
+药学|Pharmacy|||More about making and testing drugs. Patient care is 临床药学.|
+药物制剂|Pharmaceutical Formulation|Pharmaceutical Preparations|||
+临床药学|Clinical Pharmacy||||
+药事管理|Pharmaceutical Administration|Pharmacy Administration|||
+药物分析|Pharmaceutical Analysis|Drug Analysis|||
+药物化学|Medicinal Chemistry|Pharmaceutical Chemistry|||
+海洋药学|Marine Drugs|Marine Pharmacy|||
+化妆品科学与技术|Cosmetic Science|Cosmetics Science and Technology|||
+药物经济与管理|Drug Economics and Management|Pharmacoeconomics and Management|||
+中药学|Chinese Herbal Pharmacy|Chinese Materia Medica|C|The drugs of Chinese medicine: plants, minerals, animal products.|
+中药资源与开发|Chinese Herbal Resources and Development|Chinese Medicine Resources and Development|C|Finding and using medicinal plants.|
+藏药学|Tibetan Pharmacy||C|The drugs of Tibetan medicine.|
+蒙药学|Mongolian Pharmacy||C|The drugs of Mongolian medicine.|
+中药制药|Chinese Herbal Drug Manufacturing|Chinese Medicine Pharmaceutics|C|Factory production of Chinese medicines.|
+中草药栽培与鉴定|Growing and Identifying Chinese Herbs|Cultivation and Identification of Chinese Herbs|C|Farming and checking medicinal plants.|
+法医学|Forensic Medicine||D|A first degree here. In Europe a specialisation after the medical degree.|0912
+@0914
+医学检验技术|Medical Laboratory Science|Medical Laboratory Technology|||
+医学实验技术|Biomedical Laboratory Technology|Medical Experimental Technology|||
+医学影像技术|Radiography|Medical Imaging Technology||Operates the machines. Doctors study 医学影像学.|
+眼视光学|Optometry|Optometry and Vision Science|||
+康复治疗学|Rehabilitation Therapy|||Physiotherapy and occupational therapy in one degree.|0915
+口腔医学技术|Dental Technology|Stomatological Technology|||0911
+卫生检验与检疫|Public Health Laboratory Science|Health Inspection and Quarantine|||
+听力与言语康复学|Audiology and Speech Therapy|Hearing and Speech Rehabilitation|||0915
+康复物理治疗|Physiotherapy|Rehabilitation Physical Therapy|||0915
+康复作业治疗|Occupational Therapy|Rehabilitation Occupational Therapy|||0915
+智能医学工程|AI and Medical Engineering|Intelligent Medical Engineering|||
+生物医药数据科学|Biomedical Data Science||||0688
+智能影像工程|Smart Medical Imaging Engineering|Intelligent Imaging Engineering|||
+医工学|Medical Engineering||||
+医疗器械与装备工程|Medical Device Engineering|Medical Device and Equipment Engineering|||
+健康与医疗保障|Health Insurance and Health Care Policy|Health and Medical Security|||0413
+老年医学与健康|Geriatrics and Healthy Ageing|Geriatric Medicine and Health|||
+护理学|Nursing|||A four-year university degree. In Germany mostly vocational training.|0913
+助产学|Midwifery||||0913
+@0413
+管理科学|Management Science|||Mathematical models for decisions. General business management is 工商管理.|
+信息管理与信息系统|Business Information Systems|Information Management and Information Systems||In German Wirtschaftsinformatik.|0612
+工程管理|Construction Management|Engineering Management|L|Running building projects. In the West engineering management means leading technical firms.|0732
+房地产开发与管理|Real Estate Development and Management||||
+工程造价|Quantity Surveying|Engineering Cost|L|Calculates and controls the cost of building projects.|0732
+保密管理|Management of Classified Information|Secrecy Management|C|Protecting state secrets in offices and firms.|
+邮政管理|Postal Management||||
+大数据管理与应用|Business Analytics|Big Data Management and Application|||
+工程审计|Construction Project Auditing|Engineering Audit|||0411
+计算金融|Computational Finance||||0412
+应急管理|Emergency Management||||1032
+工商管理|Business Administration|||In German BWL.|
+市场营销|Marketing||||0414
+会计学|Accounting||||0411
+财务管理|Corporate Finance|Financial Management||The business side of finance. The economics side is 金融学.|0412
+国际商务|International Business||||
+人力资源管理|Human Resource Management||||
+审计学|Auditing||||0411
+资产评估|Asset Valuation|Assets Appraisal|||0412
+物业管理|Facility and Property Management|Property Management|||
+文化产业管理|Arts and Cultural Management|Cultural Industries Management|||
+劳动关系|Industrial Relations|Labour Relations|||
+体育经济与管理|Sports Economics and Management||||
+财务会计教育|Accounting, Vocational Teacher Training|Financial Accounting Education|||0114
+市场营销教育|Marketing, Vocational Teacher Training|Marketing Education|||0114
+零售业管理|Retail Management||||0416
+创业管理|Entrepreneurship|Entrepreneurship Management|||
+海关稽查|Customs Auditing|Customs Audit|||0411
+内部审计|Internal Auditing||||0411
+农林经济管理|Agricultural and Forestry Economics|Agricultural and Forestry Economic Management|||0311
+农村区域发展|Rural Development|Rural Regional Development|||
+乡村治理|Rural Governance||||0312
+公共事业管理|Public and Non-Profit Management|Public Utilities Management|L|Running hospitals, schools, culture and sport bodies. Not water or power supply.|
+行政管理|Public Administration|Administrative Management|||
+劳动与社会保障|Social Security and Labour Policy|Labour and Social Security|||0312
+土地资源管理|Land Management|Land Resource Management|||
+城市管理|Urban Management||||
+海关管理|Customs Administration|Customs Management|||1032
+交通管理|Transport Management|Traffic Management|||1041
+海事管理|Maritime Administration|Maritime Management|||1041
+公共关系学|Public Relations||||0414
+健康服务与管理|Health Services Management|Health Service and Management|||
+海警后勤管理|Coast Guard Logistics|Coast Guard Logistics Management|||1032
+医疗产品管理|Medical Product Management||||
+医疗保险|Health Insurance|Medical Insurance|||0412
+养老服务管理|Elderly Care Management|Elderly Service Management|||0921
+海关检验检疫安全|Customs Inspection and Quarantine|Customs Inspection and Quarantine Security|||1032
+海外安全管理|Overseas Security Management||||1032
+自然资源登记与管理|Natural Resource Registration and Management||||
+慈善管理|Charity Management|Philanthropy Management|||
+航空安防管理|Aviation Security Management||||1032
+无障碍管理|Accessibility Management|Barrier-Free Management|||
+人才发展与管理|Talent Development and Management||||
+图书馆学|Library Science||||0322
+档案学|Archival Science||||0322
+信息资源管理|Information Science|Information Resource Management||Library and archive tradition, not computing.|0322
+物流管理|Logistics Management||||
+物流工程|Logistics Engineering||||
+采购管理|Purchasing and Procurement|Purchasing Management|||
+供应链管理|Supply Chain Management||||
+工业工程|Industrial Engineering|||In German close to Wirtschaftsingenieurwesen.|
+标准化工程|Standardisation Engineering|||Technical standards and norms.|
+质量管理工程|Quality Management|Quality Management Engineering|||
+电子商务|E-Commerce||||0416
+电子商务及法律|E-Commerce and Law||||0416
+跨境电子商务|Cross-Border E-Commerce||||0416
+旅游管理|Tourism Management||||1015
+酒店管理|Hotel Management||||1013
+会展经济与管理|Trade Fair and Event Management|Exhibition Economics and Management|||0414
+旅游管理与服务教育|Tourism, Vocational Teacher Training|Tourism Management and Service Education|||0114
+国际邮轮管理|Cruise Line Management|International Cruise Management|||1015
+@0215
+艺术史论|Art History and Theory||||0213
+艺术管理|Arts Management||||0413
+非物质文化遗产保护|Intangible Cultural Heritage|Protection of Intangible Cultural Heritage||Crafts, music, customs and festivals.|0222
+音乐表演|Music Performance||||
+音乐学|Music Studies and Music Teaching|Musicology|D|Often trains school music teachers. In Europe musicology is research on music.|
+作曲与作曲技术理论|Composition and Music Theory|Composition and Composition Theory|||
+舞蹈表演|Dance Performance||||
+舞蹈学|Dance Studies|||Often trains dance teachers.|
+舞蹈编导|Choreography||||
+舞蹈教育|Dance Teaching|Dance Education|||0114
+航空服务艺术与管理|Cabin Crew and Airline Service|Aviation Service Art and Management|L|Trains flight attendants. Counted as an art degree in China.|1041
+流行音乐|Popular Music||||
+音乐治疗|Music Therapy||||0915
+流行舞蹈|Popular Dance||||
+音乐教育|Music Teaching|Music Education|||0114
+冰雪舞蹈表演|Dance on Ice and Snow|Ice and Snow Dance Performance|||
+舞蹈治疗|Dance Therapy||||0915
+音乐科技|Music Technology||||0211
+表演|Acting|Performance|||
+戏剧学|Theatre Studies|Drama Studies|||
+电影学|Film Studies||||0211
+戏剧影视文学|Playwriting and Screenwriting|Theatre, Film and Television Literature|||0232
+广播电视编导|Radio and Television Directing and Production|Radio and Television Directing|||0211
+戏剧影视导演|Theatre and Film Directing|Theatre, Film and Television Directing|||
+戏剧影视美术设计|Stage and Production Design|Theatre, Film and Television Art Design|||0212
+录音艺术|Sound Recording and Sound Design|Recording Art|||0211
+播音与主持艺术|Radio and Television Presenting|Broadcasting and Hosting Art|||0211
+动画|Animation||||0211
+影视摄影与制作|Cinematography and Film Production|Film and Television Photography and Production|||0211
+影视技术|Film and Television Technology||||0211
+戏剧教育|Drama Teaching|Drama Education|||0114
+曲艺|Chinese Storytelling and Folk Vocal Arts|Quyi|C|Spoken and sung folk performances such as comic dialogue.|
+音乐剧|Musical Theatre|Musicals|||
+数字戏剧|Digital Theatre||||
+数字演艺设计|Digital Stage and Show Design|Digital Performing Arts Design|||0211
+智能影像艺术|AI Image and Film Art|Intelligent Image Art|||0211
+@0213
+美术学|Fine Art Studies and Art Teaching|Fine Arts|D|Often trains school art teachers or covers art theory. Artists study 绘画 or 雕塑.|
+绘画|Painting||||
+雕塑|Sculpture||||
+摄影|Photography||||0211
+书法学|Chinese Calligraphy|Calligraphy|C|A full art degree of its own.|
+中国画|Chinese Painting||C|Traditional ink and brush painting.|
+实验艺术|Experimental Art||||
+跨媒体艺术|Intermedia Art|Cross-Media Art|||0211
+文物保护与修复|Conservation and Restoration of Artworks|Protection and Restoration of Cultural Relics|||0222
+漫画|Comics||||
+纤维艺术|Textile Art|Fibre Art|||0214
+科技艺术|Technology-Based Art|Science and Technology Art|||0211
+美术教育|Art Teaching|Fine Arts Education|||0114
+虚拟空间艺术|Virtual Space Art||||0211
+@0212
+艺术设计学|Design Studies|Art and Design Studies||Mostly history and theory of design.|
+视觉传达设计|Graphic and Communication Design|Visual Communication Design|||
+环境设计|Interior and Spatial Design|Environmental Design|L|Rooms and outdoor spaces. Nothing to do with protecting nature.|
+产品设计|Product Design||||
+服装与服饰设计|Fashion Design|Clothing and Accessories Design|||
+公共艺术|Public Art||||0213
+工艺美术|Arts and Crafts||||0214
+数字媒体艺术|Digital Media Art||||0211
+艺术与科技|Exhibition and Experience Design|Art and Technology|L|Grew out of exhibition design: trade fairs, museums, interactive spaces.|
+陶瓷艺术设计|Ceramic Art and Design||||0214
+新媒体艺术|New Media Art||||0211
+包装设计|Packaging Design||||
+珠宝首饰设计与工艺|Jewellery Design and Making|Jewellery Design and Technology|||0214
+人居设计|Living Space Design|Human Settlement Design|||
+游戏艺术设计|Game Design|Game Art Design|||0211

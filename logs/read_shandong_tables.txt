@@ -1,0 +1,7 @@
+2020 rows, places, universities (16714, 202674, 1020) | no press total | title and header lines [1, 2, 3] | rank empty 0 | first 50 0 | rank 0 0
+2021 rows, places, universities (17150, 210611, 1036) | no press total | title and header lines [1, 2] | rank empty 1 | first 50 1 | rank 0 0
+2022 rows, places, universities (18286, 230738, 1058) | same as press | title and header lines [1, 2] | rank empty 1 | first 50 0 | rank 0 0
+2023 rows, places, universities (19230, 236967, 1075) | same as press | title and header lines [1, 2] | rank empty 0 | first 50 0 | rank 0 0
+2024 rows, places, universities (20300, 247832, 1113) | same as press | title and header lines [1, 2] | rank empty 0 | first 50 1 | rank 0 0
+2025 rows, places, universities (21381, 261089, 1140) | same as press | title and header lines [1, 2] | rank empty 0 | first 50 1 | rank 0 0
+2026 rows, places, universities (23853, None, 1184) | same as press | title and header lines [1, 2] | rank empty 0 | first 50 1 | rank 0 0

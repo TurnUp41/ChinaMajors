@@ -1,0 +1,7 @@
+6 of 6 regressions give the same numbers in R
+  all years: +4.3% (95% range +3.4% to +5.2%), 17938 programmes, 666 universities | same
+  2020 to 2025: +4.3% (95% range +3.3% to +5.2%), 13345 programmes, 579 universities | same
+  2020 to 2025, same number of places: +4.9% (95% range +3.9% to +5.9%), 13345 programmes, 579 universities | same
+  joined the list 2012-2016: +8.2% (95% range +6.6% to +9.8%), 7045 programmes, 449 universities | same
+  joined the list 2017-2020: +2.2% (95% range +1.1% to +3.3%), 10571 programmes, 547 universities | same
+  joined the list 2021-2025: +1.6% (95% range -1.8% to +5.3%), 1111 programmes, 156 universities | same

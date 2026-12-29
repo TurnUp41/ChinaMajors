@@ -1,0 +1,276 @@
+# English names, part 1: philosophy, economics, law, education, languages, history.
+# Chinese name|Western name|word-for-word name if different|mark|note|UNESCO field if it is not the one after @
+# Marks: L = the word-for-word name misleads, D = same name in Europe but different content, C = only in China.
+# "@code" sets the default UNESCO field for the lines below
+@0223
+哲学|Philosophy|||Marxist philosophy is a core part.|
+逻辑学|Logic||||
+宗教学|Religious Studies||D|Study of religions from the outside. No theology and no training for clergy.|0221
+伦理学|Ethics||||
+@0311
+经济学|Economics|||Marxist political economy is a compulsory part.|
+经济统计学|Economic Statistics||||0542
+国民经济管理|Economic Policy|National Economic Management|L|Steering the whole economy with plans and macro policy. Not business management.|
+资源与环境经济学|Environmental and Resource Economics||||
+商务经济学|Business Economics||||
+能源经济|Energy Economics||||
+劳动经济学|Labour Economics||||
+经济工程|Economic Engineering||D|Economics with engineering and data methods. Hardly any Western degree has this name.|
+数字经济|Digital Economics|Digital Economy|||
+财政学|Public Finance|Finance (of the State)|L|State budget and taxes, in German Finanzwissenschaft. Not company finance.|
+税收学|Taxation||||0411
+国际税收|International Taxation||||0411
+@0412
+金融学|Finance (Money and Banking)|Finance|D|An economics degree about money, banks and markets, so closer to German VWL than to BWL. Company finance is 财务管理.|
+金融工程|Financial Engineering|||Pricing and risk models, also called quantitative finance.|
+保险学|Insurance||||
+投资学|Investment Management|Investment||Also covers investment projects of firms and the state.|
+金融数学|Financial Mathematics||||0541
+信用管理|Credit Risk Management|Credit Management|||
+经济与金融|Economics and Finance||||
+精算学|Actuarial Science||||0542
+互联网金融|Online Financial Services|Internet Finance||Most openings were in 2017 and 2018; since 2019 universities mostly open 金融科技 instead.|
+金融科技|Financial Technology (FinTech)||||
+金融审计|Auditing of Banks and Financial Markets|Financial Audit|L|Checks the financial sector. The audit of company accounts is 审计学.|0411
+@0311
+国际经济与贸易|International Economics and Trade||D|Economics plus hands-on foreign trade: contracts, customs, shipping. More practical than a Western degree in international economics.|
+贸易经济|Commerce and Distribution|Trade Economics|L|Mostly trade inside China: wholesale and retail. Foreign trade is 国际经济与贸易.|0416
+国际经济发展合作|International Development Cooperation|International Economic Development Cooperation|||
+@0421
+法学|Law|||A four-year bachelor. The degree field with the same name is much wider: it also covers politics, sociology and police studies.|
+知识产权|Intellectual Property Law|Intellectual Property|||
+监狱学|Prison Administration|Prison Studies|||1032
+信用风险管理与法律防控|Credit Risk and Law|Credit Risk Management and Legal Prevention|||
+国际经贸规则|International Economic Law|International Economic and Trade Rules|||
+司法警察学|Court and Prison Policing|Judicial Police Studies|||1032
+社区矫正|Probation and Community Corrections|Community Corrections|||0923
+纪检监察|Party Discipline and Anti-Corruption Supervision|Discipline Inspection and Supervision|C|Trains staff for the Communist Party's discipline bodies and the state anti-corruption agency.|0312
+国际法|International Law||||
+司法鉴定学|Forensic Expertise for Courts|Judicial Appraisal|||
+国家安全学|National Security Studies||||0312
+海外利益安全|Security of Chinese Interests Abroad|Security of Overseas Interests|C|How to protect Chinese firms and citizens abroad.|0312
+@0312
+政治学与行政学|Political Science and Public Administration||||
+国际政治|International Politics||||
+外交学|Diplomacy||||
+国际事务与国际关系|International Relations|International Affairs and International Relations|||
+政治学、经济学与哲学|Philosophy, Politics and Economics (PPE)|Politics, Economics and Philosophy|||
+国际组织与全球治理|International Organisations and Global Governance||||
+@0314
+社会学|Sociology||||
+社会工作|Social Work||||0923
+人类学|Anthropology||||
+女性学|Women's Studies||||
+家政学|Home Economics|Domestic Science|||1011
+老年学|Gerontology||||
+社会政策|Social Policy||||0312
+民族学|Ethnic Studies (China's Minorities)|Ethnology|D|Mostly China's own ethnic minorities and the policy towards them. Western ethnology is about cultures everywhere.|
+@0312
+科学社会主义|Scientific Socialism||C|Theory and history of socialism as the Party teaches it.|
+中国共产党历史|History of the Chinese Communist Party||C|Has no counterpart in Europe.|
+思想政治教育|Ideological and Political Education||C|Trains politics teachers and student advisers for schools and universities.|0114
+马克思主义理论|Marxist Theory||C|A full degree here; in Europe only a topic inside other subjects.|
+工会学|Trade Union Studies||D|Trains staff for China's single, state-led union federation.|0413
+@1032
+治安学|Public Order Policing|Public Order Studies|||
+侦查学|Criminal Investigation||||
+边防管理|Border Control|Frontier Defence Management|||
+禁毒学|Drug Law Enforcement|Drug Control Studies|||
+警犬技术|Police Dog Handling|Police Dog Technology|||
+经济犯罪侦查|Economic Crime Investigation||||
+边防指挥|Border Guard Command||||
+消防指挥|Fire Service Command||||
+警卫学|Close Protection|Guard Studies||Protection of leaders and state guests.|
+公安情报学|Police Intelligence|Public Security Intelligence|||
+犯罪学|Criminology||||0314
+公安管理学|Police Management|Public Security Management|||
+涉外警务|International Policing|Foreign-Related Police Work|||
+国内安全保卫|Domestic Security Policing|Domestic Security Protection|C|The part of the police that deals with threats to the political system.|
+警务指挥与战术|Police Command and Tactics||||
+技术侦查学|Technical Surveillance|Technical Investigation|||
+海警执法|Coast Guard Law Enforcement||||
+公安政治工作|Political Work in the Police||C|Party and personnel work inside the police.|
+移民管理|Immigration Management||||
+出入境管理|Border and Visa Administration|Entry and Exit Administration|||
+反恐警务|Counter-Terrorism Policing||||
+消防政治工作|Political Work in the Fire Service||C|Party and personnel work inside the fire service.|
+铁路警务|Railway Policing||||
+@0111
+教育学|Education Studies|Pedagogy|||
+科学教育|Science Teacher Training|Science Education|||0114
+人文教育|Humanities Teacher Training|Humanities Education|||0114
+教育技术学|Educational Technology||||
+艺术教育|Arts Teacher Training|Arts Education|||0114
+学前教育|Early Childhood Education|Preschool Education|||0112
+小学教育|Primary School Teacher Training|Primary Education|||0113
+特殊教育|Special Needs Education|Special Education|||
+华文教育|Chinese Teaching for Overseas Chinese Communities|Chinese Language Education|C|For schools of Chinese communities abroad. Teaching foreigners is 汉语国际教育.|0114
+教育康复学|Rehabilitation for Children with Special Needs|Educational Rehabilitation|||0915
+卫生教育|Health Teacher Training|Health Education|||0114
+认知科学与技术|Cognitive Science and Technology||||0313
+融合教育|Inclusive Education||||
+劳动教育|Labour Education||C|Trains teachers for the school subject labour: practical work and a work ethic.|0114
+家庭教育|Family and Parenting Education|Family Education|||
+孤独症儿童教育|Education of Children with Autism||||
+人工智能教育|AI Teacher Training|Artificial Intelligence Education|||0114
+婴幼儿发展与健康管理|Infant and Toddler Care|Infant Development and Health Management|||0922
+@1014
+体育教育|Physical Education Teacher Training|Physical Education|||0114
+运动训练|Sports Coaching|Sports Training||Mostly for active athletes who become coaches.|
+社会体育指导与管理|Community Sport and Recreation|Social Sports Guidance and Management|L|Organises sport for everybody. It has nothing to do with sociology.|
+武术与民族传统体育|Martial Arts and Traditional Chinese Sports||C|Wushu, taiji and similar sports as a full degree.|
+运动人体科学|Exercise and Sport Science|Human Movement Science|||
+运动康复|Sports Therapy|Sports Rehabilitation|||0915
+休闲体育|Leisure and Recreational Sport||||
+体能训练|Strength and Conditioning|Physical Fitness Training|||
+冰雪运动|Winter Sports|Ice and Snow Sports|||
+电子竞技运动与管理|Esports and Esports Management||||
+智能体育工程|Sports Technology|Intelligent Sports Engineering|||
+体育旅游|Sports Tourism||||1015
+运动能力开发|Athletic Performance Development||||
+足球运动|Football||||
+马术运动与管理|Equestrian Sport and Management||||
+体育康养|Sport, Health and Wellness|Sports Health Care|||
+航空运动|Air Sports||||
+@0232
+汉语言文学|Chinese Language and Literature||D|Study of the mother tongue, like Germanistik in Germany. Not a course for learning Chinese.|
+汉语言|Chinese Language||D|Linguistics of Chinese; at some universities it is the degree for foreign students.|
+汉语国际教育|Teaching Chinese as a Foreign Language|International Chinese Education|||0114
+中国少数民族语言文学|Languages and Literatures of China's Minorities||||
+古典文献学|Classical Chinese Philology|Study of Classical Texts|D|Old Chinese texts. In Europe classics means Greek and Latin.|
+应用语言学|Applied Linguistics||||
+秘书学|Secretarial and Office Administration Studies|Secretary Studies|||0415
+中国语言与文化|Chinese Language and Culture||||
+手语翻译|Sign Language Interpreting||||0231
+数字人文|Digital Humanities||||
+中国古典学|Chinese Classics||D|Old Chinese texts and thought, not Greek and Latin.|
+汉学与中国学|Sinology and China Studies||||
+应用中文|Professional Chinese Writing and Communication|Applied Chinese|||
+@0231
+英语|English Studies|English||Strong focus on language skills.|
+俄语|Russian||||
+德语|German||||
+法语|French||||
+西班牙语|Spanish||||
+阿拉伯语|Arabic||||
+日语|Japanese||||
+波斯语|Persian||||
+朝鲜语|Korean||||
+韩国语|Korean||||
+菲律宾语|Filipino||||
+语言学|Linguistics||||0232
+塔玛齐格特语|Tamazight (Berber)||||
+爪哇语|Javanese||||
+旁遮普语|Punjabi||||
+区域国别学|Area Studies|Regional and Country Studies|||0314
+梵语巴利语|Sanskrit and Pali||||
+印度尼西亚语|Indonesian||||
+印地语|Hindi||||
+柬埔寨语|Khmer||||
+老挝语|Lao||||
+缅甸语|Burmese||||
+緬甸语|Burmese||||
+马来语|Malay||||
+蒙古语|Mongolian||||
+僧伽罗语|Sinhala||||
+僧加罗语|Sinhala||||
+泰语|Thai||||
+乌尔都语|Urdu||||
+希伯来语|Hebrew||||
+希伯莱语|Hebrew||||
+越南语|Vietnamese||||
+豪萨语|Hausa||||
+斯瓦希里语|Swahili||||
+阿尔巴尼亚语|Albanian||||
+保加利亚语|Bulgarian||||
+波兰语|Polish||||
+捷克语|Czech||||
+斯洛伐克语|Slovak||||
+罗马尼亚语|Romanian||||
+葡萄牙语|Portuguese||||
+瑞典语|Swedish||||
+塞尔维亚语|Serbian||||
+土耳其语|Turkish||||
+希腊语|Greek||||
+匈牙利语|Hungarian||||
+意大利语|Italian||||
+泰米尔语|Tamil||||
+普什图语|Pashto||||
+世界语|Esperanto||||
+孟加拉语|Bengali||||
+尼泊尔语|Nepali||||
+克罗地亚语|Croatian||||
+荷兰语|Dutch||||
+芬兰语|Finnish||||
+乌克兰语|Ukrainian||||
+爱尔兰语|Irish||||
+拉脱维亚语|Latvian||||
+立陶宛语|Lithuanian||||
+斯洛文尼亚语|Slovenian||||
+爱沙尼亚语|Estonian||||
+马耳他语|Maltese||||
+哈萨克语|Kazakh||||
+乌兹别克语|Uzbek||||
+祖鲁语|Zulu||||
+拉丁语|Latin||||
+翻译|Translation and Interpreting|Translation|||
+商务英语|Business English||||
+阿姆哈拉语|Amharic||||
+吉尔吉斯语|Kyrgyz||||
+索马里语|Somali||||
+土库曼语|Turkmen||||
+加泰罗尼亚语|Catalan||||
+约鲁巴语|Yoruba||||
+亚美尼亚语|Armenian||||
+马达加斯加语|Malagasy||||
+格鲁吉亚语|Georgian||||
+阿塞拜疆语|Azerbaijani||||
+阿非利卡语|Afrikaans||||
+马其顿语|Macedonian||||
+塔吉克语|Tajik||||
+茨瓦纳语|Tswana||||
+恩德贝莱语|Ndebele||||
+科摩罗语|Comorian||||
+克里奥尔语|Creole||||
+绍纳语|Shona||||
+提格雷尼亚语|Tigrinya||||
+白俄罗斯语|Belarusian||||
+毛利语|Maori||||
+汤加语|Tongan||||
+萨摩亚语|Samoan||||
+库尔德语|Kurdish||||
+比斯拉马语|Bislama||||
+达里语|Dari||||
+德顿语|Tetum||||
+迪维希语|Dhivehi||||
+斐济语|Fijian||||
+库克群岛毛利语|Cook Islands Maori||||
+隆迪语|Kirundi||||
+卢森堡语|Luxembourgish||||
+卢旺达语|Kinyarwanda||||
+纽埃语|Niuean||||
+皮金语|Pidgin (Pacific)|Pidgin|||
+切瓦语|Chichewa||||
+塞苏陀语|Sesotho||||
+桑戈语|Sango||||
+@0321
+新闻学|Journalism|||The Marxist view of journalism is a compulsory part.|
+广播电视学|Broadcast Journalism|Radio and Television Studies|||
+广告学|Advertising||||0414
+传播学|Communication Studies||||
+编辑出版学|Publishing Studies|Editing and Publishing|||
+网络与新媒体|Digital Media and Online Journalism|Internet and New Media|||
+数字出版|Digital Publishing||||
+时尚传播|Fashion Communication||||
+国际新闻与传播|International Journalism and Communication||||
+会展|Event and Exhibition Studies|Exhibition|||0414
+@0222
+历史学|History||||
+世界史|History outside China|World History|D|All history except China's. In Europe world history means links between all regions.|
+考古学|Archaeology||||
+文物与博物馆学|Museum and Heritage Studies|Cultural Relics and Museology|||0322
+文物保护技术|Heritage Conservation|Cultural Relic Protection Technology|||
+外国语言与外国历史|Foreign Languages and History||||
+文化遗产|Cultural Heritage||||
+古文字学|Early Chinese Writing|Palaeography|D|Oracle bones, bronze and bamboo texts, not European manuscripts.|
+科学史|History of Science||||
