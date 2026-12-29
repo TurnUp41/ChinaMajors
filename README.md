@@ -62,7 +62,7 @@ For demand and places there is only Shandong, one of 31 provinces. Many strong u
 
 ## What was checked and what was not
 
-Claude, an AI, wrote the code, the English names and the notes about them, and it sorted the majors into themes. No person has checked the names, the themes or the matching between the lists yet. If you want to test the table, the sheet "50 rows to check" in the first Excel file has 50 random rows with links to the originals.
+Claude, an AI, wrote the code, the English names and the notes about them, and it sorted the majors into themes. Since I am not fluent in Chinese, I can not fully confirm that these names are accurate, the themes or the matching between the lists yet. If you want to test the table, the sheet "50 rows to check" in the first Excel file has 50 random rows with links to the originals.
 
 Scripts checked these things:
 
