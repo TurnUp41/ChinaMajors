@@ -187,8 +187,8 @@ def find_years(row, remark):
     changed_to = re.search(r"修业年限(?:由.年)?(?:调整|更正)为?(.年)", remark)
     if changed_to:
         years = YEARS[changed_to.group(1)]
-    if not years and int(row["round"]) <= 2002 and row["list"] == "main":
-        years = "4"                                          # the early lists only name exceptions
+    if not years and row["list"] == "main" and (int(row["round"]) <= 2002 or row["round"] == "2004"):
+        years = "4"                                          # these lists only name exceptions
     return years
 
 
@@ -364,7 +364,7 @@ def make_ids_unique(rows):
 
 
 def fill_in_authorities(rows):
-    """The lists of 2001 and 2002 name no province. Take it from other years, but only where it is clear."""
+    """The lists of 2001, 2002 and 2004 name no province. Take it from other years, but only where it is clear."""
     def authority(row):
         return row["authority_zh"], row["authority_en"]
 

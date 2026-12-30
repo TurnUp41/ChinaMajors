@@ -1,6 +1,7 @@
-rows read 57991, three-year college programmes left out 86 {('2003', 'small notice', 'new or changed'): 7, ('2004', 'small notice', 'new or changed'): 22, ('2005', 'small notice', 'new or changed'): 11, ('2006', 'small notice', 'new or changed'): 43, ('2010', 'main', 'to be inspected'): 3}, rows in the table 57906
+rows read 63657, three-year college programmes left out 86 {('2003', 'small notice', 'new or changed'): 7, ('2004', 'small notice', 'new or changed'): 22, ('2005', 'small notice', 'new or changed'): 11, ('2006', 'small notice', 'new or changed'): 43, ('2010', 'main', 'to be inspected'): 3}, rows in the table 63572
 printed code 070201 belongs to 物理学, name used instead: 1999 抚顺石油学院 信息与计算科学
 two universities printed without a separator, now two rows: 2001 财政学
+printed code 020101 belongs to 经济学, name used instead: 2005 河南农业大学华豫学院 国际经济与贸易
 misread code on the news portal, the ministry's scan has 080717T: 2019 南京航空航天大学 人工智能 0807ITT
 misread code on the news portal, the ministry's scan has 080717T: 2019 长春大学 人工智能 0807ITT
 misread code on the news portal, the ministry's scan has 080717T: 2019 安徽财经大学 人工智能 0807ITT

@@ -43,19 +43,20 @@ def draw_chart():
     figure, axes = plt.subplots(figsize=(6.7, 2.75), dpi=300)
 
     new = {year: MAIN[year, "new"] for year in range(1999, 2025) if MAIN[year, "new"]}
-    new_total_only = {year: TOLD[year]["both"] for year in (2003, 2004, 2005)}
-    closed = {year: MAIN[year, "closed"] for year in (2006, 2007, 2008, 2010, 2011, *range(2013, 2023))}
-    closed_total_only = {year: TOLD[year]["closed"] for year in (2009, 2023, 2024)}
+    new_total_only = {2003: TOLD[2003]["both"]}
+    closed = {year: MAIN[year, "closed"] for year in (2002, 2004, *range(2006, 2012), *range(2013, 2023))}
+    closed_total_only = {year: TOLD[year]["closed"] for year in (2005, 2023, 2024)}
 
     for counted, total_only, colour in ((new, new_total_only, "#257de0"), (closed, closed_total_only, "#f47230")):
         both = counted | total_only
         years = range(min(both), max(both) + 1)
         axes.plot(years, [both.get(year, float("nan")) for year in years], color=colour, lw=1.8, zorder=2,
                   solid_capstyle="round")
-        axes.scatter(list(counted), list(counted.values()), s=20, color=colour, zorder=3, linewidths=0)
+        # clip_on=False: points close to zero would lose their lower half at the edge of the chart
+        axes.scatter(list(counted), list(counted.values()), s=20, color=colour, zorder=3, linewidths=0, clip_on=False)
         # hollow points: we do not have the list, only the ministry's total
         axes.scatter(list(total_only), list(total_only.values()), s=24, facecolor="white", edgecolor=colour,
-                     linewidths=1.4, zorder=4)
+                     linewidths=1.4, zorder=4, clip_on=False)
 
     axes.set_ylim(0, 3000)
     axes.set_xlim(1998.4, 2025.2)
@@ -234,28 +235,28 @@ def what_it_shows():
 
 def write_text():
     note.add_paragraph("New, closed and changed university majors in China, 1999 to 2024", style="Title")
-    small_grey(add("Normal", "A short note to the table china_majors.xlsx. 29 December 2026."))
+    small_grey(add("Normal", "A short note to the table china_majors.xlsx. 30 December 2026."))
 
     note.add_heading("In short", 1)
     bullet("", f"{len(ROWS):,} rows. ",
            "One row is one decision of China\u2019s Ministry of Education: one university, one major, one year, and what "
            "happened (new, changed, closed or refused).")
     bullet("", "The source is the ministry\u2019s own yearly lists. ",
-           "Every row names its original file, and every file has a web address.")
-    bullet("", "Missing: ", "the main lists of 2003, 2004 and 2005, and single lists of other years (see page 2).")
+           "Every row names its file, and every file has a web address. Some lists are reprints.")
+    bullet("", "Missing: ", "the main list of 2003, and single lists of other years (see page 2).")
     bullet("", "Not checked by a person yet: ", "the English names, the marks and the themes. Claude, an AI, wrote them.")
 
     note.add_heading("What it shows so far", 1)
     add_picture()
     small_grey(add("Normal", "New and closed majors per yearly main list, second degrees included. Hollow points: the list "
-                             "is missing and only the ministry\u2019s total is known (2003 to 2005 include a few changed "
-                             "majors)."), size=9.5)
+                             "is missing and only the ministry\u2019s total is known (2003 includes a few changed majors)."),
+               size=9.5)
     what_it_shows()
 
     note.add_heading("How it was built", 1)
     step("", "Collect. ", "The lists come from the ministry\u2019s website. For 2006 to 2008 they come from the education "
-                          "offices of Fujian and Beijing, and the text of 2019 from a news portal, checked against the "
-                          "ministry\u2019s scan.")
+                          "offices of Fujian and Beijing. The lists of 2004 and 2005, the refused and closed majors of "
+                          "2009 and the text of 2019 are reprints from news and exam portals.")
     step("", "One line, one row. ", "The original code and remark stay in the row.")
     unclear = sum(row["code_match"] == "split, unclear" for row in ROWS)
     step("", "Old codes to new codes. ", "China renumbered all majors in 2012. The ministry\u2019s own table links old and "
@@ -269,10 +270,13 @@ def write_text():
                          "extra columns.")
 
     note.add_heading("What was checked", 1)
-    bullet("", "2006 to 2012 and 2019 to 2024: ", "every total the ministry printed for a list we have matches the table "
+    bullet("", "2004 to 2012 and 2019 to 2024: ", "every total the ministry printed for a list we have matches the table "
                                                   "exactly.")
+    bullet("", "2004 and 2005, both reprints: ", "Shandong\u2019s education department has its own list for 2005, and all "
+                                                "248 majors are the same. For 2004 the numbers that newspapers gave for "
+                                                "Tianjin and Guangxi fit.")
     bullet("", "2021 to 2024: ", "read a second time in a different way, same result. ",
-           "2019: ", "78 rows were typed off the ministry\u2019s scan, all agree.")
+           "2019, a reprint: ", "78 rows were typed off the ministry\u2019s scan, all agree.")
     bullet("", "1999 to 2002 and 2013 to 2018: ", "no printed totals. Two copies of the list of 2000 agree except for 17 "
                                                   "university names, a newspaper gives the same number for 2002, and "
                                                   "single press numbers fit for 2015 to 2018. For 1999, 2001, 2013 and "
@@ -281,13 +285,13 @@ def write_text():
     note.add_heading("What is missing", 1)
     add_table([
         ("Year", "Missing", "What we know instead"),
-        ("2003, 2004, 2005", "main lists",
-         f"{TOLD[2003]['both']:,}, {TOLD[2004]['both']:,} and {TOLD[2005]['both']:,} new or changed majors; for 2005 the "
-         "web archive lists a copy, not used yet"),
-        ("2009", "refused and closed majors", f"{TOLD[2009]['refused']} refused, {TOLD[2009]['closed']} closed"),
-        ("2023, 2024", "which majors were closed",
-         f"{TOLD[2023]['closed']:,} and {TOLD[2024]['closed']:,} closed, {TOLD[2024]['paused']:,} paused in 2024"),
-        ("2001, 2002, since 2013", "refused majors", "not found for 2001 and 2002, not published since 2013"),
+        ("2003", "main list and refused majors",
+         f"{TOLD[2003]['both']:,} new or changed, {TOLD[2003]['refused']} refused"),
+        ("2005, 2023, 2024", "which majors were closed",
+         f"{TOLD[2005]['closed']}, {TOLD[2023]['closed']:,} and {TOLD[2024]['closed']:,} closed; "
+         f"{TOLD[2024]['paused']:,} paused in 2024"),
+        ("2001, 2002, 2004", "refused majors", f"{TOLD[2004]['refused']} in 2004, no number for the other two"),
+        ("since 2013", "refused majors", "no longer published"),
         ("2025", "the whole list", "only results of single provinces and universities"),
         ("before 1999", "everything", "printed bulletins only"),
     ], (Cm(4.4), Cm(4.7), Cm(7.7)))

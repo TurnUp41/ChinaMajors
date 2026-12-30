@@ -20,15 +20,20 @@ def main_lists():
     read_aligned_lines("2000__list.docx", 2000)
     read_by_major("2001_ministry_bulletin.html", 2001)
     read_by_major("2002_ministry_bulletin.html", 2002)
-    # The main lists of 2003, 2004 and 2005 were not found.
+    # The main list of 2003 was not found. The next ones are reprints, see sources.txt.
+    read_by_major("2004_gaokao_zhitongche.html", 2004)
 
-    # 2006 to 2011: one table mixes new and changed majors. The remark in the row tells them apart later.
+    # 2005 to 2011: one table mixes new and changed majors. The remark in the row tells them apart later.
+    read_word("2005__att1.docx", 2005, "main", ["new or changed"])
+    read_word("2005__att3_refused.docx", 2005, "main", ["refused"])
     for year in (2006, 2007):
         read_word(f"{year}__att1.docx", year, "main", ["new or changed"])
         read_word(f"{year}__att3.docx", year, "main", ["refused"])
         read_word(f"{year}__att6.docx", year, "main", ["closed"])
     read_word("2008__beijing_all.docx", 2008, "main", ["new or changed", None, "refused", None, None, "closed"])
     read_word("2009__att1.docx", 2009, "main", ["new or changed"])
+    read_web_table("2009_refused_sunshine_gaokao.html", 2009, "main", "refused")
+    read_web_table("2009_closed_sina.html", 2009, "main", "closed")
     read_word("2010__att1.docx", 2010, "main", ["new or changed"])
     read_word("2010__att3_refused.docx", 2010, "main", ["refused"])
     read_word("2010__att6_closed.docx", 2010, "main", ["closed"])

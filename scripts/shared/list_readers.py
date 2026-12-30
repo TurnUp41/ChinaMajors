@@ -201,7 +201,7 @@ def cut_before_major(found):
 
 
 def read_by_major(page, round_, list_="main"):
-    """The bulletins of 2000 to 2002 name one major per line, then all universities that got it."""
+    """The lists of 2000 to 2002 and of 2004 name one major per line, then all universities that got it."""
     section = entry = None
     entries = []
     waiting = list(enumerate(page_lines(page), 1))

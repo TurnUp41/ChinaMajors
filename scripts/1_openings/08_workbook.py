@@ -35,7 +35,7 @@ book = xlsxwriter.Workbook(RESULTS / "china_majors.xlsx",
                            {"strings_to_urls": False, "strings_to_numbers": False, "strings_to_formulas": False})
 book.set_properties({"title": "New, closed and changed university majors in China, 1999 to 2024",
                      "comments": "Built from the yearly lists of China's Ministry of Education",
-                     "created": datetime.datetime(2026, 12, 29)})   # a fixed date keeps the file the same in every run
+                     "created": datetime.datetime(2026, 12, 30)})   # a fixed date keeps the file the same in every run
 
 
 # ---- How cells look ------------------------------------------------------------------------------------------
@@ -137,17 +137,16 @@ def events_sheet():
 # ---- By year -------------------------------------------------------------------------------------------------
 
 YEARS = list(range(1999, 2026))
-MISSING_YEARS = (2003, 2004, 2005, 2025)
+MISSING_YEARS = (2003, 2025)
 WHAT_WE_HAVE = {
-    **dict.fromkeys([2006, 2007, 2008, 2010, 2011, *range(2012, 2023)], "complete"),
+    **dict.fromkeys(range(2006, 2023), "complete"),
     1999: "new, changed and refused; closed only where the list says so",
     2000: "new, changed and refused",
     2001: "new and changed; no refused or closed list found",
     2002: "new, changed and closed; no refused list found",
     2003: "MISSING. Only one small notice and the second degrees",
-    2004: "MISSING. Only one small notice and the second degrees",
-    2005: "MISSING. Only two small notices and the second degrees",
-    2009: "new and changed; the refused and closed lists were not found",
+    2004: "new, changed and closed; no refused list found",
+    2005: "new, changed and refused; the two closed majors only as a total",
     2023: "new and changed; closed majors only as a total",
     2024: "new and changed; closed and paused majors only as totals",
     2025: "MISSING. No national list found",
@@ -179,7 +178,7 @@ def state_of_list(year, event):
                        "to be inspected": year not in (2010, 2011)}
     if never_published.get(event):
         return "none"
-    not_found = {"refused": (2001, 2002, 2009), "closed": (2001, 2009)}
+    not_found = {"refused": (2001, 2002, 2004), "closed": (2001, 2005)}
     if year in MISSING_YEARS or year in not_found.get(event, ()):
         return "missing"
     return "count"
@@ -278,7 +277,7 @@ def by_year_sheet():
             "New: university and major together count once. Two universities opening the same major are two rows. If a "
             "university opens a major for two different degrees, the ministry prints two rows, and so do we.",
             "Changed: until 2011 the lists mix new and changed majors in one table. The remark in the list decides which "
-            "is which.",
+            "is which. In round 2004 the ministry's total of 2,442 also includes the 12 closed majors.",
             "Themes count all new first degrees of the round, small notices included, second degrees left out. The jump "
             "in new energy and new materials in 2010 comes from the industry notice of July 2010. The first major called "
             "artificial intelligence dates from round 2018.",
@@ -299,9 +298,12 @@ def ministry_columns(sheet, formula, row, year):
         return
 
     parts, difference = [], 0
-    for column, told, events in ((14, new, ["new"]), (15, changed, ["changed"]), (16, both, ["new", "changed"]),
+    # In 2004 the ministry counted the closed majors together with the new and changed ones
+    together = ["new", "changed", "closed"] if year == 2004 else ["new", "changed"]
+    for column, told, events in ((14, new, ["new"]), (15, changed, ["changed"]), (16, both, together),
                                  (17, refused, ["refused"]), (18, closed, ["closed"])):
-        only_a_total = (column == 17 and year == 2009) or (column == 18 and year in (2009, 2023, 2024))
+        # Here we have no list to compare the total with
+        only_a_total = (column == 17 and year == 2004) or (column == 18 and year in (2005, 2023, 2024))
         if not told or only_a_total:
             continue
         cells = "+".join(f"{letter(MAIN_EVENTS[event])}{row + 1}" for event in events)
@@ -538,22 +540,26 @@ def sources_sheet():
 
 # ---- 50 rows to check ----------------------------------------------------------------------------------------
 
-SCAN_PAGES = {"2019-filed-0308": ", page 11", "2019-filed-0827": ", page 24"}    # looked up in the scan by eye
+SCAN_PAGES = {"2019-filed-1525": ", page 42", "2019-approved-0065": ", page 49"}  # looked up in the scan by eye
 
 
 def pick_50():
-    """Two rows from every main list, the rest from the smaller notices. The fixed seed always gives the same rows."""
-    chance = random.Random(20261229)
+    """Two rows from each of the 25 main lists.
+
+    Every list has its own dice with a fixed start, so a new list never changes the rows of the other lists.
+    """
     picked = []
     for round_ in sorted({row["round"] for row in EVENTS if row["list"] == "main"}):
-        picked += chance.sample([row for row in EVENTS if row["round"] == round_ and row["list"] == "main"], 2)
-    return picked + chance.sample([row for row in EVENTS if row["list"] != "main"], 50 - len(picked))
+        dice = random.Random(f"list of {round_}")
+        picked += dice.sample([row for row in EVENTS if row["round"] == round_ and row["list"] == "main"], 2)
+    assert len(picked) == 50
+    return picked
 
 
 def where_to_look(row):
     if row["round"] in ("1999", "2000"):
         return "below the university"
-    if row["source_file"] in ("pages/2001_ministry_bulletin.html", "pages/2002_ministry_bulletin.html"):
+    if row["round"] in ("2001", "2002", "2004"):
         return "behind the major"
     if row["list_no"]:
         return f"number {row['list_no']}" + SCAN_PAGES.get(row["id"], "")
@@ -567,13 +573,13 @@ def rows_to_check_sheet():
             "How: open the original (blue link, or the same file in the folder sources/ministry). Copy the Chinese "
             "university name into the search (Ctrl+F) and compare the line with this row. Then fill in the two yellow "
             "columns.",
-            "Three special cases: 1999 and 2000 print the university only once, and its majors stand below it. 2001 and "
-            "2002 are sorted by major, so search for the major and look for the university behind it. 2019 is a scan "
-            "without search, so scroll to the number.",
-            "How chosen: by a random number generator, two from every main list and four from the small notices and "
-            "second-degree lists. Please do not swap a row for an easier one.",
-            "What it tells you: if all 50 are right, the share of wrong rows is very likely below 6 percent, counting "
-            "every list the same. Each wrong row tells you which list to look at again."), 1):
+            "Three special cases: 1999 and 2000 print the university only once, and its majors stand below it. 2001, "
+            "2002 and 2004 are sorted by major, so search for the major and look for the university behind it. 2019 is a "
+            "scan without search, so scroll to the number.",
+            "How chosen: by a random number generator, two from every main list. The small notices and the lists of "
+            "second degrees are not among them. Please do not swap a row for an easier one.",
+            "What it tells you: if all 50 are right, the share of wrong rows in the main lists is very likely below 6 "
+            "percent, counting every list the same. Each wrong row tells you which list to look at again."), 1):
         sheet.write(row, 0, text, plain)
 
     top = 6

@@ -242,3 +242,51 @@
 高尔夫球场与设施管理|Golf Course and Facility Management||||1014
 高尔夫管理|Golf Management||||1014
 高尔夫经济管理|Golf Business Management|Golf Economic Management|||1014
+燃气工程与技术|Gas Supply Engineering|Gas Engineering and Technology|||0713
+信息技术|Information Technology||||0612
+环境规划与管理|Environmental Planning and Management||||0521
+农药科学与管理|Pesticide Science and Management||||0811
+建筑装饰工程与材料|Building Decoration and Materials|Building Decoration Engineering and Materials|||0732
+商务数据挖掘|Business Data Mining||||0612
+城市经济|Urban Economics||||0311
+电子政务|E-Government||||0413
+环境艺术设计|Interior and Spatial Design|Environmental Art Design|L|Rooms and outdoor spaces. Nothing to do with protecting nature.|0212
+招投标管理|Tendering and Procurement Management|Tendering and Bidding Management|||0413
+美容医学|Aesthetic Medicine||D|A first degree here. In Europe a specialisation after the medical degree.|0912
+绿色食品生产与管理|Green Food Production and Management||C|Green Food is a Chinese label for food grown with few chemicals.|0811
+畜牧兽医学|Animal Husbandry and Veterinary Science||||0811
+医学营养|Clinical Nutrition|Medical Nutrition|||0915
+运动休闲|Sport and Leisure||||1014
+世界贸易组织规则|WTO Law|World Trade Organization Rules|||0421
+急诊医学|Emergency Medicine||D|A first degree here. In Europe a specialisation after the medical degree.|0912
+呼吸治疗学|Respiratory Therapy|||Care for patients who cannot breathe well on their own. In Europe mostly part of nursing and physiotherapy.|0915
+水生生物学|Aquatic Biology||||0511
+网络传播|Online Communication|Network Communication|||0321
+出入境边防检查|Passport and Border Control|Entry and Exit Border Inspection|||1032
+环境生物学|Environmental Biology||||0511
+网络媒体艺术|Online Media Art|Network Media Art|||0211
+演艺工程|Stage Engineering|Performing Arts Engineering|||0211
+信息技术服务科学与工程|IT Service Engineering|Information Technology Service Science and Engineering|||0612
+言语语言康复|Speech and Language Therapy|Speech and Language Rehabilitation|||0915
+交通材料工程|Materials for Transport Engineering|Transport Materials Engineering|||0732
+现代绘画与设计|Modern Painting and Design||||0213
+宠物|Companion Animal Science|Pets||Dogs, cats and other pets.|0841
+中医养生康复学|Healthy Living and Rehabilitation in Chinese Medicine|TCM Health Cultivation and Rehabilitation|C|A branch of Chinese medicine.|0917
+急诊与灾难医学|Emergency and Disaster Medicine||D|A first degree here. In Europe a specialisation after the medical degree.|0912
+视觉文化|Visual Culture||||0213
+服务经济与贸易|Service Economy and Trade||||0311
+软件服务外包|Software Outsourcing|Software Service Outsourcing||Software work done for other companies, often abroad.|0613
+国防经济学|Defence Economics|National Defence Economics|||0311
+会展设计|Exhibition Design|Exhibition and Event Design|||0212
+国际投资|International Investment||||0412
+太阳能科学与技术|Solar Energy Science and Technology||||0713
+服装表演|Fashion Modelling|Clothing Performance|||0215
+卫生应急|Public Health Emergency Response|Health Emergency Response|||0912
+鞋类设计工程|Footwear Design and Engineering|Footwear Design Engineering|||0212
+体育文化与传媒|Sports Culture and Media||||0321
+家具与室内设计|Furniture and Interior Design||||0212
+信息技术服务与管理|IT Service Management|Information Technology Service and Management|||0612
+美容中医学|Cosmetic Treatment in Chinese Medicine|Cosmetic Chinese Medicine|C|A branch of Chinese medicine.|0917
+石油加工工程|Petroleum Refining|Petroleum Processing Engineering|||0711
+生态旅游|Ecotourism||||1015
+文物鉴定与修复|Authentication and Restoration of Antiques|Appraisal and Restoration of Cultural Relics|||0222

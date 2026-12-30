@@ -1,4 +1,7 @@
 1. TOTALS PRINTED IN THE MINISTRY'S OWN NOTICES
+ok        2004 new, changed or closed: ours 2442, theirs 2442
+ok        2005 new or changed: ours 2594, theirs 2594
+ok        2005 refused: ours 317, theirs 317
 ok        2006 new or changed: ours 2187, theirs 2187
 ok        2006 refused: ours 434, theirs 434
 ok        2006 closed: ours 7, theirs 7
@@ -8,6 +11,8 @@ ok        2007 closed: ours 3, theirs 3
 ok        2008 new or changed: ours 1662, theirs 1662
 ok        2008 refused: ours 412, theirs 412
 ok        2009 new or changed: ours 1733, theirs 1733
+ok        2009 refused: ours 292, theirs 292
+ok        2009 closed: ours 21, theirs 21
 ok        2010 new or changed: ours 1887, theirs 1887
 ok        2010 refused: ours 616, theirs 616
 ok        2010 closed: ours 25, theirs 25
@@ -52,16 +57,19 @@ ok        2005 second degrees, new: ours 21, theirs 21
 ok        2005 second degrees, refused: ours 30, theirs 30
 ok        2010 July notice, strategic industries: ours 140, theirs 140
 
-2. NUMBERS FROM NEWS REPORTS (universities that got the major in that round)
-ok        2015 数据科学与大数据技术: ours 3, theirs 3
-ok        2016 数据科学与大数据技术: ours 32, theirs 32
-ok        2017 数据科学与大数据技术: ours 248, theirs 248
-ok        2017 机器人工程: ours 60, theirs 60
-ok        2018 人工智能: ours 35, theirs 35
-ok        2018 智能科学与技术: ours 96, theirs 96
-ok        2018 机器人工程: ours 101, theirs 101
-ok        2019 人工智能: ours 180, theirs 180
-ok        2019 数据科学与大数据技术: ours 138, theirs 138
+2. NUMBERS FROM NEWS REPORTS AND PROVINCES
+ok        2015 universities that got 数据科学与大数据技术: ours 3, theirs 3
+ok        2016 universities that got 数据科学与大数据技术: ours 32, theirs 32
+ok        2017 universities that got 数据科学与大数据技术: ours 248, theirs 248
+ok        2017 universities that got 机器人工程: ours 60, theirs 60
+ok        2018 universities that got 人工智能: ours 35, theirs 35
+ok        2018 universities that got 智能科学与技术: ours 96, theirs 96
+ok        2018 universities that got 机器人工程: ours 101, theirs 101
+ok        2019 universities that got 人工智能: ours 180, theirs 180
+ok        2019 universities that got 数据科学与大数据技术: ours 138, theirs 138
+ok        2004 new or changed majors in 天津市: ours 42, theirs 42
+ok        2004 new or changed majors in 广西壮族自治区: ours 78, theirs 78
+ok        2005 new or changed majors in 山东省: ours 248, theirs 248
 ok        majors whose first opening in our table is not the year printed in the ministry's catalogue (of 329): ours 0, theirs 0
 
 3. DOES EVERY COLUMN FIT THE OTHERS

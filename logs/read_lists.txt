@@ -1,4 +1,4 @@
-rows read: 57991
+rows read: 63657
 1999 main          new or changed  1439
 1999 main          refused         197
 2000 main          new or changed  1993
@@ -8,6 +8,11 @@ rows read: 57991
 2002 main          changed         21
 2002 main          closed          6
 2002 main          new             2346
+2004 main          changed         11
+2004 main          closed          12
+2004 main          new             2419
+2005 main          new or changed  2594
+2005 main          refused         317
 2006 main          closed          7
 2006 main          new or changed  2187
 2006 main          refused         434
@@ -17,7 +22,9 @@ rows read: 57991
 2008 main          closed          11
 2008 main          new or changed  1662
 2008 main          refused         412
+2009 main          closed          21
 2009 main          new or changed  1733
+2009 main          refused         292
 2010 main          closed          25
 2010 main          new or changed  1887
 2010 main          refused         616
@@ -102,7 +109,7 @@ THINGS TO LOOK AT
   split in two: 2001_ministry_bulletin.html line 102: ...'0415)：吉林艺术学院\n摄影(050416)：太原理工大学、上海工程技'
   split in two: 2001_ministry_bulletin.html line 123: ...'雄师范学院、咸阳师范学院\n资源环境与城乡规划管理(070702)：天津师'
   split in two: 2002_ministry_bulletin.html line 160: ...'饶师范学院、新疆师范大学\n应用心理学(071502)：北京体育大学、天津'
-  skipped inside a table: 2005 footnote x1
+  skipped inside a table: 2005 footnote x2
   skipped inside a table: 2006 footnote x4
   skipped inside a table: 2007 footnote x1
   skipped inside a table: 2008 footnote x1

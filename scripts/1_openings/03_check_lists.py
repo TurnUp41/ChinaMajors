@@ -14,10 +14,11 @@ ROWS = [row for row in read_csv(DATA / "china_majors_as_printed.csv") if row["li
 
 # What the ministry says in the notice of that year. Rounds that are missing here came without totals.
 MINISTRY_SAYS = {
+    2005: {"new or changed": 2594, "refused": 317},
     2006: {"new or changed": 2187, "refused": 434, "closed": 7},
     2007: {"new or changed": 1711, "refused": 428, "closed": 3},
     2008: {"new or changed": 1662, "refused": 412},
-    2009: {"new or changed": 1733},
+    2009: {"new or changed": 1733, "refused": 292, "closed": 21},
     2010: {"new or changed": 1887, "refused": 616, "closed": 25},
     2011: {"new or changed": 1850, "refused": 401, "closed": 32},
     2012: {"filed": 2610, "approved": 60, "refused": 258},
@@ -28,11 +29,15 @@ MINISTRY_SAYS = {
     2023: {"new": 1673, "changed": 46},
     2024: {"new": 1839, "changed": 157},
 }
+# In 2004 the ministry only gives one number for new, changed and closed majors together
+ONE_NUMBER_IN_2004 = 2442
 
 
 def totals():
     read = collections.Counter((int(row["round"]), row["section"]) for row in ROWS)
     told = {(year, section): number for year, parts in MINISTRY_SAYS.items() for section, number in parts.items()}
+    read[2004, "all together"] = sum(number for (year, _section), number in read.items() if year == 2004)
+    told[2004, "all together"] = ONE_NUMBER_IN_2004
     lines = []
     for year, section in sorted(set(read) | set(told)):
         ours, theirs = read[year, section], told.get((year, section))

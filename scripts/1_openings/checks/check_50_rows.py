@@ -49,8 +49,8 @@ def read_text_lists(file):
     return lines
 
 
-def read_bulletin(file):
-    """2001 and 2002: major(code): university, university, ..."""
+def read_by_major(file):
+    """2001, 2002 and 2004: major(code): university, university, ..."""
     text = without_tags((MINISTRY / file).read_text(encoding="utf-8", errors="ignore"))
     text = re.sub(r"\s|&nbsp;", "", text)
     major = r"[^、：:()（）]{2,30}[(（]\d{6}"
@@ -80,8 +80,8 @@ def read_word(file):
 def lines_of(file):
     if file in ("1999/list.doc", "2000/list.doc"):
         return read_text_lists(file)
-    if "ministry_bulletin" in file:
-        return read_bulletin(file)
+    if "ministry_bulletin" in file or "gaokao_zhitongche" in file:
+        return read_by_major(file)
     readers = {".pdf": read_pdf, ".html": read_web_table, ".xls": read_excel, ".xlsx": read_excel}
     return readers.get(Path(file).suffix, read_word)(file)
 

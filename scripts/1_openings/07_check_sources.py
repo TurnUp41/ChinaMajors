@@ -36,6 +36,8 @@ def check(source):
         except Exception as error:
             code = getattr(error, "code", "")
             online = f"no answer ({type(error).__name__}{f' {code}' if code else ''})"
+            if code in (403, 412):                      # the page is there, but it only opens for people
+                online = f"refuses scripts (HTTP {code}), please open it in a browser"
             continue
         # A web page changes a little with every visit, so its size says nothing
         if source["file"].startswith("pages/") or not size_there:

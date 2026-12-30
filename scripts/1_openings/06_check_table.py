@@ -25,7 +25,11 @@ def ministry_totals():
     count = collections.Counter((int(row["round"]), row["event"]) for row in ROWS if row["list"] == "main")
 
     for year, (both, new, changed, refused, closed, _paused, _address) in lookup.totals().items():
-        if year in (2003, 2004, 2005):                      # we have the total, but not the list
+        if year == 2003:                                    # we have the total, but not the list
+            continue
+        if year == 2004:                                    # one number for everything except the refused majors
+            together = count[year, "new"] + count[year, "changed"] + count[year, "closed"]
+            test("2004 new, changed or closed", together, int(both))
             continue
         if both:
             test(f"{year} new or changed", count[year, "new"] + count[year, "changed"], int(both))
@@ -33,9 +37,9 @@ def ministry_totals():
             test(f"{year} new", count[year, "new"], int(new))
         if changed:
             test(f"{year} changed", count[year, "changed"], int(changed))
-        if refused and year != 2009:                        # 2009: refused and closed majors only as a total
+        if refused:
             test(f"{year} refused", count[year, "refused"], int(refused))
-        if closed and year not in (2009, 2023, 2024):       # 2023 and 2024: closed majors only as a total
+        if closed and year not in (2005, 2023, 2024):       # here the closed majors exist only as a total
             test(f"{year} closed", count[year, "closed"], int(closed))
 
     # These lists were never published, so there must be no rows
@@ -64,13 +68,28 @@ NEWS_REPORTS = [
 ]
 
 
+# How many majors one province got. 2004: newspapers in March 2005. 2005: the list of Shandong's education department.
+# The second name is a university that has another authority in our table, but that the report counts too.
+PROVINCES = [
+    ("2004", "天津市", "南开大学", 42),  # Tianjin, and Nankai University
+    ("2004", "广西壮族自治区", "桂林电子工业学院", 78),  # Guangxi, and the electronics college in Guilin
+    ("2005", "山东省", "", 248),  # Shandong
+]
+
+
 def news_reports():
-    LINES.append("\n2. NUMBERS FROM NEWS REPORTS (universities that got the major in that round)")
+    LINES.append("\n2. NUMBERS FROM NEWS REPORTS AND PROVINCES")
     for year, major, reported in NEWS_REPORTS:
         universities = {row["university"] for row in ROWS
                         if row["round"] == year and row["major_zh"] == major
                         and row["event"] == "new" and not row["second_degree"]}
-        test(f"{year} {major}", len(universities), reported)
+        test(f"{year} universities that got {major}", len(universities), reported)
+
+    for year, province, one_more, reported in PROVINCES:
+        majors = [row for row in ROWS if row["round"] == year and row["list"] == "main"
+                  and row["event"] in ("new", "changed")
+                  and (row["authority_zh"] == province or row["university"] == one_more)]
+        test(f"{year} new or changed majors in {province}", len(majors), reported)
 
 
 def years_in_the_catalogue():

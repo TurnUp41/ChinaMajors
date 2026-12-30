@@ -7,8 +7,10 @@ def introduction(events):
     return [
         ("What this is", "One row = one decision of China's Ministry of Education about one major at one university in "
                          f"one year. {len(events):,} rows, {universities:,} university names, {majors:,} different majors."),
-        ("Where it comes from", "The ministry's own yearly lists. Every row names its original file; the sheet Sources "
-                                "has the addresses."),
+        ("Where it comes from", "The ministry's own yearly lists. Where its file could not be found, a reprint was used: "
+                                "from a province (2006 to 2008) or from a news or exam portal (2004, 2005, parts of 2009, "
+                                "the text of 2019). Every row names its file; the sheet Sources has the addresses and says "
+                                "who published each copy."),
     ]
 
 
@@ -26,13 +28,11 @@ SHEETS = [
 ]
 
 MISSING = [
-    ("2003, 2004, 2005", "The main lists were not found on any ministry or government page. Published totals: 2,521, 2,442 "
-                         "and 2,594 new or changed majors. For 2005 the web archive (archive.org) lists a copy of the "
-                         "ministry's own file with the new and changed majors; it was not downloaded. Only the small "
-                         "notices and second degrees of these years are in."),
-    ("2009", "292 refused and 21 closed majors exist only as totals."),
+    ("2003", "The main list was not found, neither from the ministry nor as a reprint. The ministry's totals: 2,521 new or "
+             "changed majors and 326 refused. Only the small notice and the second degrees of this year are in."),
     ("Closed majors 2023 and 2024", "The ministry only gave totals: 1,670 and 1,428 closed, and 2,220 paused in 2024."),
-    ("Refused majors", "Published only until round 2012, and not found for 2001 and 2002."),
+    ("Closed majors 2005", "Two majors, their names were not found."),
+    ("Refused majors", "Published only until round 2012, and not found for 2001 to 2004. In 2004 there were 317."),
     ("2025", "No national list was found. In 2026 the ministry published only the new catalogue; provinces and single "
              "universities reported their own results."),
     ("Before 1999", "Only in printed bulletins."),
@@ -52,8 +52,9 @@ KEEP_IN_MIND = [
                                        "says so. The possible codes are in code_options."),
     ("University names", "As printed in that year. A university that changed its name appears under both names."),
     ("Province", "authority shows who runs the university: a province or a ministry. It is not always the place. The lists "
-                 "of 2001 and 2002 name no province; it was filled in from other years where that was clear."),
-    ("Repeats", "A few second degrees were printed in two lists. repeat_of points to the first one."),
+                 "of 2001, 2002 and 2004 name no province; it was filled in from other years where that was clear."),
+    ("Repeats", "Twelve decisions were printed in two lists, half of them second degrees. repeat_of points to the other "
+                "row, so that nobody counts them twice."),
 ]
 
 MARKS = [

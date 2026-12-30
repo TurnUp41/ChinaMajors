@@ -9,7 +9,7 @@ New and closed majors in each yearly list. Where a point is hollow, the list is 
 
 ## Start here
 
-- [china_majors.xlsx](results/china_majors.xlsx) has all 57,906 decisions, one per row: the university, the major, the year, and whether the major was new, changed, closed or refused. Another sheet has one line for each of the 1,324 majors.
+- [china_majors.xlsx](results/china_majors.xlsx) has all 63,572 decisions, one per row: the university, the major, the year, and whether the major was new, changed, closed or refused. Another sheet has one line for each of the 1,372 majors.
 - [majors_pay_and_demand.xlsx](results/majors_pay_and_demand.xlsx) compares new majors with older ones for 2020 to 2026. It only contains totals from the first file, so both are needed.
 - [china_majors_note.docx](results/china_majors_note.docx) explains the first file on two pages.
 - [what-we-found.md](results/what-we-found.md) explains the second file, with all links.
@@ -38,9 +38,9 @@ Some majors carry a mark because the name misleads or the content is different. 
 
 ## How it was made
 
-1. The lists were downloaded from the ministry. For 2006 to 2008 the copies come from the education offices of Fujian and Beijing. The ministry has the list of 2019 only as a scan, so its text comes from a news portal and was checked against the scan.
+1. Most lists were downloaded from the ministry. Some of its files could not be found any more, so reprints were used instead: from an exam portal for 2004, from the news portal Sina for 2005, from the education offices of Fujian and Beijing for 2006 to 2008, and from the ministry's admissions portal and Sina for the refused and closed majors of 2009. The ministry has the list of 2019 only as a scan, so its text comes from a news portal and was checked against the scan.
 2. Every line of a list became one row. The code and the remark stay as they were printed.
-3. The old codes were linked to today's codes with the ministry's own table from 2012. Some old majors were split into several new ones, and the lists do not say which of them a university has today. These 1,650 rows are marked "split, unclear".
+3. The old codes were linked to today's codes with the ministry's own table from 2012. Some old majors were split into several new ones, and the lists do not say which of them a university has today. These 2,054 rows are marked "split, unclear".
 4. The groups are extra columns: the official class and field, the UNESCO field, and five themes (chips, AI and data, robots and smart factories, new energy, new materials). No majors were merged.
 5. For the demand, the exam office of Shandong prints the rank of the last student who got into each major at each university. A new major wins a comparison if this rank is better than that of the middle older major of the same class, at the same university, in the same year.
 
@@ -50,8 +50,9 @@ Some majors carry a mark because the name misleads or the content is different. 
 |---|---|---|
 | before 1999 | everything | there are only printed bulletins |
 | 2001, 2002 | refused majors | not found |
-| 2003, 2004, 2005 | the main lists | the totals: 2,521, 2,442 and 2,594 new or changed majors |
-| 2009 | refused and closed majors | the totals: 292 and 21 |
+| 2003 | the main list and the refused majors | the totals: 2,521 new or changed, 326 refused |
+| 2004 | refused majors | the total: 317 |
+| 2005 | which majors were closed | the total: 2 |
 | since 2013 | refused majors | no longer published |
 | 2023, 2024 | which majors were closed | the totals: 1,670 and 1,428 |
 | 2025 | the whole list | no national list found |
@@ -66,7 +67,8 @@ Claude, an AI, wrote the English names and the notes about them, and it sorted t
 
 Scripts checked these things:
 
-- Every total that the ministry printed for one of these lists is the same in the table (2006 to 2012 and 2019 to 2024).
+- Every total that the ministry printed for one of these lists is the same in the table (2004 to 2012 and 2019 to 2024).
+- The lists of 2004 and 2005 are reprints, so they were also compared with other sources. The education department of Shandong has its own list for 2005, and all 248 majors are the same. For 2004 the numbers that newspapers gave for Tianjin and Guangxi fit.
 - The lists of 2021 to 2024 were read a second time in a different way. The rows were the same, except for 5 codes of 2023 that the second way did not find.
 - A second script calculated 143 of the main numbers on demand and places again, straight from the official files. All are the same. So are the 46 ranks that two newspapers printed.
 
@@ -102,6 +104,6 @@ Each step also runs alone, for example `python -X utf8 scripts/2_demand/03_compa
 
 ## Sources and licence
 
-The lists are from the Ministry of Education (教育部), the admission tables from the exam office of Shandong (山东省教育招生考试院). The web address of every file is in [sources.txt](scripts/lookup/sources.txt) and in [SOURCES.md](sources/shandong/SOURCES.md). The files are unchanged, with one exception: of the news page with the list of 2019 only the table was kept. The pay numbers come from the yearly survey of the company 麦可思 (MyCOS). The links are in [what-we-found.md](results/what-we-found.md).
+The lists are from the Ministry of Education (教育部), the admission tables from the exam office of Shandong (山东省教育招生考试院). The web address of every file is in [sources.txt](scripts/lookup/sources.txt) and in [SOURCES.md](sources/shandong/SOURCES.md). Where a file is a reprint, the list also names who published it. The files are unchanged, except for four web pages from news, exam and admissions portals (2004, 2009 and 2019). Of these only the list itself was kept. The pay numbers come from the yearly survey of the company 麦可思 (MyCOS). The links are in [what-we-found.md](results/what-we-found.md).
 
 The MIT licence covers the code and the tables made here. It does not cover the original documents in `sources/`.

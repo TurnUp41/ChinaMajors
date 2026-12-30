@@ -52,6 +52,8 @@ SECTIONS = {
         ("Pay of badly paid majors", "Only the best-paid 30 majors are public. A new major that pays badly is invisible, "
                                      "so an average of new against older pay is not possible."),
         ("Round 2025", "The ministry has not published which university opened what in that round."),
+        ("Round 2003", "The ministry's main list of that year could not be found. So the columns that count openings are "
+                       "a little too low."),
     ],
     "How it was checked": [
         ("Totals", "Rows and places of 2022 to 2025 and the rows of 2026 are the same as in the press. For 2020 and 2021 "
@@ -67,6 +69,6 @@ SECTIONS = {
         *((f"Shandong exam office, {year}", f"{EXAM_OFFICE}{page}") for year, page in TABLE_PAGES.items()),
         ("Pay, 2025 graduates", "https://news.qq.com/rain/a/20260722A05MBT00"),
         ("National lists of majors", "The ministry's lists, see the sources in china_majors.xlsx"),
-        ("Made on", "29 December 2026"),
+        ("Made on", "30 December 2026"),
     ],
 }
