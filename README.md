@@ -5,7 +5,7 @@ Every year China's Ministry of Education publishes which university may open, re
 
 ![Line chart: new majors stay between about 1,400 and 2,700 a year, closed majors rise from 26 in 2013 to 1,670 in 2023](results/new_and_closed_majors.png)
 
-New and closed majors in each yearly list. Where a point is hollow, the list is missing and only the ministry's total is known.
+New and closed majors in each yearly list. Where a point is hollow, the list is missing and only the ministry's total is known. If you have one of these lists, [please get in touch](#can-you-fill-a-gap).
 
 ## Start here
 
@@ -63,6 +63,19 @@ If you speak Chinese, please have a look at the [list of names](data/translation
 Not every year has the same kinds of lists, so check the sheet "By year" before you compare years. If you count majors, leave out the second degrees. They are two-year add-on degrees, and one list of 2020 alone has 3,426 of them.
 
 For demand and places there is only Shandong, one of 31 provinces. Many strong universities take students there into a broad class first, and the majors inside such a class cannot be seen.
+
+### Can you fill a gap?
+
+If you have some of this data, or know where to find it, please [open an issue](https://github.com/TurnUp41/ChinaMajors/issues/new) and add the link or the file. These would help the most:
+
+- the full list of 2003
+- the names of the majors closed in 2023 and 2024
+- the national list of 2025
+- the refused majors of 2001, 2002 and 2004
+- admission tables like the ones from Shandong, but for other provinces
+- pay by major, so far I only have the 30 best-paid ones for the graduates of 2025
+
+A scan, a photo or an old news page is fine too. Please say where it comes from, and only send data that is public.
 
 ## What was checked and what was not
 
