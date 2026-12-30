@@ -166,6 +166,10 @@ HEADER_ROW = 3                                  # counted from 0, as xlsxwriter 
 FIRST_YEAR_ROW = HEADER_ROW + 1
 SUM_ROW = FIRST_YEAR_ROW + len(YEARS)
 MAIN_EVENTS = {"new": 3, "changed": 5, "closed": 6, "refused": 7, "to be inspected": 8}
+# The chart has its own three columns at the far right: event, name in the chart, colour of the line, column with our
+# count, column with the ministry's total
+CHART_LINES = {28: ("new", "New", "#257DE0", 3, 16), 29: ("closed", "Closed", "#F47230", 6, 18),
+               30: ("refused", "Refused", "#00B894", 7, 17)}
 SMALLER_LISTS = {9: ("small notice", "new"), 10: ("small notice", "registered late"), 11: ("small notice", "changed"),
                  12: ("second degree", "new"), 13: ("second degree", "refused")}
 
@@ -245,6 +249,7 @@ def by_year_sheet():
                 formula(row, column, countifs(excel_row, list=list_, event=event), count(year, list=list_, event=event))
 
         ministry_columns(sheet, formula, row, year)
+        chart_columns(sheet, row, year)
 
         if str(year) in BY_ROUND:
             rows = BY_ROUND[str(year)]
@@ -281,9 +286,11 @@ def by_year_sheet():
             "Themes count all new first degrees of the round, small notices included, second degrees left out. The jump "
             "in new energy and new materials in 2010 comes from the industry notice of July 2010. The first major called "
             "artificial intelligence dates from round 2018.",
-            "Addresses of the ministry's totals: see the end of the sheet Sources."), SUM_ROW + 2):
+            "Addresses of the ministry's totals: see the end of the sheet Sources.",
+            "Chart: where a point is hollow, the list is missing and only the ministry's total is known. The total of 2003 "
+            "includes a few changed majors."), SUM_ROW + 2):
         sheet.write(row, 0, text, plain)
-    sheet.insert_chart(SUM_ROW + 8, 0, line_chart())
+    sheet.insert_chart(SUM_ROW + 9, 0, line_chart())
 
 
 def ministry_columns(sheet, formula, row, year):
@@ -312,12 +319,36 @@ def ministry_columns(sheet, formula, row, year):
     formula(row, 20, "+".join(parts), difference)
 
 
+def only_total(year, event):
+    """The ministry's total for a year whose list we do not have. None if we have the list or know no total."""
+    if state_of_list(year, event) == "count" or year not in lookup.totals():
+        return None
+    both, _new, _changed, refused, closed, _paused, _address = lookup.totals()[year]
+    told = {"new": both, "refused": refused, "closed": closed}[event]
+    return int(told) if told else None
+
+
+def chart_columns(sheet, row, year):
+    """The numbers for the chart. It cannot read the table itself: Excel draws a cell with a word in it as zero, so
+    "total only" would look as if no major had been closed in 2023."""
+    for column, (event, name, _colour, ours, ministry) in CHART_LINES.items():
+        sheet.write(HEADER_ROW, column, f"For the chart: {name.lower()}", header)
+        sheet.set_column(column, column, 10)
+        told = only_total(year, event)
+        if told is not None:
+            sheet.write_formula(row, column, f"={letter(ministry)}{row + 1}", number, told)
+        elif state_of_list(year, event) == "count":
+            sheet.write_formula(row, column, f"={letter(ours)}{row + 1}", number, count(year, list="main", event=event))
+
+
 def line_chart():
     chart = book.add_chart({"type": "line"})
     last = FIRST_YEAR_ROW + YEARS.index(2024)       # there is no list for 2025, so the lines end one year earlier
-    for column, name, colour in ((3, "New", "#257DE0"), (6, "Closed", "#F47230"), (7, "Refused", "#00B894")):
+    for column, (event, name, colour, _ours, _ministry) in CHART_LINES.items():
+        hollow = {"fill": {"color": "#FFFFFF"}, "border": {"color": colour, "width": 1.5}}
         chart.add_series({
             "name": name,
+            "points": [None if only_total(year, event) is None else hollow for year in YEARS if year <= 2024],
             "categories": ["By year", FIRST_YEAR_ROW, 0, last, 0],
             "values": ["By year", FIRST_YEAR_ROW, column, last, column],
             "line": {"color": colour, "width": 2.25},
