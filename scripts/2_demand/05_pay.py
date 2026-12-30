@@ -1,7 +1,7 @@
-"""Step 5: pay and number of graduates per major, typed off public pages and linked to our table of openings.
+"""Step 5: pay per major, typed off a public page and linked to our table of openings.
 
-Reads scripts/lookup/pay_2025_graduates.txt and graduates_per_major.txt, the sources stand in there.
-Writes data/pay_2025_graduates_top30.csv and data/graduates_per_major_29.csv.
+Reads scripts/lookup/pay_2025_graduates.txt, the source stands in there.
+Writes data/pay_2025_graduates_top30.csv.
 
 Only the 30 best-paid majors are public. A new major with low pay cannot be seen anywhere.
 """
@@ -44,14 +44,8 @@ for place, (major, yuan) in enumerate(best_paid, 1):
         "place_in_class": f"{same_class.index(major) + 1} of {len(same_class)}"})
 write_csv(DATA / "pay_2025_graduates_top30.csv", pay, list(pay[0]))
 
-graduates = [{"code": code, "major_zh": major, "major_en": NAMES[major]["en"], "graduates_nationwide_range": number,
-              "share_of_men_percent": men, "in_national_list_since": since(major)}
-             for code, major, number, men in sorted(lookup.read("graduates_per_major.txt"))]
-write_csv(DATA / "graduates_per_major_29.csv", graduates, list(graduates[0]))
-
 print(len(pay), "best-paid majors, new ones among them:")
 for row in pay:
     if row["new_since_2012"]:
         print(f"  {row['major_zh']} ({row['major_en']}): {row['yuan_per_month']} yuan, place {row['place']}, "
               f"in its class {row['place_in_class']}")
-print(len(graduates), "majors with a number of graduates")

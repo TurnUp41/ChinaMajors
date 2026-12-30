@@ -54,7 +54,6 @@ names = lookup.major_names()
 events = csv_tables.read("china_majors_events.csv")
 years_added = csv_tables.read("years_added.csv").set_index("major_zh").round_added
 pay = csv_tables.read("pay_2025_graduates_top30.csv").set_index("major_zh").yuan_per_month
-graduates = csv_tables.read("graduates_per_major_29.csv").set_index("major_zh").graduates_nationwide_range
 
 INTERDISCIPLINARY = {"交叉学科": "Interdisciplinary Studies"}      # a new field without classes
 class_en = dict(zip(events.class_zh, events.class_en)) | INTERDISCIPLINARY
@@ -95,7 +94,6 @@ add("more_wanted", compared.sum())
 for year, group in by_year.items():
     majors[f"position_{year}"] = group.position.mean().round(0).reindex(majors.index)
 majors["pay_2025_graduates_yuan"] = pd.to_numeric(pay.reindex(majors.index))
-majors["graduates_nationwide"] = graduates.reindex(majors.index)
 csv_tables.save(majors, "by_major.csv", index=True)
 
 

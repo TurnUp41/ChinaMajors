@@ -142,7 +142,7 @@ def rows_by_major(letter):
             *(number(major[f"places_{year}"]) for year in YEARS_WITH_PLACES),
             number(major["compared"]), number(major["more_wanted"]), f'=IF({times}=0,"",{better}/{times})',
             *(number(major[f"position_{year}"]) for year in YEARS),
-            number(major["pay_2025_graduates_yuan"]), major["graduates_nationwide"]])
+            number(major["pay_2025_graduates_yuan"])])
     return rows
 
 
@@ -159,7 +159,6 @@ by_major = DataSheet("By major", [
     *((f"position_{year}", f"position inside the university, {year} (0 = most wanted, 100 = least)", 13)
       for year in YEARS),
     ("pay", "pay of 2025 graduates, yuan a month (only the 30 best-paid majors are public)", 17, WHOLE),
-    ("graduates", "graduates a year in the whole country (29 majors read)", 17),
 ], rows_by_major, header_height=100)
 
 
