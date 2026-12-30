@@ -13,6 +13,7 @@ New and closed majors in each yearly list. Where a point is hollow, the list is 
 - [majors_pay_and_demand.xlsx](results/majors_pay_and_demand.xlsx) compares new majors with older ones for 2020 to 2026. It only contains totals from the first file, so both are needed.
 - [china_majors_note.docx](results/china_majors_note.docx) explains the first file on two pages.
 - [what-we-found.md](results/what-we-found.md) explains the second file, with all links.
+- [translations.xlsx](results/translations.xlsx) is a simple list of all 1,372 Chinese majors with their English names next to them. The same list as [translations.csv](data/translations.csv) opens right here in the browser.
 
 GitHub cannot show the Excel files. Click on one and download it.
 
@@ -35,6 +36,8 @@ In the last four points "new" means that the major joined the national list afte
 The Chinese name always comes first. The English name next to it is the closest degree at a Western university, so it is often different from the literal translation. 信息管理与信息系统 is Business Information Systems here (Wirtschaftsinformatik in German), while word for word it would be Information Management and Information Systems.
 
 Some majors carry a mark because the name misleads or the content is different. One example is 金融学 (Finance). In China it is an economics degree about money, banks and markets. The business side is a separate major, 财务管理 (Corporate Finance).
+
+If you speak Chinese, please have a look at the [list of names](data/translations.csv). The most common majors come first, and the first 200 names already cover 80% of all rows in the table. If a name is wrong, open an issue here on GitHub. You can also fill in the yellow columns of [translations.xlsx](results/translations.xlsx) and attach the file to the issue.
 
 ## How it was made
 
@@ -63,7 +66,7 @@ For demand and places there is only Shandong, one of 31 provinces. Many strong u
 
 ## What was checked and what was not
 
-Claude, an AI, wrote the English names and the notes about them, and it sorted the majors into themes. Since I am not fluent in Chinese, I can not fully confirm that these names are accurate, the themes or the matching between the lists yet. If you want to test the table, the sheet "50 rows to check" in the first Excel file has 50 random rows with links to the originals.
+Claude, an AI, wrote the English names and the notes about them, and it sorted the majors into themes. Since I am not fluent in Chinese, I can not fully confirm that these names are accurate, the themes or the matching between the lists yet. On 30 December 2026 Claude went through all 1,372 names once more and corrected 64 entries, and in 34 of them the English name itself changed. They still need a look from somebody who speaks Chinese. If you want to test the table, the sheet "50 rows to check" in the first Excel file has 50 random rows with links to the originals.
 
 Scripts checked these things:
 
@@ -78,10 +81,10 @@ For the lists of 1999, 2001, 2013 and 2014 there was nothing to compare with.
 
 | Folder | Content |
 |---|---|
-| `results/` | the two Excel files, the note, the chart and the text about the findings |
+| `results/` | the Excel files, the note, the chart and the text about the findings |
 | `data/` | the same tables as CSV files, also the lists exactly as printed |
 | `sources/` | the original files of the ministry and of Shandong's exam office, and copies of the old .doc and .xls lists in newer formats |
-| `scripts/1_openings/` | the steps that build the first Excel file |
+| `scripts/1_openings/` | the steps that build the first Excel file, the note and the list of names |
 | `scripts/2_demand/` | the steps that build the second one |
 | `scripts/lookup/` | word lists: English names, classes, themes, where each file comes from |
 | `scripts/shared/` | code that several steps use |

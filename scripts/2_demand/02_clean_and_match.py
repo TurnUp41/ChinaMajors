@@ -56,8 +56,7 @@ in_2026 = {major["name"]: major for major in CATALOGUE_2026.values()}
 # For the comparison they stay in their class of 2025, because their older neighbours are there.
 in_2025_or_2026 = in_2026 | {major["name"]: major for major in CATALOGUE_2025.values()}
 
-class_en = dict(zip(events.class_zh, events.class_en)) | {"交叉学科": "Interdisciplinary Studies"}
-field_en = dict(zip(events.field_zh, events.field_en)) | {"交叉学科": "Interdisciplinary Studies"}
+group_en = dict(lookup.classes().values())              # official classes and fields: Chinese -> English
 since = {name: round_ if round_.isdigit() else "2012 or before"
          for name, round_ in zip(years_added.major_zh, years_added.round_added)}
 
@@ -72,10 +71,10 @@ rows["major_en"] = fact(lambda name: names[name]["en"])
 rows["meaning"] = fact(lambda name: names[name]["mark"])
 rows["code_2026"] = fact(CODE.get)
 rows["class_zh"] = fact(lambda name: in_2026[name]["class"] or in_2026[name]["field"])
-rows["class_en"] = rows.class_zh.map(class_en).fillna("")
+rows["class_en"] = rows.class_zh.map(group_en).fillna("")
 rows["compared_in_class"] = fact(lambda name: in_2025_or_2026[name]["class"])
 rows["field_zh"] = fact(lambda name: in_2026[name]["field"])
-rows["field_en"] = rows.field_zh.map(field_en).fillna("")
+rows["field_en"] = rows.field_zh.map(group_en).fillna("")
 rows["in_national_list_since_round"] = fact(since.get)
 
 

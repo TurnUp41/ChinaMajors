@@ -41,8 +41,9 @@ MISSING = [
 KEEP_IN_MIND = [
     ("Openings, not students", "The lists say that a major may start. They do not say how many students it has, or if it "
                                "really started."),
-    ("English names", "Claude, an AI, wrote them; no official English list was found. The name is the closest Western "
-                      "degree, not a word-for-word translation. No person has checked them yet."),
+    ("English names", "Claude, an AI, wrote them; no official English list of today's majors was found. The name is the "
+                      "closest Western degree, not a word-for-word translation. No person has checked them yet. "
+                      "translations.xlsx is a simple list for checking them."),
     ("Live and fixed numbers", "Only the sheet By year counts live. The counts on the sheets Majors and Themes are fixed "
                                "numbers from the day this file was built, because thousands of formulas would make Excel "
                                "slow."),

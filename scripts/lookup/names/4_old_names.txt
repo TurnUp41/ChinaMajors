@@ -34,9 +34,9 @@
 导演|Directing (Theatre and Film)|Directing|||0215
 艺术学|Art Studies|||Theory and history of the arts.|0213
 影视学|Film and Television Studies||||0211
-广播影视编导|Radio, Film and Television Directing||||0211
+广播影视编导|Radio, Film and Television Directing and Production|Radio, Film and Television Writing and Directing|||0211
 照明艺术|Lighting Design for Stage and Film|Lighting Art|||0211
-会展艺术与技术|Exhibition Design|Exhibition Art and Technology|||0212
+会展艺术与技术|Exhibition Design|Convention and Exhibition Art and Technology|||0212
 音乐科技与艺术|Music Technology and Art||||0211
 数字游戏设计|Game Design|Digital Game Design|||0211
 数字电影技术|Digital Film Technology||||0211
@@ -98,7 +98,7 @@
 给水排水工程|Water Supply and Wastewater Engineering|Water Supply and Drainage Engineering|||0732
 景观建筑设计|Landscape Architecture and Design|Landscape Architectural Design|||0731
 建筑设施智能技术|Smart Building Technology|Intelligent Technology for Building Facilities|||0732
-景观学|Landscape Studies||||0731
+景观学|Landscape Architecture|Landscape Studies||Became 风景园林 in 2012.|0731
 总图设计与工业运输|Industrial Site Layout and Transport|General Layout Design and Industrial Transport|||0732
 建筑节能技术与工程|Energy-Efficient Building Engineering|Building Energy-Saving Technology and Engineering|||0732
 港口海岸及治河工程|Port, Coastal and River Engineering||||0732
@@ -129,7 +129,7 @@
 营养学|Nutrition|Nutrition Science|||0915
 医学检验|Medical Laboratory Science|Medical Laboratory Testing|||0914
 视光学|Optometry||||0914
-康复医学|Rehabilitation Medicine||||0915
+康复医学|Rehabilitation Therapy|Rehabilitation Medicine|L|Early name of 康复治疗学. Trains therapists, not doctors.|0915
 医学技术|Medical Technology||||0914
 听力学|Audiology||||0915
 医学实验学|Medical Laboratory Studies|Medical Experimental Science|||0914
@@ -147,7 +147,7 @@
 连锁经营管理|Retail Chain Management|Chain Store Management|||0416
 商务策划管理|Business Planning|Business Planning Management|||0413
 公共政策学|Public Policy|Public Policy Studies|||0312
-公共管理|Public Management|Public Administration|||0413
+公共管理|Public Management||||0413
 国防教育与管理|Defence Education and Management|National Defence Education and Management|||1031
 航运管理|Shipping Management||||1041
 公共安全管理|Public Safety Management||||1032

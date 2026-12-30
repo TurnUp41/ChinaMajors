@@ -5,11 +5,11 @@
 2025,智能视听工程,Smart Audio and Video Engineering,,中国传媒大学,ordinary,2.0,20471,15.0,17.0,14851.0,False,2024,电子信息类,,A033
 2025,国际邮轮管理,Cruise Line Management,,上海海事大学,ordinary,2.0,32657,6.0,9.0,,,2024,旅游管理类,,A254
 2025,低空技术与工程,Low-Altitude Flight Technology,,南京航空航天大学,ordinary,3.0,9150,4.0,24.0,,,2024,交叉学科,,A287
-2025,老年医学与健康,Geriatrics and Healthy Ageing,,南昌大学,ordinary,3.0,51981,49.0,50.0,48688.0,False,2024,医学技术类,,A403
+2025,老年医学与健康,Health Care Management for Older People,,南昌大学,ordinary,3.0,51981,49.0,50.0,48688.0,False,2024,医学技术类,,A403
 2025,医疗器械与装备工程,Medical Device Engineering,,山东第一医科大学,ordinary,20.0,91713,10.0,32.0,128543.5,True,2024,交叉学科,,A439
 2025,药物经济与管理,Drug Economics and Management,,山东中医药大学,ordinary,30.0,187466,30.0,31.0,159043.5,False,2024,药学类,,A441
 2025,时空信息工程,Spatiotemporal Information Engineering,,武汉大学,ordinary,10.0,3226,4.0,4.0,2951.0,False,2024,测绘类,,A486
-2025,老年医学与健康,Geriatrics and Healthy Ageing,,宁夏医科大学,ordinary,1.0,158686,16.0,22.0,151335.0,False,2024,医学技术类,,A752
+2025,老年医学与健康,Health Care Management for Older People,,宁夏医科大学,ordinary,1.0,158686,16.0,22.0,151335.0,False,2024,医学技术类,,A752
 2025,智慧应急,Smart Emergency Management,,防灾科技学院,ordinary,3.0,133048,6.0,20.0,,,2024,安全科学与工程类,,B775
 2025,婴幼儿发展与健康管理,Infant and Toddler Care,,山东女子学院,ordinary,30.0,174790,15.0,34.0,,,2024,教育学类,,C331
 2025,婴幼儿发展与健康管理,Infant and Toddler Care,,山东外国语职业技术大学,vocational university,50.0,254035,,,,,2024,教育学类,,D387
@@ -23,7 +23,7 @@
 2026,碳中和科学与工程,Carbon Neutrality Engineering,,华北电力大学(北京),ordinary,,17071,24.0,30.0,,,2024,交叉学科,物理、化学,A054
 2026,药物经济与管理,Drug Economics and Management,,天津中医药大学,ordinary,,101281,14.0,14.0,45661.0,False,2024,药学类,物理、化学,A063
 2026,核医学工程,Nuclear Medicine Engineering,,山西医科大学,ordinary,,116879,16.0,29.0,138007.0,True,2025,医学技术类,物理、化学,A114
-2026,老年医学与健康,Geriatrics and Healthy Ageing,,山西医科大学,ordinary,,233271,29.0,29.0,138007.0,False,2024,医学技术类,物理、化学,A114
+2026,老年医学与健康,Health Care Management for Older People,,山西医科大学,ordinary,,233271,29.0,29.0,138007.0,False,2024,医学技术类,物理、化学,A114
 2026,低空技术与工程,Low-Altitude Flight Technology,,内蒙古大学,ordinary,,31006,13.0,62.0,,,2024,交叉学科,物理、化学,A126
 2026,碳中和科学与工程,Carbon Neutrality Engineering,,沈阳航空航天大学,ordinary,,51503,20.0,30.0,,,2024,交叉学科,物理、化学,A143
 2026,低空技术与工程,Low-Altitude Flight Technology,,沈阳航空航天大学,ordinary,,31631,12.0,30.0,,,2024,交叉学科,物理、化学,A143
@@ -51,7 +51,7 @@
 2026,药物经济与管理,Drug Economics and Management,,安徽中医药大学,ordinary,,217433,28.0,29.0,117952.0,False,2024,药学类,物理、化学,A369
 2026,健康与医疗保障,Health Insurance and Health Care Policy,,安徽中医药大学,ordinary,,218336,29.0,29.0,137846.0,False,2024,医学技术类,物理、化学,A369
 2026,人工智能教育,AI Teacher Training,(师范类),安徽师范大学,teacher training,,81301,,,,,2024,教育学类,不限,A370
-2026,老年医学与健康,Geriatrics and Healthy Ageing,,南昌大学,ordinary,,48852,50.0,52.0,48683.0,False,2024,医学技术类,物理、化学,A403
+2026,老年医学与健康,Health Care Management for Older People,,南昌大学,ordinary,,48852,50.0,52.0,48683.0,False,2024,医学技术类,物理、化学,A403
 2026,工业软件,Industrial Software,,东华理工大学,ordinary,,156233,15.0,35.0,89292.0,False,2024,计算机类,物理、化学,A405
 2026,低空技术与工程,Low-Altitude Flight Technology,,南昌航空大学,ordinary,,42223,8.0,38.0,,,2024,交叉学科,物理、化学,A406
 2026,低空技术与工程,Low-Altitude Flight Technology,,青岛科技大学,ordinary,,61347,21.0,46.0,,,2024,交叉学科,物理、化学,A426
@@ -59,7 +59,7 @@
 2026,健康与医疗保障,Health Insurance and Health Care Policy,,山东第一医科大学,ordinary,,165702,34.0,34.0,126894.0,False,2024,医学技术类,物理、化学,A439
 2026,医疗器械与装备工程,Medical Device Engineering,,山东第一医科大学,ordinary,,97139,8.0,34.0,126894.0,True,2024,交叉学科,物理、化学,A439
 2026,药物经济与管理,Drug Economics and Management,,山东中医药大学,ordinary,,188268,32.0,32.0,161912.5,False,2024,药学类,物理、化学,A441
-2026,老年医学与健康,Geriatrics and Healthy Ageing,,山东中医药大学,ordinary,,185613,31.0,32.0,166772.0,False,2024,医学技术类,物理、化学,A441
+2026,老年医学与健康,Health Care Management for Older People,,山东中医药大学,ordinary,,185613,31.0,32.0,166772.0,False,2024,医学技术类,物理、化学,A441
 2026,药物经济与管理,Drug Economics and Management,(地方专项计划),山东中医药大学,restricted pool,,203789,,,,,2024,药学类,物理、化学,A441
 2026,人工智能教育,AI Teacher Training,(师范类),曲阜师范大学,teacher training,,102439,,,,,2024,教育学类,不限,A446
 2026,集成电路科学与工程,Integrated Circuit (Chip) Engineering,,郑州轻工业大学,ordinary,,87158,17.0,42.0,,,2024,交叉学科,物理、化学,A462
@@ -87,9 +87,9 @@
 2026,低空技术与工程,Low-Altitude Flight Technology,,长安大学,ordinary,,21907,5.0,19.0,,,2024,交叉学科,物理、化学,A710
 2026,碳中和科学与工程,Carbon Neutrality Engineering,,延安大学,ordinary,,118799,4.0,10.0,,,2024,交叉学科,物理、化学,A719
 2026,人工智能教育,AI Teacher Training,,宁夏大学,ordinary,,76598,36.0,48.0,,,2024,教育学类,物理,A749
-2026,老年医学与健康,Geriatrics and Healthy Ageing,,宁夏医科大学,ordinary,,165576,11.0,22.0,178430.0,True,2024,医学技术类,物理、化学,A752
+2026,老年医学与健康,Health Care Management for Older People,,宁夏医科大学,ordinary,,165576,11.0,22.0,178430.0,True,2024,医学技术类,物理、化学,A752
 2026,智慧城市与空间规划,Smart Cities and Spatial Planning,,新疆农业大学,ordinary,,257901,50.0,54.0,,,2024,交叉学科,物理、化学,A758
-2026,老年医学与健康,Geriatrics and Healthy Ageing,,新疆医科大学,ordinary,,234316,27.0,29.0,202705.0,False,2024,医学技术类,物理、化学,A760
+2026,老年医学与健康,Health Care Management for Older People,,新疆医科大学,ordinary,,234316,27.0,29.0,202705.0,False,2024,医学技术类,物理、化学,A760
 2026,数字文旅,Digital Culture and Tourism,,新疆财经大学,ordinary,,275805,42.0,42.0,200477.0,False,2025,旅游管理类,物理,A766
 2026,数字贸易,Digital Trade,,辽宁对外经贸学院,ordinary,,297529,13.0,26.0,261267.0,False,2025,经济与贸易类,不限,A841
 2026,数字金融,Digital Finance,,辽宁对外经贸学院,ordinary,,261260,5.0,26.0,260154.0,False,2025,金融学类,不限,A841

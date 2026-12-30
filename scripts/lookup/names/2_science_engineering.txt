@@ -31,7 +31,7 @@
 气象技术与工程|Meteorological Technology and Engineering||||
 地球系统科学|Earth System Science||||
 海洋科学|Oceanography|Marine Science|||
-海洋技术|Marine Technology||||
+海洋技术|Ocean Observation Technology|Marine Technology|L|Remote sensing, underwater acoustics and data processing for the sea. Not shipbuilding.|
 海洋资源与环境|Marine Resources and Environment||||
 军事海洋学|Military Oceanography||||
 海洋科学与技术|Marine Science and Technology||||
@@ -41,14 +41,14 @@
 行星科学|Planetary Science||||0533
 地质学|Geology||||
 地球化学|Geochemistry||||
-地球信息科学与技术|Geoinformation Science and Technology||||
+地球信息科学与技术|Geoinformatics and Geophysics|Earth Information Science and Technology|L|Geology and geophysics with remote sensing and data processing. The degree for maps and GIS alone is 地理信息科学.|
 古生物学|Palaeontology||||
 @0511
 生物科学|Biology|Biological Science||At teacher universities it often trains biology teachers.|
 生物技术|Biotechnology||||0512
 生物信息学|Bioinformatics||||
 生态学|Ecology||||0521
-整合科学|Integrated Science|||Physics, chemistry and biology taught as one subject.|0588
+整合科学|Integrated Science (Life Sciences)|Integrated Science||A life science degree that draws on maths, physics, chemistry and computing.|0588
 神经科学|Neuroscience||||
 @0313
 心理学|Psychology||||
@@ -105,7 +105,7 @@
 智能材料与结构|Smart Materials and Structures||||
 光电信息材料与器件|Optoelectronic Materials and Devices||||
 生物材料|Biomaterials||||
-材料智能技术|Intelligent Materials Technology|||AI and data methods for materials.|
+材料智能技术|AI for Materials Engineering|Materials Intelligence Technology|L|AI and data methods for designing and making materials. Not smart materials.|
 电子信息材料|Electronic Materials|Electronic Information Materials|||
 软物质科学与工程|Soft Matter Science and Engineering||||
 稀土材料科学与工程|Rare Earth Materials Science and Engineering||||
@@ -121,7 +121,7 @@
 智能电网信息工程|Smart Grid Engineering|Smart Grid Information Engineering|||
 光源与照明|Lighting Engineering|Light Sources and Lighting|||
 电气工程与智能控制|Electrical Engineering and Smart Control|Electrical Engineering and Intelligent Control|||
-电机电器智能化|Smart Electrical Machines|Intelligent Electrical Machines and Appliances|||
+电机电器智能化|Smart Electrical Machines and Switchgear|Intelligent Electrical Machines and Apparatus|||
 电缆工程|Cable Engineering||||
 能源互联网工程|Smart Energy Networks|Energy Internet Engineering|L|Links power, heat, gas and storage in one network. Not about the internet.|
 智慧能源工程|Smart Energy Engineering||||
@@ -165,7 +165,7 @@
 信息安全|Information Security||||0612
 物联网工程|Internet of Things Engineering||||0612
 数字媒体技术|Digital Media Technology||||0211
-智能科学与技术|Intelligent Systems|Intelligence Science and Technology|L|The older name of an AI degree. Nothing to do with secret services.|
+智能科学与技术|Intelligent Systems|Intelligence Science and Technology|L|An AI degree that is older than 人工智能 and still runs beside it. Nothing to do with secret services.|
 空间信息与数字技术|Geospatial Information Technology|Spatial Information and Digital Technology|||
 电子与计算机工程|Electronic and Computer Engineering||||0714
 数据科学与大数据技术|Data Science (Computing)|Data Science and Big Data Technology||In the computer science class.|
@@ -210,7 +210,7 @@
 制药工程|Pharmaceutical Engineering||||
 资源循环科学与工程|Recycling and Circular Economy Engineering|Resource Recycling Science and Engineering|||0712
 能源化学工程|Fuel and Energy Chemical Engineering|Energy Chemical Engineering||Coal, oil and gas turned into fuels and chemicals.|
-化学工程与工业生物工程|Chemical and Industrial Bioengineering|Chemical Engineering and Industrial Bioengineering|||
+化学工程与工业生物工程|Chemical and Biochemical Engineering|Chemical Engineering and Industrial Bioengineering|||
 化工安全工程|Chemical Safety Engineering||||1022
 涂料工程|Paint and Coatings Engineering|Coatings Engineering|||
 精细化工|Fine Chemicals|Fine Chemical Engineering|||
@@ -249,7 +249,7 @@
 交通运输|Transport Planning and Operations|Transportation|||
 交通工程|Traffic Engineering||||0732
 航海技术|Nautical Science|Navigation Technology||Trains ship's officers.|
-轮机工程|Marine Engineering|Turbine Engineering|L|Trains ship's engineers. Literally ship machinery.|0716
+轮机工程|Marine Engineering|Ship Machinery Engineering||Trains ship's engineers.|0716
 飞行技术|Pilot Training|Flight Technology|||
 交通设备与控制工程|Transport Equipment and Control Engineering||||0716
 救助与打捞工程|Maritime Rescue and Salvage|Rescue and Salvage Engineering|||
@@ -269,7 +269,7 @@
 飞行器设计与工程|Aircraft and Spacecraft Design|Flight Vehicle Design and Engineering|||
 飞行器制造工程|Aircraft and Spacecraft Manufacturing|Flight Vehicle Manufacturing Engineering|||
 飞行器动力工程|Aerospace Propulsion (Aircraft and Rocket Engines)|Flight Vehicle Propulsion Engineering|||
-飞行器环境与生命保障工程|Aerospace Life Support Engineering|Flight Vehicle Environment and Life Support Engineering|||
+飞行器环境与生命保障工程|Aerospace Environmental Control and Life Support|Flight Vehicle Environment and Life Support Engineering||Temperature, pressure and life support inside aircraft and spacecraft.|
 飞行器质量与可靠性|Aerospace Quality and Reliability|Flight Vehicle Quality and Reliability|||
 飞行器适航技术|Aircraft Certification and Airworthiness|Flight Vehicle Airworthiness Technology|||
 飞行器控制与信息工程|Flight Control and Avionics|Flight Vehicle Control and Information Engineering|||
@@ -280,11 +280,11 @@
 @1031
 武器系统与工程|Weapon Systems Engineering|Weapon Systems and Engineering|||
 武器发射工程|Weapon Launch Engineering||||
-探测制导与控制技术|Detection, Guidance and Control Technology||||
+探测制导与控制技术|Detection, Guidance and Control Technology|||A weapons major: finding, tracking and homing in on a target.|
 弹药工程与爆炸技术|Ammunition and Explosives Engineering|Ammunition Engineering and Explosion Technology|||
 特种能源技术与工程|Explosives and Propellants|Special Energy Technology and Engineering|L|Special energy means explosives and rocket fuel.|
 装甲车辆工程|Armoured Vehicle Engineering||||
-信息对抗技术|Electronic Warfare|Information Countermeasure Technology|L|Jamming and protecting military signals.|
+信息对抗技术|Electronic and Information Warfare|Information Countermeasure Technology|L|Jamming and protecting military signals, and network security.|
 智能无人系统技术|Autonomous Unmanned Systems|Intelligent Unmanned Systems Technology|||
 @0713
 核工程与核技术|Nuclear Engineering|Nuclear Engineering and Technology|||
@@ -348,7 +348,7 @@
 智慧应急|Smart Emergency Management|Smart Emergency Response|||1032
 @0711
 生物工程|Bioprocess Engineering|Bioengineering|L|Fermentation and bioreactors. In the West bioengineering often means medical technology.|
-生物制药|Biopharmaceuticals|Biopharmacy|||0916
+生物制药|Biopharmaceuticals|Biological Drug Manufacturing|||0916
 合成生物学|Synthetic Biology||||0512
 @1032
 刑事科学技术|Forensic Science|Criminal Science and Technology|||

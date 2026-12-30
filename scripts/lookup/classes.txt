@@ -104,3 +104,5 @@
 1303|戏剧与影视学类|Theatre, Film and Television
 1304|美术学类|Fine Arts
 1305|设计学类|Design
+# 14 is new in the catalogue of 2026 and has no classes. The majors of class 0832 moved there.
+14|交叉学科|Interdisciplinary Studies

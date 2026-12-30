@@ -5,7 +5,7 @@
 @0223
 哲学|Philosophy|||Marxist philosophy is a core part.|
 逻辑学|Logic||||
-宗教学|Religious Studies||D|Study of religions from the outside. No theology and no training for clergy.|0221
+宗教学|Religious Studies|||Study of the world's religions, with the Marxist theory of religion as a core part. No theology and no training for clergy.|0221
 伦理学|Ethics||||
 @0311
 经济学|Economics|||Marxist political economy is a compulsory part.|
@@ -15,7 +15,7 @@
 商务经济学|Business Economics||||
 能源经济|Energy Economics||||
 劳动经济学|Labour Economics||||
-经济工程|Economic Engineering||D|Economics with engineering and data methods. Hardly any Western degree has this name.|
+经济工程|Industrial Engineering and Management|Economic Engineering|L|Economics combined with engineering, often for building and property. In German Wirtschaftsingenieurwesen.|
 数字经济|Digital Economics|Digital Economy|||
 财政学|Public Finance|Finance (of the State)|L|State budget and taxes, in German Finanzwissenschaft. Not company finance.|
 税收学|Taxation||||0411
@@ -34,7 +34,7 @@
 金融审计|Auditing of Banks and Financial Markets|Financial Audit|L|Checks the financial sector. The audit of company accounts is 审计学.|0411
 @0311
 国际经济与贸易|International Economics and Trade||D|Economics plus hands-on foreign trade: contracts, customs, shipping. More practical than a Western degree in international economics.|
-贸易经济|Commerce and Distribution|Trade Economics|L|Mostly trade inside China: wholesale and retail. Foreign trade is 国际经济与贸易.|0416
+贸易经济|Commerce and Distribution|Trade Economics|L|Wholesale, retail and trading firms at home and abroad. Foreign trade on its own is 国际经济与贸易.|0416
 国际经济发展合作|International Development Cooperation|International Economic Development Cooperation|||
 @0421
 法学|Law|||A four-year bachelor. The degree field with the same name is much wider: it also covers politics, sociology and police studies.|
@@ -42,7 +42,7 @@
 监狱学|Prison Administration|Prison Studies|||1032
 信用风险管理与法律防控|Credit Risk and Law|Credit Risk Management and Legal Prevention|||
 国际经贸规则|International Economic Law|International Economic and Trade Rules|||
-司法警察学|Court and Prison Policing|Judicial Police Studies|||1032
+司法警察学|Court and Prosecution Office Policing|Judicial Police Studies|L|Trains the police officers of courts and prosecution offices. Not detectives.|1032
 社区矫正|Probation and Community Corrections|Community Corrections|||0923
 纪检监察|Party Discipline and Anti-Corruption Supervision|Discipline Inspection and Supervision|C|Trains staff for the Communist Party's discipline bodies and the state anti-corruption agency.|0312
 国际法|International Law||||
@@ -72,7 +72,7 @@
 马克思主义理论|Marxist Theory||C|A full degree here; in Europe only a topic inside other subjects.|
 工会学|Trade Union Studies||D|Trains staff for China's single, state-led union federation.|0413
 @1032
-治安学|Public Order Policing|Public Order Studies|||
+治安学|Policing and Public Safety|Public Order Studies||General police work: minor offences, crime prevention and public safety crises.|
 侦查学|Criminal Investigation||||
 边防管理|Border Control|Frontier Defence Management|||
 禁毒学|Drug Law Enforcement|Drug Control Studies|||
@@ -82,7 +82,7 @@
 消防指挥|Fire Service Command||||
 警卫学|Close Protection|Guard Studies||Protection of leaders and state guests.|
 公安情报学|Police Intelligence|Public Security Intelligence|||
-犯罪学|Criminology||||0314
+犯罪学|Criminology||D|A police major: crime prevention and work with offenders. In Europe it is a social science.|0314
 公安管理学|Police Management|Public Security Management|||
 涉外警务|International Policing|Foreign-Related Police Work|||
 国内安全保卫|Domestic Security Policing|Domestic Security Protection|C|The part of the police that deals with threats to the political system.|
@@ -109,7 +109,7 @@
 卫生教育|Health Teacher Training|Health Education|||0114
 认知科学与技术|Cognitive Science and Technology||||0313
 融合教育|Inclusive Education||||
-劳动教育|Labour Education||C|Trains teachers for the school subject labour: practical work and a work ethic.|0114
+劳动教育|Labour Education||D|Trains teachers for the school subject labour: practical work and a work ethic. In Germany the nearest subject is Arbeitslehre.|0114
 家庭教育|Family and Parenting Education|Family Education|||
 孤独症儿童教育|Education of Children with Autism||||
 人工智能教育|AI Teacher Training|Artificial Intelligence Education|||0114
@@ -145,7 +145,7 @@
 数字人文|Digital Humanities||||
 中国古典学|Chinese Classics||D|Old Chinese texts and thought, not Greek and Latin.|
 汉学与中国学|Sinology and China Studies||||
-应用中文|Professional Chinese Writing and Communication|Applied Chinese|||
+应用中文|Professional Chinese and Intercultural Communication|Applied Chinese||Using Chinese at work in culture, education, trade and tourism.|
 @0231
 英语|English Studies|English||Strong focus on language skills.|
 俄语|Russian||||
@@ -191,7 +191,7 @@
 瑞典语|Swedish||||
 塞尔维亚语|Serbian||||
 土耳其语|Turkish||||
-希腊语|Greek||||
+希腊语|Modern Greek|Greek|||
 匈牙利语|Hungarian||||
 意大利语|Italian||||
 泰米尔语|Tamil||||
@@ -231,7 +231,7 @@
 茨瓦纳语|Tswana||||
 恩德贝莱语|Ndebele||||
 科摩罗语|Comorian||||
-克里奥尔语|Creole||||
+克里奥尔语|Creole|||Which Creole is meant is not clear. A newspaper report of 2017 points to the Caribbean.|
 绍纳语|Shona||||
 提格雷尼亚语|Tigrinya||||
 白俄罗斯语|Belarusian||||
@@ -249,7 +249,7 @@
 卢森堡语|Luxembourgish||||
 卢旺达语|Kinyarwanda||||
 纽埃语|Niuean||||
-皮金语|Pidgin (Pacific)|Pidgin|||
+皮金语|Tok Pisin|Pidgin||The pidgin language of Papua New Guinea.|
 切瓦语|Chichewa||||
 塞苏陀语|Sesotho||||
 桑戈语|Sango||||
@@ -263,14 +263,14 @@
 数字出版|Digital Publishing||||
 时尚传播|Fashion Communication||||
 国际新闻与传播|International Journalism and Communication||||
-会展|Event and Exhibition Studies|Exhibition|||0414
+会展|Event and Exhibition Studies|Conventions and Exhibitions|||0414
 @0222
 历史学|History||||
 世界史|History outside China|World History|D|All history except China's. In Europe world history means links between all regions.|
 考古学|Archaeology||||
 文物与博物馆学|Museum and Heritage Studies|Cultural Relics and Museology|||0322
-文物保护技术|Heritage Conservation|Cultural Relic Protection Technology|||
-外国语言与外国历史|Foreign Languages and History||||
+文物保护技术|Conservation of Cultural Objects|Cultural Relic Protection Technology||Analysis and restoration of museum pieces and archaeological finds.|
+外国语言与外国历史|Foreign Languages and Foreign History||||
 文化遗产|Cultural Heritage||||
 古文字学|Early Chinese Writing|Palaeography|D|Oracle bones, bronze and bamboo texts, not European manuscripts.|
 科学史|History of Science||||

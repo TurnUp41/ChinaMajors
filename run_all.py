@@ -1,6 +1,6 @@
 """Runs all steps in the right order. Start it from the main folder:
 
-    python run_all.py               the tables, the two Excel files, the note and the chart
+    python run_all.py               the tables, the Excel files, the note and the chart
     python run_all.py --checks      the same, and then all checks
     python run_all.py --online      also asks the web whether the original files are still there
 

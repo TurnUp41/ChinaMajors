@@ -35,7 +35,7 @@
 社会福利|Social Welfare||||0923
 社会福祉|Social Welfare||||0923
 终身教育|Lifelong Learning|Lifelong Education|||0111
-老年工程|Technology for Older People|Engineering for the Elderly|||0914
+老年工程|Services and Facilities for Older People|Engineering for the Elderly|L|A management degree, asked for by a university of architecture.|0921
 航空器运行控制|Flight Operations Control|Aircraft Operation Control|||1041
 计算机信息管理教育|Computer Information Management, Vocational Teacher Training|Computer Information Management Education|||0114
 轨道工程|Railway Track Engineering|Track Engineering|||0732
@@ -46,14 +46,14 @@
 鞋类设计|Footwear Design||||0212
 三七开发与利用|Growing and Using Sanqi (Medicinal Plant)|Sanqi Development and Use|C|Sanqi, Panax notoginseng, is a medicinal root from Yunnan.|0811
 东南亚法|Law of Southeast Asia|Southeast Asian Law|||0421
-中(蒙)西医结合医学|Combined Chinese, Mongolian and Western Medicine||C|Doctors trained in several systems.|0912
+中(蒙)西医结合医学|Combined Chinese (Mongolian) and Western Medicine||C|Trains doctors in Western medicine and in Chinese or Mongolian medicine.|0912
 中医健康医学|Health Care in Chinese Medicine|Chinese Medicine for Health|C|A branch of Chinese medicine.|0917
 中医美容学|Cosmetic Treatment in Chinese Medicine|Chinese Medical Cosmetology|C|A branch of Chinese medicine.|0917
 中西医美容医学|Aesthetic Medicine, Chinese and Western|Chinese and Western Aesthetic Medicine|C|Doctors trained in both systems.|0912
 临床工程学|Clinical Engineering||||0914
-临床心理学|Clinical Psychology||||0313
+临床心理学|Clinical Psychology||D|A five-year medical degree here. In Europe mostly a master's degree after psychology.|0313
 云计算|Cloud Computing||||0612
-交通信号及控制|Traffic Signals and Control||||0714
+交通信号及控制|Railway and Traffic Signalling|Traffic Signals and Control||Asked for by a former railway college.|0714
 交通控制工程|Traffic Control Engineering||||0714
 交通材料科学与工程|Materials for Transport Engineering|Transport Materials Science and Engineering|||0732
 京剧表演|Peking Opera Performance||C|Traditional Chinese opera.|0215
@@ -79,7 +79,7 @@
 农业信息工程|Agricultural Information Technology|Agricultural Information Engineering|||0613
 冰雪运动训练|Winter Sports Coaching|Ice and Snow Sports Training|||1014
 冶金装备与过程控制|Metallurgical Equipment and Process Control||||0715
-分子医学健康管理|Molecular Medicine and Health Management||||0912
+分子医学健康管理|Health Management Based on Molecular Medicine|Molecular Medicine Health Management|||0912
 分析科学与检测技术|Analytical Science and Testing Technology||||0531
 创造工程与创新管理|Creativity and Innovation Management|Creation Engineering and Innovation Management|||0413
 动漫与应用日语|Anime, Manga and Applied Japanese|Animation and Applied Japanese|||0231
@@ -92,7 +92,7 @@
 医学动画|Medical Animation||||0211
 医学物理|Medical Physics||||0533
 历史与社会|History and Social Studies Teacher Training|History and Society|L|History and social studies as one school subject.|0114
-古典学|Classics|Classical Studies|||0232
+古典学|Classics|Classical Studies|D|Asked for by Renmin University, where it means Greek and Latin together with old Chinese texts.|0232
 合成燃料工程|Synthetic Fuel Engineering||||0711
 商务代理|Commercial Agency|Business Agency|||0416
 商务汉语|Business Chinese||||0231
@@ -114,8 +114,8 @@
 建筑装饰与材料工程|Building Decoration and Materials|Building Decoration and Materials Engineering|||0732
 形象设计|Personal Styling|Image Design|L|Hair, make-up and clothing.|1012
 影视戏剧编创|Screenwriting and Playwriting|Film, Television and Theatre Writing|||0232
-微无创医学|Minimally Invasive Medicine|Minimally Invasive and Non-Invasive Medicine|||0912
-房地产开发经营与中介|Real Estate Development and Brokerage||||0413
+微无创医学|Minimally Invasive and Non-Invasive Medicine||D|A first degree here. In Europe part of specialist training after the medical degree.|0912
+房地产开发经营与中介|Real Estate Development and Brokerage|Real Estate Development, Operation and Brokerage|||0413
 技术经纪|Technology Transfer|Technology Brokerage|||0413
 拍卖与典当管理|Auction and Pawnbroking Management||||0416
 教育康复|Rehabilitation for Children with Special Needs|Educational Rehabilitation|||0915
@@ -132,12 +132,12 @@
 机场管理与工程|Airport Management and Engineering||||1041
 机械再制造工程|Remanufacturing Engineering|Machinery Remanufacturing Engineering||Used machines rebuilt to the standard of new ones.|0715
 材料表面科学与工程|Surface Engineering of Materials|Materials Surface Science and Engineering|||0722
-检验医学|Laboratory Medicine||||0914
+检验医学|Laboratory Medicine||D|A first degree here. In Europe a specialisation after the medical degree.|0912
 森林游憩与公园管理|Forest Recreation and Park Management||||0522
 概率与精算|Probability and Actuarial Science||||0542
 模具工程|Die and Mould Engineering|Mould Engineering|||0715
 民商法学|Civil and Commercial Law||||0421
-民间艺术表演|Folk Art Performance||||0215
+民间艺术表演|Chinese Folk Performing Arts|Folk Art Performance|C||0215
 气象探测技术|Weather Observation Technology|Meteorological Observation Technology|||0532
 汉英双语|Chinese-English Bilingual Studies|Chinese-English Bilingualism|||0231
 油气加工工程|Oil and Gas Processing|Oil and Gas Processing Engineering|||0711
@@ -146,8 +146,8 @@
 注册会计师|Chartered Accountancy|Certified Public Accountant|||0411
 流体传动与控制工程|Hydraulic and Pneumatic Engineering|Fluid Power Transmission and Control Engineering|||0715
 海关法|Customs Law||||0421
-海洋和地球资源探测与开发|Exploration of Marine and Earth Resources||||0724
-海洋油气钻采与集输工程|Offshore Oil and Gas Drilling and Transport||||0724
+海洋和地球资源探测与开发|Exploration and Development of Marine and Earth Resources||||0724
+海洋油气钻采与集输工程|Offshore Oil and Gas Drilling, Production and Transport|Offshore Oil and Gas Drilling, Production, Gathering and Transport Engineering|||0724
 海洋测绘|Hydrographic Surveying|Marine Surveying and Mapping|||0532
 海洋生物工程|Marine Biotechnology|Marine Bioengineering|||0512
 涉外护理|International Nursing|Foreign-Related Nursing|||0913
@@ -220,7 +220,7 @@
 边防通信|Border Guard Communications|Frontier Defence Communications|||1032
 运动休闲管理|Sport and Leisure Management||||1014
 遥感信息工程|Remote Sensing|Remote Sensing Information Engineering|||0532
-部队后勤管理|Military Logistics|Troop Logistics Management|||1031
+部队后勤管理|Armed Police and Coast Guard Logistics|Troop Logistics Management||Asked for by the coast guard academy.|1032
 酿造与发酵工程|Brewing and Fermentation Engineering||||0721
 金融安全信息装备技术|Security Technology for Banks|Financial Security Information Equipment Technology|||0612
 金融管理与实务|Banking and Finance Practice|Financial Management and Practice|||0412
@@ -237,7 +237,7 @@
 食用菌|Edible Mushrooms|Edible Fungi|||0811
 饮食营养与卫生|Diet, Nutrition and Hygiene||||0915
 马克思主义民族理论与政策|Marxist Theory and Policy on Ethnic Groups||C|The Party's theory and policy for China's minorities.|0312
-骨伤学|Bone and Joint Treatment in Chinese Medicine|Bone Injury Studies|C|A branch of Chinese medicine.|0917
+骨伤学|Bone and Joint Treatment in Traditional Medicine|Bone Injury Studies|C|Setting bones and treating joints in Chinese or Mongolian medicine.|0917
 高尔夫产业管理|Golf Industry Management||||1014
 高尔夫球场与设施管理|Golf Course and Facility Management||||1014
 高尔夫管理|Golf Management||||1014
@@ -277,7 +277,7 @@
 服务经济与贸易|Service Economy and Trade||||0311
 软件服务外包|Software Outsourcing|Software Service Outsourcing||Software work done for other companies, often abroad.|0613
 国防经济学|Defence Economics|National Defence Economics|||0311
-会展设计|Exhibition Design|Exhibition and Event Design|||0212
+会展设计|Exhibition Design|Convention and Exhibition Design|||0212
 国际投资|International Investment||||0412
 太阳能科学与技术|Solar Energy Science and Technology||||0713
 服装表演|Fashion Modelling|Clothing Performance|||0215

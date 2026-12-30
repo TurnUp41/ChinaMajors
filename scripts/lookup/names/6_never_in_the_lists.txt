@@ -30,7 +30,7 @@
 农业机器人|Agricultural Robotics|Agricultural Robots|||0714
 智慧景观营造|Smart Landscape Construction||||0731
 生物制造|Biomanufacturing||||0711
-低空安全管理|Low-Altitude Safety Management|||Safety of drones and air taxis.|1041
+低空安全管理|Low-Altitude Airspace Security|Low-Altitude Safety Management||A police major about drones and other low-flying aircraft.|1032
 盐碱地科学与工程|Saline Soil Science and Engineering|Saline-Alkali Land Science and Engineering|||0811
 智慧渔业|Smart Fisheries||||0831
 核医学工程|Nuclear Medicine Engineering||||0914
@@ -42,7 +42,7 @@
 艺术治疗|Art Therapy||||0915
 具身智能|Embodied AI|Embodied Intelligence||AI that acts in the real world through robots.|0714
 脑机科学与技术|Brain-Computer Interfaces|Brain-Machine Science and Technology|||0914
-工程互联网|Smart Infrastructure Engineering|Engineering Internet||Digital planning and running of large infrastructure; first offered by Tongji University.|0732
+工程互联网|Smart Infrastructure Engineering|Engineering Internet|L|Digital planning and running of large infrastructure; first offered by Tongji University.|0732
 深地科学与工程|Deep Earth Science and Engineering||||0724
 科学社会主义与国际共产主义运动|Scientific Socialism and the International Communist Movement||C|Theory and history of socialism as the Party teaches it.|0312
 初等教育|Primary School Teacher Training|Elementary Education|||0113
@@ -61,7 +61,7 @@
 高等教育管理|Higher Education Management||||0413
 特许经营管理|Franchise Management||||0416
 地球与空间科学|Earth and Space Science||||0532
-科技防卫|Defence Technology|Science and Technology Defence|||1031
+科技防卫|Information Protection Technology|Science and Technology Defence|L|An electronics major, not a military one. Became part of 信息安全 in 2012.|0612
 系统理论|Systems Theory||||0588
 制造工程|Manufacturing Engineering||||0715
 信息物理工程|Information Physics Engineering||||0714

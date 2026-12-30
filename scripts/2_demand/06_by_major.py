@@ -55,9 +55,7 @@ events = csv_tables.read("china_majors_events.csv")
 years_added = csv_tables.read("years_added.csv").set_index("major_zh").round_added
 pay = csv_tables.read("pay_2025_graduates_top30.csv").set_index("major_zh").yuan_per_month
 
-INTERDISCIPLINARY = {"交叉学科": "Interdisciplinary Studies"}      # a new field without classes
-class_en = dict(zip(events.class_zh, events.class_en)) | INTERDISCIPLINARY
-field_en = dict(zip(events.field_zh, events.field_en)) | INTERDISCIPLINARY
+group_en = dict(lookup.classes().values())              # official classes and fields: Chinese -> English
 code_of = {major["name"]: code[:6] for code, major in CATALOGUE_2026.items()}
 group_of = {major["name"]: major for major in CATALOGUE_2026.values()}
 
@@ -73,9 +71,9 @@ majors["major_en"] = [names[major]["en"] for major in majors.index]
 majors["meaning"] = [names[major]["mark"] for major in majors.index]
 majors["code_2026"] = [code_of[major] for major in majors.index]
 majors["class_zh"] = [group_of[major]["class"] or group_of[major]["field"] for major in majors.index]
-majors["class_en"] = [class_en.get(name) or field_en.get(name, "") for name in majors.class_zh]
+majors["class_en"] = [group_en.get(name, "") for name in majors.class_zh]
 majors["field_zh"] = [group_of[major]["field"] for major in majors.index]
-majors["field_en"] = majors.field_zh.map(field_en)
+majors["field_en"] = majors.field_zh.map(group_en)
 majors["in_national_list_since_round"] = [int(added) if added.isdigit() else "2012 or before"
                                           for added in years_added[majors.index]]
 

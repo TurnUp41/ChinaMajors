@@ -410,8 +410,6 @@ def majors_sheet():
         code, code_2026 = CODE_2025.get(zh, ""), CODE_2026.get(zh, "")
         known_code = code or code_2026
         class_, field = CLASSES.get(known_code[:4], ("", "")), CLASSES.get(known_code[:2], ("", ""))
-        if known_code.startswith("14"):                     # a new field without classes
-            class_, field = ("", ""), ("交叉学科", "Interdisciplinary")
 
         became = [with_part(*target) for old_code in OLD_CODES.get(zh, []) for target in SUCCESSORS.get(old_code, [])]
         rounds = [int(event_row["round"]) for event_row in events]
